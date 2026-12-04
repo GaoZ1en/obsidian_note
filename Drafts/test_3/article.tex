@@ -1,0 +1,319 @@
+% !TeX program = pdflatex
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,mathtools,slashed}
+\usepackage[margin=1in]{geometry}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={Supersymmetric Hopf deformations of AdS3 x S3 x S3 in eleven dimensions}}
+\numberwithin{equation}{section}
+\newcommand{\AdS}{\mathrm{AdS}}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\Ric}{\operatorname{Ric}}
+\newcommand{\ksing}[1]{\mathfrak{#1}}
+\newcommand{\secref}[1]{section~\ref{#1}}
+\title{Supersymmetric Hopf deformations of $\AdS_3\times S^3\times S^3$ in eleven dimensions}
+\author{}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+We construct new families of supersymmetric solutions of eleven-dimensional supergravity by deforming the half-BPS $\displaystyle{\mathrm{AdS}_{3}\times S^{3}_{+}\times S^{3}_{-}\times \mathbb{R}^{2}}$ background. We consider lightlike, spacelike and timelike warpings of the anti-de Sitter factor, accompanied by deformations of the two three-spheres, and determine the supporting four-form fluxes and the constraints imposed by the equation of motion. In particular, the deformation parameters of the two spheres are necessarily equal, although their radii need not coincide. We compute the conserved charges and determine the preserved supersymmetries and Killing superalgebras. Generic lightlike solutions preserve four real supercharges, whereas spacelike and timelike solutions preserve eight, with a Killing superalgebra containing a single exceptional $\displaystyle{\mathfrak{d}(2,1;\alpha)}$ factor.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+Eleven-dimensional supergravity \cite{CJS} admits a half-BPS product with a round $\AdS_3$ factor, two round three-spheres and a flat plane. The relative sizes of the spheres enter the structure constants of its supersymmetry algebra, not just the metric. This feature underlies the appearance of the exceptional family $\ksing{d}(2,1;\alpha)$ in the large $\mathcal N=4$ string background \cite{Kac,Tong}. It makes the eleven-dimensional product with two flat directions a useful starting point for testing what survives a simultaneous change of the three constant-curvature factors. Warped $\AdS_3$ alone has inequivalent spacelike, timelike and null homogeneous realizations \cite{Anninos}. In supergravity, however, replacing the three-dimensional metric is not sufficient: the modified Ricci tensor must be supplied by a four-form that obeys its own Chern--Simons equation, and the surviving isometries need not determine the number of Killing spinors.
+
+We take the universal cover of the round AdS factor and construct local, source-free solutions of eleven-dimensional supergravity. For the two non-null families, the fiber direction of AdS and the two sphere Hopf directions are rescaled by a common ratio relative to their bases. The deformation of the four-form has one independent coefficient on each Hopf block before imposing the equations. The field equations arrange those coefficients and the Hopf curvatures into two orthogonal null vectors of an auxiliary vector space of signature $(-++)$. Their collinearity accounts for the common squashing: it imposes no equality on the sphere radii. For the lightlike family we first squash both spheres while keeping AdS round, then use a null isometry to deform the AdS metric and add a pure-null contribution to the flux. The common sphere squashing is forced in these specified flux sectors. It is not a general consequence of the product geometry or of supersymmetry: tilting one of the deformation directions into the flat plane supplies a product solution in which both spheres are squashed by different amounts.
+
+The local three-isometry transformation of Lunin and Maldacena \cite{LuninMaldacena} explains how the lightlike family inherits Killing spinors, but invariance under the transformation gives only a lower bound. We obtain an upper bound in the non-null case from mixed supercovariant curvature. In the lightlike case, the intermediate round-AdS geometry has eight spinors; when the null generator lies in their active AdS $\ksing{sl}_2$, the warped isometry algebra excludes the opposite-root component of their squares. This gives exactly four spinors in the active-chirality lightlike family when both deformation parameters are nonzero. A null generator of the other chirality preserves eight instead. In the non-null families, the surviving eight close onto a single $\ksing{d}(2,1;\alpha)$, with the same ratio of sphere structure constants as the round seed. In the four-spinor lightlike family, the odd square generates only a null translation.
+
+On the unquotiented product the relevant compact cycles do not carry M2 or M5 charge. We therefore calculate the conserved translation densities of these charges. The electric density is a density of Page charge \cite{Marolf}: the Chern--Simons correction is necessary for it to remain equal to the round value at fixed seed coordinate normalization. This is a local statement about flux and topology, not a computation of the gravitational charges of an asymptotic warped-AdS phase space.
+
+\section{The round solution and Hopf coordinates}\label{sec:seed}
+
+We use mostly-plus signature and the bosonic fields $(g,F)$ of eleven-dimensional supergravity \cite{CJS}. Set $|F|^2=F_{MNPQ}F^{MNPQ}/4!$. With the orientation specified below, the source-free equations are
+\begin{equation}\label{eq:eom}
+\begin{gathered}
+\dd F=0,\qquad \dd *F+\tfrac12 F\wedge F=0,\\
+\Ric_{MN}=\tfrac12\langle\iota_M F,\iota_N F\rangle-\tfrac16 g_{MN}|F|^2 .
+\end{gathered}
+\end{equation}
+
+For a form $\omega$, $\slashed{\omega}=\omega_{a_1\cdots a_p}\Gamma^{a_1\cdots a_p}/p!$. The supersymmetry connection is $\mathcal D_M=\nabla_M+(\Gamma_M\slashed{F}-3\Phi_M)/12$, where $\Phi_M=F_{Mabc}\Gamma^{abc}/3!$ is the Clifford action of $\iota_M F$. Choose the oriented upper Clifford volume to act by $-1$. Orient the manifold by $v_0v_+v_-dy\,dx$, with $v_i$ the oriented volume three-forms (juxtaposition of differential forms denotes wedge product). The undeformed flat coordinates $x,y$ have length normalization $dx^2+dy^2$ in the seed. Set
+
+\begin{equation}\label{eq:seed}
+F^{(0)}=\sum_{i=0,+,-} A_i v_i^{(0)}dy,\quad
+(A_0,A_+,A_-)=\left(\frac{2}{L},\frac{2}{R_+},\frac{2}{R_-}\right),\qquad A_0^2=A_+^2+A_-^2,
+\end{equation}
+
+Here $L,R_+,R_-$ are the round curvature radii, and $\lambda=(-1,1,1)$ gives the signs of the volume-form norms. The relation among the radii follows from the flat Einstein equations: $|F^{(0)}|^2=\sum_i\lambda_i A_i^2=0$. The contractions of $F^{(0)}$ with vectors in block $i$ give $\lambda_i A_i^2 g_i^{(0)}$ in the Einstein equation before the factor $1/2$, and thus reproduce the round Ricci tensors. The form is closed, has zero wedge square, and has closed Hodge dual.
+
+In a non-null Hopf presentation set $g_i=h_i+\sigma_i p_i^2$, $v_i=J_ip_i$, $\dd p_i=f_iJ_i$ and write $\kappa_i$ for the Gaussian curvature of the base $h_i$. The sign of the AdS fiber is $E=\pm1$, so $\sigma=(E,1,1)$. We fix the oriented base volume forms $J_i$ and the seed chirality by $f_i^{(0)}=\sigma_i A_i$, $\kappa_i^{(0)}=\lambda_i A_i^2$. Representatives in local charts are
+\begin{equation}\label{eq:seed-coordinates}
+\begin{aligned}
+h_0^{(0)}&=\tfrac{L^2}{4}(\dd\rho^2-E e^{2\rho}\dd\tau^2), &
+p_0^{(0)}&=\tfrac L2(\dd\psi_0+E e^\rho\dd\tau),\\
+h_i^{(0)}&=\tfrac{R_i^2}{4}(\dd\theta_i^2+\sin^2\theta_i\,\dd\phi_i^2),&
+p_i^{(0)}&=\tfrac{R_i}{2}(\dd\psi_i-\cos\theta_i\,\dd\phi_i),\qquad i=+,- .
+\end{aligned}
+\end{equation}
+The symbols $p_i^2$ denote symmetric tensor squares. These charts do not prescribe an AdS fiber identification.
+
+The Hopf curvature formulas used below follow from the torsion-free connection with $dp=fJ$: if $P$ is the unit fiber vector and $a,b$ are horizontal,
+
+\begin{equation}\label{eq:hopf-ricci}
+\operatorname{Ric}(P,P)=\sigma\lambda f^2/2,\qquad
+\operatorname{Ric}_{ab}=(\kappa-\lambda f^2/2)h_{ab},\qquad \operatorname{Ric}(P,a)=0.
+\end{equation}
+
+The round metric has $f^2=|\kappa|$. We use $f^2/|\kappa|$ as the squashing ratio: it equals the fiber length squared relative to the round metric with the same base.
+
+\paragraph{The two seed chiralities.} Let $X=\Gamma^{y}$, $V_i=\slashed{v}_i^{(0)}$ and $\mathcal A_0=\sum_i A_i V_i$. We have $V_i^2=-\lambda_i$, $\mathcal A_0^2=0$ and $\{\mathcal A_0,V_i\}=-2\lambda_i A_i$. The kernel of $\mathcal A_0$ has dimension 16 and equals its image. The supercovariant curvature along the $y$ direction and any of the chosen Hopf fibers gives $[\mathcal D_y,\mathcal D_{P_i^{(0)}}]=-A_i(\slashed{J}_i^{(0)})\mathcal A_0X/18$ in the fiber-invariant frame; this is also the $c=0$ specialization of the calculation below \eqref{eq:fiber-operators}. It requires every seed spinor to lie in $\ker\mathcal A_0$. On this kernel the curved-factor equation is
+\begin{equation}\label{eq:seed-spinor}
+\nabla_w\epsilon=\frac{A_i}{4}\Gamma_w V_i X\epsilon,\qquad w\in T M_i^{(0)},
+\end{equation}
+and the flat derivatives vanish. This restricted connection preserves $\ker\mathcal A_0$. It is flat: within each block the commutator of the two gamma terms is $-\lambda_i A_i^2\Gamma_{ab}/8$, cancelling the round spin curvature, and the corrections commute for different blocks. All 16 initial values therefore integrate locally.
+
+The two flat-gamma eigenspaces $X=\pm1$ have dimension eight each. In a round factor, the Maurer--Cartan equations give $\dd w^\flat=\pm A_i\iota_w v_i^{(0)}$ for the generators of the two simple isometry factors. The selected Hopf vector has the plus sign since $\dd(\sigma_i p_i^{(0)})=A_iJ_i^{(0)}$. By \eqref{eq:seed-spinor}, the spinorial Lie derivative $\mathcal L_w=\nabla_w+\tfrac18(\dd w^\flat)_{ab}\Gamma^{ab}$ along the plus-sign factor is trivial on $X=-1$. The other, active factors act as the fundamental doublets: the commuting sets of even Clifford matrices $\Gamma_a V_i$ generate one fundamental matrix algebra per factor over $\mathbb C$. Thus the selected real eight-dimensional space complexifies to $(\mathbf 2,\mathbf 2,\mathbf 2)$ for the active $\mathfrak{sl}_2\oplus\mathfrak{su}_{2,+}\oplus\mathfrak{su}_{2,-}$, whereas $X=+1$ interchanges the roles of the two sets of generators.
+
+\section{Spacelike and timelike warpings}\label{sec:nonnull}
+
+For $E=+1$ (spacelike) or $E=-1$ (timelike), take a real $\beta$ and $G=(1+E\beta^2)^{-1}>0$. Define $r=\sqrt G$, $c=\beta r$, $a_i=G^{1/6}A_i$. The complete fields are
+
+\begin{equation}\label{eq:nonnull}
+\begin{split}
+g={}& G^{-1/3}\left(dx^2+dy^2+\sum_i h_i^{(0)}\right)+G^{2/3}\sum_i \sigma_i(p_i^{(0)})^2,\\
+p_i={}&G^{1/3}p_i^{(0)},\quad J_i=G^{-1/3}J_i^{(0)},\quad X=G^{-1/6}dy,\quad Y=G^{-1/6}dx,\\
+F={}&\sum_i a_i J_ip_iX+\beta\,d(p_0p_+p_-).
+\end{split}
+\end{equation}
+
+Thus $f_i=\sigma_i r a_i$, $\kappa_i=\lambda_i a_i^2$ and all three squashing ratios equal $G$. The timelike branch requires $|\beta|<1$; neither its equations nor the spinor proof require a timelike duality. At $\beta=0$ both fields return to the seed. A common squashing does not impose equality of the base radii.
+
+The timelike stretching at $\beta\ne0$ need not define a chronological global spacetime. In the homogeneous extension over the hyperbolic base, use polar coordinates in which $h_0^{(0)}=(L^2/4)(\dd\rho^2+\sinh^2\rho\,\dd\phi^2)$ and $p_0^{(0)}=(L/2)[\dd\psi_0-(\cosh\rho-1)\dd\phi]$, with $\psi_0\in\mathbb R$. At fixed $\psi_0$ the angular circles are timelike for large $\rho$, since their squared length has the sign of $\sinh^2\rho-G(\cosh\rho-1)^2$. Unwrapping the timelike fiber does not remove these curves.
+
+\textbf{Why the equations impose equality in this sector.} Keep all three $f_i,\kappa_i$ independent and allow the flux
+
+\begin{equation}\label{eq:nonnull-ansatz}
+F=\sum_i a_i J_ip_iX+\sum_{i=0}^2(-1)^i b_i J_i p_jp_k,\qquad j<k,\quad \{i,j,k\}=\{0,1,2\},
+\end{equation}
+
+where $1=+$ and $2=-$. Bianchi holds and $F\wedge F=0$: any distinct flux monomials share at least one form. The $YY$ and $XX$ equations give $|F|^2=\sum_i\lambda_i a_i^2=0$, hence $\sum_i\lambda_i b_i^2=0$. In this normalization the vertical Einstein equation, after dividing by $\sigma_i$, reads $\lambda_i f_i^2/2=\lambda_i(a_i^2-Eb_i^2)/2$, while the horizontal equation is $\kappa_i-\lambda_i f_i^2/2=\lambda_i(a_i^2+Eb_i^2)/2$. The only Maxwell condition is $\sum_i\lambda_i b_i f_i=0$ (the derivative of the dual of the second flux sum is proportional to $J_0 J_+ J_-XY$). Off-diagonal contractions vanish. In particular,
+
+\begin{equation}\label{eq:nonnull-einstein}
+f_i^2=a_i^2-Eb_i^2,\qquad \kappa_i=\lambda_i a_i^2,\qquad
+\sum_i\lambda_i f_i^2=0.
+\end{equation}
+
+Two orthogonal real null vectors in signature $(-++)$ are collinear. Thus $b_i=\beta f_i$ for nonzero $f$, and $f_i^2/a_i^2=G$ on all three Hopf factors with $a_i\ne0$. The displayed solution selects the seed-connected signs.
+
+\section{Lightlike warping}\label{sec:null}
+
+First squash the spheres without warping AdS. Take $t\in\mathbb R$, $s=(1+t^2)^{-1}$. In this section $X=s^{-1/6}dy$, $Y=s^{1/3}dx$; $p_\pm=s^{1/3}p_\pm^{(0)}$, $J_\pm=s^{-1/3}J_\pm^{(0)}$ and $v_\pm=J_\pm p_\pm$. Use
+
+\begin{equation}\label{eq:intermediate}
+\begin{split}
+g_1={}&s^{-1/3}\left(g^{(0)}_{\rm AdS}+dy^2+\sum_{i=\pm}h_i^{(0)}\right)+s^{2/3}\left(dx^2+\sum_{i=\pm}(p_i^{(0)})^2\right),\\
+a_0={}&s^{2/3}A_0,\quad a_\pm=s^{1/6}A_\pm,\quad a=s^{1/6}A_0=2/L_1,\quad L_1=s^{-1/6}L,\\
+f_\pm={}&\sqrt{s}\,a_\pm,\quad h=-t a_0,\quad U=p_+p_-,\quad W=dU=f_+J_+p_--f_-J_-p_+,\\
+F_1={}&a_0 v_0 X+I,
+\qquad I=\sum_{i=\pm}a_i v_i X-t YW+hJ_+J_- .
+\end{split}
+\end{equation}
+
+Here $v_0$ is the volume form of the rescaled round AdS metric. The sphere base curvatures are $a_\pm^2$ and their squashing ratios are $s$. The coefficients satisfy $K^2:=f_+^2+f_-^2=a_0^2$ and $a^2=a_0^2(1+t^2)=a_+^2+a_-^2$. The Bianchi identity holds since $\dd W=0$ and the volume and base area forms are closed. For Maxwell, in internal orientation $v_+v_-XY$ the derivative of the internal Hodge dual of $I$ is
+\[
+\dd *_8 I=-tK^2 J_+J_-X+hWXY.
+\]
+Since $I\wedge I=0$, the full residual is $v_0(-\dd *_8 I+a_0 XI)$, i.e.
+\begin{equation}\label{eq:intermediate-maxwell}
+v_0\big[(tK^2+a_0 h)J_+J_-X-(h+a_0t)WXY\big]=0 .
+\end{equation}
+The norm is $3t^2a_0^2$. The two flat contractions are $t^2a_0^2$ and the AdS contraction is $-a_0^2g_{1,\rm AdS}$. The sphere contractions are $a_i^2+t^2f_j^2$ on fiber $i$ and $a_i^2+t^2 f_i^2+h^2$ on its horizontal plane ($j\ne i$). The resulting Einstein tensors on the right-hand side of \eqref{eq:eom} equal the two Hopf Ricci tensors and $-a^2g_{1,\rm AdS}/2$; the mixed stress vanishes.
+
+Choose a nonzero null Killing vector $N$ of the active round AdS $\mathfrak{sl}_2$ in \secref{sec:seed}. Set $\eta=g_{1,\rm AdS}(N,\cdot)$, $\chi=\iota_N v_0=*_{3}\eta$ and use the chirality $d\eta=-a\chi$. For $b\in\mathbb R$ the null branch is
+
+\begin{equation}\label{eq:lightlike}
+g_2=g_1-b^2\eta^2,\qquad F_2=F_1+b\big[d(\eta U)+h\chi XY\big].
+\end{equation}
+
+Locally one can choose $(z,u,v)$ with $N=\partial_v$, $g_{1,\rm AdS}=L_1^2z^{-2}(dz^2-2du\,dv)$, so $g_{2,\rm AdS}$ acquires $-b^2L_1^4 z^{-4}du^2$. The Ricci tensor is $-a^2g_{2,\rm AdS}/2+b^2a^2\eta^2$. Since $N$ is null, the determinant is unchanged and the inverse AdS metric shifts by $b^2N\otimes N$. Both $\eta$ and $\chi$ have zero contraction with $N$, so the deformed Hodge star still sends $\eta$ to $\chi$ and $\chi$ to $-\eta$. The round boost $(u,v)\mapsto(\zeta u,\zeta^{-1}v)$ with $\zeta>0$ rescales $\eta$ and $\chi$ by $\zeta$ under pullback; thus it takes $b$ to $\zeta b$ in both fields. Reversal of both null coordinates flips the sign of $b$ in this patch. A fixed global normalization or quotient may prevent these identifications.
+
+To check the flux equations, write the extra flux as $b(\chi P+\eta Q)$, $P=-aU+hXY$, $Q=-W$. With internal orientation $v_+v_-XY$, $*_8P=-aJ_+J_-XY+hU J_+J_-$ and $*_8Q=(f_+p_+J_-+f_-J_+p_-)XY$. Bianchi follows from $d\chi=0$. Since $(\chi P+\eta Q)^2=0$ as a wedge square and $*_3\chi=-\eta$, the Maxwell residual reduces to $d*_8P+IQ=0$ and $a*_8P+d*_8Q+IP=0$. The first vanishes termwise; the second is $(-a^2+f_+^2+f_-^2+h^2)J_+J_-XY=0$. The flux norm and internal stress are unchanged because $\eta,\chi$ are null. The only possible mixed stress is proportional to $(a_0h+t\sum f_i^2)\eta Y=0$. The extra AdS stress is $b^2(|P|^2+|Q|^2)\eta^2/2=b^2a^2\eta^2$. These equations hold for finite $b$, not just to linear order. The four-supercharge stratum below has $bt\ne0$; the single null shift at $t=0$ leaves the spheres round and is not used for that count.
+
+With this minimal null flux ansatz the equality is also necessary. Keep the coefficients in $F_1$, $h$, and $f_\pm$ independent and write $K^2=f_+^2+f_-^2$. The flat equations give $t^2 K^2=-a_0^2+a_+^2+a_-^2=|F_1|^2/3$, hence $h^2=t^2 K^2$. Maxwell gives $h=-ta_0$ (nonzero sphere curvatures) and $tK^2+a_0h=0$. For $t\ne0$ this implies $K^2=a_0^2$. The sphere equations then give $\kappa_i=a_i^2=(1+t^2)f_i^2$, independently for each sphere. Adding the pure-null flux with the metric above leaves these equations unchanged; it modifies only the null component once the mixed equation is imposed.
+
+\section{Killing spinors}\label{sec:spinors}
+
+\subsection{Non-null geometry}\label{sec:nonnull-spinors}
+
+In this subsection use $X,Y$ also for the gamma matrices of the corresponding one-forms. Set $P_i=\slashed{p}_i$, $U_i=\slashed{J}_i$, $V_i=P_i U_i$, $T=P_0P_+P_-$ and $H=XT$. Then $H^2=E$, $V_i^2=-\lambda_i$, and $\mathcal A=\sum_i a_i V_i$ is nilpotent of rank 16. In fact $\mathcal A^2=0$ and an anticommutator with any $V_i$ is a nonzero scalar. The flux is $\slashed{F}=\mathcal A(X+cT)$. Put $Q=r+X-cT$ and $S=X+cT-r$. In a fiber-invariant base frame let $M_M=\mathcal D_M-E_M$, where $E_M$ is the frame derivative (the subscript $P_i$ denotes derivative along the unit fiber). Along $X$ and the fibers,
+
+\begin{equation}\label{eq:fiber-operators}
+M_X=\frac{\mathcal A(2-cH)}{12},\qquad
+M_{P_i}=-\frac{a_i U_i Q}{4}+\frac{\sigma_i P_i\mathcal A(X-2cT)}{12} .
+\end{equation}
+
+Taking their commutator gives $-a_i U_i\mathcal A[(4-Ec^2)X+3cT]/72$. The frame vectors commute and the matrix coefficients are constant. Moving $\mathcal A$ to the right gives an invertible factor, since the resulting bracket squares to $(1-Ec^2)(16-Ec^2)$ and $1-Ec^2=r^2>0$. Thus every Killing spinor satisfies $\mathcal A\epsilon=0$, with no assumed fiber invariance.
+
+On $\ker\mathcal A$, the horizontal operators in an oriented frame $(u_i,v_i)$ are
+
+\begin{equation}\label{eq:horizontal-operators}
+\mathcal D_{u_i}=\bar\nabla_{u_i}+\frac{a_i}{4}P_i\Gamma^{v_i}S,
+\qquad
+\mathcal D_{v_i}=\bar\nabla_{v_i}-\frac{a_i}{4}P_i\Gamma^{u_i}S .
+\end{equation}
+
+Here $\bar\nabla$ is the base spin connection evaluated on horizontal lifts. With $B_i=P_i\Gamma^{v_i}$, the mixed fiber--horizontal curvature on $\ker\mathcal A$ is $-a_i^2 U_iB_i S Q/16$. This follows from $B_i$ anticommuting with $T,U_i$ and commuting with $X$, and $(X+cT+r)S=0$. For $c\ne0$, $\operatorname{im}Q$ and $\ker S$ are the $+r$ eigenspaces of $X-cT$ and $X+cT$ respectively. Their intersection is zero, since $T$ is invertible. Hence $Q\epsilon=0$. The joint kernel has rank eight: $X-cT$ is conjugate to $rX$ by an invertible function of $H$ preserving $\ker\mathcal A$, and $X$ has equal multiplicities on $\ker\mathcal A$ (it anticommutes with the invertible $Y$ preserving that kernel).
+
+To see that all eight initial values integrate, choose the real matrix $M=\exp(\vartheta H)$ with $M^2=(1+cH)/r$ continuously from $c=0$. Then $MXM^{-1}=(X-cT)/r$ and $M$ maps the seed conditions $\mathcal A\epsilon_0=0,\ X\epsilon_0=-\epsilon_0$ to the two deformed conditions. On this seed subspace
+
+\begin{equation}\label{eq:spinor-map}
+M^{-1} B_i S M= B_i(X+cT-1-cH)=-2 B_i .
+\end{equation}
+
+The same identity holds with $\Gamma^{u_i}$ in place of $\Gamma^{v_i}$. The deformed horizontal derivatives and $a_i$ scale by the same $G^{1/6}$ compared to the seed. The fiber and flat equations reduce to bare derivatives on the respective projected subspaces. Consequently $\epsilon=M\epsilon_0$ with unchanged coordinate dependence solves every equation; the eight seed solutions used here are exactly those neutral under the three selected Hopf isometries. In particular the timelike result uses the same Clifford proof with $H^2=-1$.
+
+\subsection{Lightlike geometry}\label{sec:null-spinors}
+
+For existence we use the eleven-dimensional three-isometry form of the Lunin--Maldacena deformation \cite{LuninMaldacena}. For commuting orthogonal generators $K_i$, write $q_i=K_i^\flat$, $s_i=g(K_i,K_i)$, $\Delta=\prod_i s_i$, and $G_\gamma=(1+\gamma^2\Delta)^{-1}$. The seed $F$ has at most one selected fiber leg. In particular, each $\iota_{K_i}F$ is a closed basic form (invariant and horizontal). With invariant connection one-forms $\vartheta^i$ on the orbits, choose basic primitives $\dd C_i=-\iota_{K_i}F$. Subtracting $\dd(\sum_i\vartheta^i C_i)$ from $F$ leaves a closed basic form. Locally its primitive completes a potential with at most one selected fiber leg, as needed for the transformation. In this gauge, the map is
+
+\begin{equation}\label{eq:lm}
+\begin{split}
+g'&=G_\gamma^{-1/3}\left(g-\gamma^2 G_\gamma\sum_i\left(\prod_{j\ne i}s_j\right)q_i^2\right),\\
+F'&=F+\gamma\,\iota_{K_3}\iota_{K_2}\iota_{K_1}*F+\gamma d(G_\gamma q_1q_2q_3).
+\end{split}
+\end{equation}
+
+The spinor rule used is preservation of spinors with vanishing spinorial Lie derivative along the isometries used for reduction, T-duality and the shift \cite{Hassan}. In a Lie-invariant orthonormal frame this is the independence of the reduction and duality coordinates; T-duality acts by an invertible local Clifford transformation on the circle-independent supersymmetry parameters. This rule supplies a lower bound, not an upper bound on all Killing spinors of the transformed solution.
+
+The first deformation uses $(\partial_x,K_+,K_-)$ with unit seed sphere fibers and $\gamma=t$. The Hodge term is $-t A_0 J_+^{(0)}J_-^{(0)}$, so \eqref{eq:lm} gives \eqref{eq:intermediate} after the indicated rescalings. It preserves the eight seed spinors neutral under both sphere Hopf generators; the flat translations already act trivially. In adapted frames the eight images are independent of all three deformation coordinates. The second ordered triple is $(N,P_+,P_-)$, with unit fibers of $g_1$ and $\gamma=b$. Here $\Delta=0$ and only $hJ_+J_-$ contributes to the Hodge contraction, giving $h\chi XY$. This yields \eqref{eq:lightlike}.
+
+No T-duality is performed along $N$. Reduce along $P_-$, T-dualize along $P_+$, shift along $N$ using the dual coordinate, dualize back, and lift. In this construction $\iota_{P_-}F_1=a_-J_-X+t f_+YJ_+$ has no AdS legs. Hence the reduced NS potential can be chosen entirely internal, and after the first T-duality the dual-circle generator has no metric cross term with AdS. The generator for the second T-duality is the sum of this spacelike circle generator and $bN$; its norm remains strictly positive. To obtain the bosonic null formula from the positive-norm formula, one may replace $N$ by $N+\varepsilon N'$, where $N'$ is an opposite root of the same active $\mathfrak{sl}_2$ and the sign of $\varepsilon$ makes the sum spacelike. The duality maps along the sphere directions are regular at $\varepsilon=0$, so the field formulas extend by continuity. The spinor rule is applied at $\varepsilon=0$ itself.
+
+For an upper bound, first compute the intermediate supercurvature. Let $U_A=\slashed{v}_0$, $V=(a_+\slashed{v}_++a_-\slashed{v}_-)/a$, $T=YP_+P_-$, $H=XT$, $J=VU_A$, $D=JX$, $r=\sqrt s$, and $c=tr$. These symbols are local to this calculation. They give $\slashed{F}_1=a[V(X+cT)+rU_AX+cU_AH]$ using the oriented Clifford volume. The AdS part of $\mathcal D$ is $\nabla_q+\Gamma_q\mathcal L/12$, where $\mathcal L/a=V(X+cT)-2rU_AX+cU_AH$. Passing $\mathcal L$ through an AdS gamma matrix replaces $-2rU_AX$ by $+2rU_AX$, defining $\mathcal L^*$. The round curvature then gives $(\mathcal L^*\mathcal L-9a^2)\epsilon=0$. Multiplying out and dividing by $2a^2$ gives
+
+\begin{equation}\label{eq:intermediate-curvature}
+\big[-2-c^2(1+D)+c(1-D)H+2rJ\big]\epsilon=0.
+\end{equation}
+
+$D$ is an involution with two 16-dimensional eigenspaces (it anticommutes with $Y$), commuting with $H,J$. For $t\ne0$ the $D=+1$ block is invertible. On $D=-1$ the equation is $(cH+rJ)\epsilon=\epsilon$; $H,J$ are anticommuting involutions and $c^2+r^2=1$, so this gives eight initial values. The first transformation already supplies all eight.
+
+The intermediate odd representation is the same as that of the eight invariant seed spinors. To see this, the first duality map on the seed eight is smooth in $t$ and is the identity at $t=0$. For $t\ne0$ these images are the entire solution space, so the spinorial Lie derivatives of the round AdS and active sphere generators act within it. In a smooth basis of initial values the action matrices vary continuously. The simple-factor Casimir eigenvalues in finite-dimensional representations are discrete, hence their joint type is unchanged. In particular the inactive AdS $\mathfrak{sl}_2$ acts trivially and $N$ annihilates one line in the active AdS doublet. The second transformation therefore supplies four local Killing spinors, whose initial values tend to the four-dimensional $\ker N$ in the intermediate odd space as $b\to0$.
+
+The diagonal Majorana current of a nonzero real spinor is nonzero and causal \cite{Homogeneity}. This follows pointwise from its positive time component in a time-oriented orthonormal frame and the Clifford bound on each unit spatial projection. For the intermediate odd space, equivariance makes the projection of its currents onto the inactive AdS algebra vanish; the currents cannot also have zero projection onto the active AdS algebra since all other directions are spacelike. The active AdS projection is therefore the nonzero symmetric pairing of its real doublets, tensored with the invariant symmetric form of the real $(\mathbf 2,\mathbf 2)$ sphere module. The latter form is definite up to an overall sign by irreducibility and compactness. In a doublet basis $(e_+,e_-)$ with $Ne_-=e_+$, the opposite-root coefficient of the square of $e_+v+e_-w$ is consequently a nonzero constant times $\|w\|^2$.
+
+For $b\ne0$ the connected local AdS isometry algebra is $\mathfrak{sl}_2^{\rm opp}\oplus\mathbb R N$. The Ricci excess fixes $\eta$ up to sign and a connected isometry preserves the sign, hence also the round metric and $N$. The isometries are then precisely the centralizer of $N$ in the round algebra. The AdS projection of a full product Killing field at fixed internal coordinates is an AdS Killing field.
+
+Suppose more than four spinors existed for a sequence of nonzero $b\to0$ at fixed $t\ne0$. At a basepoint choose a convergent sequence of five-dimensional subspaces of their initial values. A common local domain can be used: radially transport the initial values on a fixed small coordinate ball. The coefficients are analytic in the coordinates, so if the transported section is parallel on a germ, it is parallel throughout the ball. At $b=0$ smooth dependence of this transport yields five intermediate spinors. Their AdS currents still lie in $\mathfrak{sl}_2^{\rm opp}\oplus\mathbb R N$, a fixed finite-dimensional space of vector fields closed under the limit. The opposite-root coefficient computed above then requires $w=0$ for every limiting spinor, contradicting the dimension of $\ker N$. Finally a round boost rescales $N$ and transports both fields in \eqref{eq:lightlike}; thus this bound at small nonzero $|b|$ holds at every $|b|>0$. The count is exactly four on the active-chirality branch with $bt\ne0$.
+
+If $N$ instead lies in the inactive AdS algebra, its one-form satisfies $\dd\eta=+a\chi$. The same formulas \eqref{eq:lightlike} apply; in the field-equation check one uses $P=+aU+hXY$ and the corresponding Maxwell coefficient $-a*_8P+\dd *_8Q+IP$, which gives the same scalar residual. Now the spinorial Lie derivative of $N$ vanishes on all eight intermediate spinors. Boost scaling and the $b\to0$ bound by the intermediate dimension exclude any more, so this other family has eight spinors at $bt\ne0$.
+
+\section{Killing superalgebras}\label{sec:superalgebra}
+
+Use the Killing superalgebra with even part all flux-preserving local Killing fields, action on spinors by the spinorial Lie derivative, and odd bracket the polarized Majorana Dirac current. This is not a central extension by brane Page charges. Each nonround Hopf metric has precisely the lifted three base isometries and the fiber generator: its Ricci eigenspaces distinguish the fiber from the base, and any base isometry lifts locally preserving the connection curvature. There are no additional continuous isometries mixing product factors. In the product Killing equation the derivative of a factor's Killing component with respect to another coordinate is both Killing and locally a gradient, hence parallel. The curved factors admit no parallel vectors (for the non-null Hopf metrics the fiber--horizontal curvature is proportional to $f_i^2\ne0$; for null AdS the Ricci endomorphism is invertible). Flat rotations are broken by the distinguished seed flux leg. The remaining even generators preserve the flux forms displayed above.
+
+\textbf{Non-null bracket.} The even algebra is $\mathfrak{sl}_2\oplus\mathfrak{su}_{2,+}\oplus\mathfrak{su}_{2,-}\oplus\mathbb R^5$, with the five commuting directions the three inactive fibers and two translations. The abelian directions act trivially on the eight spinors. To extract the relative bracket coefficients, it suffices to evaluate the currents on the seed spinors selected in \secref{sec:spinors}. The Majorana pairing is skew, with $\Gamma^a$ skew-adjoint and $H$ self-adjoint. In a horizontal or $Y$ direction $h$ transverse to $H$, the conjugation of the current inserts $M\Gamma^h M=\Gamma^h(1+cH)/r$. The term $\Gamma^h H$ commutes with $X$, and its pairing vanishes on two spinors satisfying $X=-1$. The inverse horizontal/flat frame adds $G^{1/6}$, giving an overall $G^{-1/3}$ compared to the seed. The fiber gamma matrices anticommute with $H$, so their currents are unchanged in orthonormal components and their inverse frame gives that same factor. The $X$ current vanishes both before and after the map. Thus the coordinate currents are a common $G^{-1/3}$ times the seed currents, not independently rescaled in each simple factor.
+
+For the seed coefficient computation let $\mathcal A_0=\sum_i A_i V_i$, and let $\mathcal B(\epsilon,\epsilon')=\langle\xi,\epsilon'\rangle$ for $\mathcal A_0\xi=\epsilon$, with brackets here the Majorana pairing. Since $\operatorname{im}\mathcal A_0=\ker\mathcal A_0$ and $\mathcal A_0$ is self-adjoint, $\mathcal B$ is well-defined and nondegenerate on that kernel; it is skew and $X$ is $\mathcal B$-self-adjoint. Write $S_i^a=\Gamma_i^a V_i$. The Clifford relation $\{\mathcal A_0,V_i\}=-2\lambda_i A_i$ gives the $i$ block of the seed current at the identity,
+
+\begin{equation}\label{eq:seed-current}
+K_i^a=\langle\epsilon,\Gamma_i^a\epsilon'\rangle=2A_i\mathcal B(\epsilon,S_i^a\epsilon').
+\end{equation}
+
+For an active generator $w$ in the $i$ block, $d w^\flat=-A_i\iota_w v_i^{(0)}$ and the seed spinor derivative is $\nabla_w\epsilon=-A_i\Gamma_w V_i\epsilon/4$ on $X=-1$. The spinorial Lie derivative is $\rho(w)=-A_i\Gamma_w V_i/2$. In the fundamental factor $\frac12\operatorname{tr}_2(S_i^a S_i^b)=-\lambda_i\eta_i^{ab}$. Consequently the coefficient of the moment map defined by $(m_i,Z)=\mathcal B(\epsilon,Z\epsilon')$, using this trace form, is $\lambda_i A_i^2$: this follows by lowering the current index in $\rho(K_i)=-A_i K_{i,a}S_i^a/2$. The three coefficients have ratio $-L^{-2}:R_+^{-2}:R_-^{-2}$ and sum to zero. All other components vanish also by representation theory: the abelian singlet does not occur in $\operatorname{Sym}^2(\mathbf2,\mathbf2,\mathbf2)$. With the convention $\alpha=c_-/c_+$ for the sphere coefficients, the result (for $\beta\ne0$) is
+
+\begin{equation}\label{eq:nonnull-ksa}
+\mathfrak d(2,1;\alpha)\oplus\mathbb R^5,\qquad \alpha=R_+^2/R_-^2.
+\end{equation}
+
+\paragraph{Lightlike branch.} For $bt\ne0$ in the active-chirality family the full even algebra is $\mathfrak{sl}_2^{\rm opp}\oplus\mathfrak{su}_{2,+}\oplus\mathfrak{su}_{2,-}\oplus\mathbb R^5$. The five abelian directions are $N$, the two sphere fibers and the two translations. The sphere Casimirs on the four Killing spinors have the same values as on their $b\to0$ limit $\ker N$, by the continuity argument used for the intermediate space. The odd space is therefore the real $(\mathbf 2,\mathbf 2)$ sphere module. Its intertwining algebra is $\mathbb R$, so the commuting $\mathfrak{sl}_2^{\rm opp}$ acts trivially by perfectness, and every even central generator acts by a scalar. The Jacobi identity with two odd inputs and the nonzero odd bracket forces each such scalar to vanish. Its symmetric square is $(\mathbf3,\mathbf3)\oplus(\mathbf1,\mathbf1)$; hence the current takes values in the five-dimensional even center. There the metric is null precisely along $N$ and positive definite on the other four directions, with no mixed terms with $N$. A nonzero causal diagonal current in this subspace must be proportional to $N$. Polarization therefore gives, after an odd rescaling and a choice of sign of $N$,
+
+\begin{equation}\label{eq:null-ksa}
+\{Q_A,Q_B\}=\delta_{AB}N,\qquad
+\mathfrak k_{\rm null}=\big[(\mathfrak{su}_{2,+}\oplus\mathfrak{su}_{2,-})\ltimes\mathfrak h_{1|4}\big]\oplus\mathfrak{sl}_2^{\rm opp}\oplus\mathbb R^4,
+\end{equation}
+
+where $\mathfrak h_{1|4}$ denotes the four odd generators and the single even central generator in this bracket. There is no exceptional simple superalgebra in this four-supercharge stratum.
+
+\section{A tilted deformation with unequal sphere squashings}\label{sec:tilt}
+
+The equal-squashing relation in \secref{sec:nonnull} and \secref{sec:null} depends on the flux sector. For a counterexample, use the seed non-null fibers $K_0,K_+,K_-$ and deform along $(K_0,K_++u\partial_x,K_-)$ with $u\ne0$ by the map of \secref{sec:spinors}. These three vector fields are mutually orthogonal, their signed determinant is $E(1+u^2)$, and $F^{(0)}$ has at most one selected fiber leg. Use $G=(1+E(1+u^2)\gamma^2)^{-1}>0$, and omit superscript $(0)$ on the seed forms in the next two equations. The explicit flux is
+
+\begin{equation}\label{eq:tilted-flux}
+F'=F^{(0)}+\gamma u A_+ J_0 J_-+\gamma G E\,d[p_0(p_++u\,dx)p_-].
+\end{equation}
+
+In $G^{1/3}g'$ the $(p_+,dx)$ block is $A p_+^2+2C p_+dx+D_xdx^2$, where
+
+\begin{equation}\label{eq:tilted-block}
+A=\frac{u^2+G}{1+u^2},\qquad C=\frac{u(G-1)}{1+u^2},\qquad D_x=\frac{1+Gu^2}{1+u^2},\qquad AD_x-C^2=G.
+\end{equation}
+
+It diagonalizes as $A(p_++C\,dx/A)^2+(G/A)dx^2$; the shifted sphere fiber coordinate is a smooth Hopf rotation depending on the noncompact $x$. The other two fibers have coefficient $G$ times their seed signs, and the base coefficients are unchanged in $G^{1/3}g'$. Hence the metric is still a product, and the two sphere squashing ratios are $(A,G)$, which are unequal and both nontrivial for $u\gamma\ne0$. The spacelike example preserves at least eight spinors because the added translation in the torus acts trivially on the spinors of the three-Hopf invariant subspace. The same construction can be implemented for timelike $K_0$ by reducing and first dualizing along the two positive directions, then shifting along $K_0$: the shifted direction for the second T-duality stays spacelike on the stated $G>0$ domain. This exhibits an additional invariant flux sector even with product metric and supersymmetry. No classification of all such sectors is claimed.
+
+\section{Conserved brane-charge densities}\label{sec:charges}
+
+Assume the unquotiented product topology with contractible AdS cover and flat plane, and no sources. Then $H^4=H^7=0$ over $\mathbb R$, so there is a global de Rham potential $F=dC$ and the Page form $*F+\frac12 C F$ is closed and exact. In particular all compact M5 and M2 Page integrals on this space vanish. An unsmeared asymptotic gravitational energy or angular momentum is not specified by the local fields: it requires a global end, boundary conditions, a generator normalization and a charge prescription.
+
+For a translation $k$ preserving $g,F$, the closed form $\iota_k F$ defines a magnetic period density on either sphere, $m_i(k)=\int_{S_i^3}\iota_k F$. If both magnetic periods vanish, take $d\lambda_k=\iota_k F$ and define the electric period density on $B=S_+^3\times S_-^3$ by
+
+\begin{equation}\label{eq:density}
+q_2(k)=\int_B (\iota_k*F-\lambda_k F) .
+\end{equation}
+
+By Cartan's identity and \eqref{eq:eom}, $\dd\iota_k*F=(\iota_k F)F$. Thus the integrand is closed, and changing $\lambda_k$ by a closed form changes it by an exact term since $F=\dd C$. When $C$ is translation invariant one may take $\lambda_k=-\iota_k C$. In this gauge
+\begin{equation}\label{eq:page-contraction}
+\iota_k\bigl(*F+\tfrac12 CF\bigr)
+=\iota_k*F-\lambda_k F+\tfrac12\dd(C\lambda_k).
+\end{equation}
+The vanishing of the two magnetic periods is precisely the condition for existence of $\lambda_k$ on the unquotiented topology, since the spheres span $H_3$. For the solutions above $k_x=\partial_x$ lies in this kernel. Orient the spheres by $v_i$ and order the factors on $B$ as $(+,-)$. With $V_i^{(0)}=2\pi^2R_i^3$ the round volumes, the three families and the tilted example all give the same result in seed coordinate normalization:
+
+\begin{equation}\label{eq:final-charges}
+\begin{aligned}
+m_i(k_y)&=-A_i V_i^{(0)}, & m_i(k_x)&=0,\\
+q_2(k_x)&=-A_0 V_+^{(0)}V_-^{(0)} .
+\end{aligned}
+\end{equation}
+
+The signs refer to the chosen orientations and to contracting the translation in the first slot. To express these M5 and M2 densities in Planck units, divide $m_i$ by $(2\pi\ell_p)^3$ and $q_2$ by $(2\pi\ell_p)^6$. If the $x$ translation is separately made periodic with period $L_x$, the induced $F$ class still vanishes and $L_x q_2(k_x)$ is the M2 Page period on the once-wound cycle, oriented with the circle first. Compactifying $y$ instead gives a magnetic period $L_y m_i(k_y)$; $k_y$ is not in the magnetic kernel used to define \eqref{eq:density}. No translation quotient is assumed here.
+
+For the magnetic answer, only the terms $A_i v_i^{(0)}dy$ survive contraction with $k_y$ and sphere pullback, where the minus sign comes from passing $dy$ across $v_i^{(0)}$. In the non-null case $\lambda_{k_x}=0$; only $* (a_0 v_0 X)$ contributes to $\iota_{k_x}*F$ on $B$, giving $-a_0 G^{-1/6}v_+v_-=-A_0 v_+^{(0)}v_-^{(0)}$. In the null family use
+
+\begin{equation}\label{eq:null-density-primitive}
+\lambda_{k_x}=s^{1/3}\big[-t U+(b h/a)\eta X\big],\qquad
+F_2|_B=hJ_+J_- .
+\end{equation}
+
+The first term in the electric density is $-s^{1/3}a_0 v_+v_-$; the correction $-\lambda_{k_x}F_2|_B$ contributes $s^{1/3}t h v_+v_-$. The sum is $-s^{1/3}a_0(1+t^2)v_+v_-=-A_0 v_+^{(0)}v_-^{(0)}$. The Chern--Simons contribution is essential in that cancellation. Finally, in the tilted example $\lambda_{k_x}=\gamma G E u\,p_0p_-$, whose pullback to $B$ vanishes. In the Hodge term the volume scale relative to the seed is $G^{-1/3}$ and the four inverse-metric factors for $v_0dy$ multiply to $G^{1/3}$, so the same electric density results.
+
+This constancy is for \emph{coordinate} densities at fixed seed radii and fixed generators. Dividing by the norm of the translation gives the density per unit deformed proper length along its orbit. None of these flux results determines the gravitational charges for a specified warped AdS boundary problem.
+
+\section{Conclusion}\label{sec:conclusion}
+We constructed spacelike, timelike and lightlike warped $\AdS_3$ solutions with two squashed three-spheres and two flat directions. In the common-Hopf non-null flux sector, the Maxwell and Einstein equations require the auxiliary flux and curvature vectors to be collinear, so all three Hopf ratios coincide. The minimal lightlike flux sector has the same equality for the two spheres, derived from the flat Einstein and Maxwell equations. The tilted solutions show what this argument does not imply: once the additional invariant flux components are admitted, the two sphere squashings can differ even on a supersymmetric product metric.
+
+For both non-null branches the spinor transport identifies the surviving odd bracket with that of one round-seed summand, up to a common normalization. Thus the relative coefficient $\alpha=R_+^2/R_-^2$ is insensitive to the warp in the convention of \secref{sec:superalgebra}. In the lightlike case the location of the null generator in the seed isometry algebra matters. The deformation in the active chirality leaves a four-dimensional odd space with a single null square, whereas in the other chirality the generator annihilates the entire intermediate odd space. The reduction in supersymmetry is therefore not determined by the warped metric's isometry algebra alone. The unquotiented solutions also preserve the M2 and M5 coordinate densities of the seed; in the lightlike family this result uses both the Hodge and Chern--Simons terms in the electric density.
+
+The analysis is local and does not classify homogeneous four-form fluxes on these metrics. Global extensions must address causal properties, possible quotient identifications and the spin structure; the timelike stretching already illustrates the first issue in its unquotiented homogeneous extension. For any chosen quotient, one must determine which spinors descend and which densities integrate to compact Page periods. A gravitational charge comparison would in addition require a common asymptotic phase space and normalized generators. These data are independent of the local supersymmetry count.
+
+\begin{thebibliography}{99}
+\bibitem{CJS}
+E.~Cremmer, B.~Julia and J.~Scherk, ``Supergravity theory in eleven dimensions,'' \emph{Phys. Lett. B} \textbf{76} (1978) 409--412.
+\bibitem{Kac}
+V.~G.~Kac, ``Lie superalgebras,'' \emph{Adv. Math.} \textbf{26} (1977) 8--96.
+\bibitem{Tong}
+D.~Tong, ``The holographic dual of $\mathrm{AdS}_3\times S^3\times S^3\times S^1$,'' \emph{JHEP} \textbf{04} (2014) 193, \href{https://arxiv.org/abs/1402.5135}{arXiv:1402.5135}.
+\bibitem{Anninos}
+D.~Anninos, W.~Li, M.~Padi, W.~Song and A.~Strominger, ``Warped $\mathrm{AdS}_3$ black holes,'' \emph{JHEP} \textbf{03} (2009) 130, \href{https://arxiv.org/abs/0807.3040}{arXiv:0807.3040}.
+\bibitem{LuninMaldacena}
+O.~Lunin and J.~Maldacena, ``Deforming field theories with $U(1)\times U(1)$ global symmetry and their gravity duals,'' \emph{JHEP} \textbf{05} (2005) 033, \href{https://arxiv.org/abs/hep-th/0502086}{arXiv:hep-th/0502086}.
+\bibitem{Marolf}
+D.~Marolf, ``Chern--Simons terms and the three notions of charge,'' \href{https://arxiv.org/abs/hep-th/0006117}{arXiv:hep-th/0006117} (2000).
+\bibitem{Hassan}
+S.~F.~Hassan, ``T-duality, space-time spinors and R-R fields in curved backgrounds,'' \emph{Nucl. Phys. B} \textbf{568} (2000) 145--161, \href{https://arxiv.org/abs/hep-th/9907152}{arXiv:hep-th/9907152}.
+\bibitem{Homogeneity}
+J.~Figueroa-O'Farrill and N.~Hustler, ``The homogeneity theorem for supergravity backgrounds,'' \emph{JHEP} \textbf{10} (2012) 014, \href{https://arxiv.org/abs/1208.0553}{arXiv:1208.0553}.
+\end{thebibliography}
+\end{document}
