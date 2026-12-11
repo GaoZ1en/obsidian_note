@@ -8,13 +8,14 @@ $$
 $$
 均紧致且无边界。允许一般角向依赖、null shifts 和角点 torsion；不作线性化或对称约化。
 
-**结论先行。** 这区域的经典 CPS 可以从一个完整的 EH+GHY+null+joint 作用量出发严格定义，但“经典辛形式”与“proper-gauge 商后的物理 Poisson bracket”必须分开。自然做法是在末面 $\Sigma_f$ 上写
+**结论先行。** 这区域的经典 CPS 可以从一个完整的 EH+GHY+null+joint 作用量出发严格定义，但“经典辛形式”与“proper-gauge 商后的物理 Poisson bracket”必须分开。$\mathcal C_u,\mathcal C_v$ 是初末共有的共享角点，其 sector 必须同时进入两个代表：
 $$
-\Omega_f=\int_{\Sigma_f}\delta\pi^{ij}\wedge\delta\gamma_{ij}
-+\frac1{8\pi G}\sum_{i=u,v}\int_{\mathcal C_i}\delta\mu_i\wedge\delta\eta_i,
-\qquad \eta_i=\ln(-n\cdot k_i),
+\Omega_f=\Omega_{\rm ADM}+\sum_{i=u,v}\Omega_{\mathcal C_i}^{\rm sh},
+\qquad
+\Omega_{\rm init}=-\sum_i\delta J_i+\Omega_{\mathcal C_0}
++\sum_{i=u,v}\Omega_{\mathcal C_i}^{\rm sh}.
 $$
-其中 $\gamma_{ij}$ 是末面度规，$\pi^{ij}$ 是 ADM 动量，$\mu_i$ 和 $\eta_i$ 是 null–spacelike corner 的面积密度与联合 boost 角。这个表达式是 proper-gauge 约化**之前**的 presymplectic form。约去 proper gauge 后，物理括号一般不是局域 $\{\gamma,\pi\}=\delta$，而是约束与 gauge 投影后的 Dirac/Peierls bracket；保留下来的边界或 edge modes 才另具有局域 corner brackets。
+$\Omega_{\rm ADM}=\int_{\Sigma_f}\delta\pi^{ij}\wedge\delta\gamma_{ij}$。共享角点 sector 的一般形式仍须由完整 joint descent 重算；Rosen 反例表明，不能把 $\mathcal C_u,\mathcal C_v$ 简单删去或只分配给末面。约去 proper gauge 后，物理括号一般不是局域 $\{\gamma,\pi\}=\delta$，而是约束与 gauge 投影后的 Dirac/Peierls bracket。
 
 ## 1. 区域、时间函数与取向
 
@@ -44,7 +45,7 @@ $$
 - $K=\nabla_\mu n^\mu$；
 - $\mu_i>0$ 为零面 cut 的面积密度；
 - $\partial M=\mathcal N_u\cup\mathcal N_v\cup\Sigma_f$ 取外定向；
-- $\mathcal C_0$ 是初始角点，$\mathcal C_u,\mathcal C_v$ 是末角点。
+- $\mathcal C_0$ 是初始角点，$\mathcal C_u,\mathcal C_v$ 是初末共有的共享角点。
 
 作用量中的 corner 积分使用诱导取向；辛形式中的角点项另用正面积测度并显式写符号。无边界性使角向全导数积分为零。
 
@@ -301,7 +302,7 @@ $$
 \end{aligned}
 \tag{4.8}
 $$
-最后一行不可删：它的外微分正是 (6.1)–(6.2) 的角点辛项。若另外加入常数 $c_0,c_i$ 乘面积的 joint 泛函，closed-region 变分只再增加 $2c_0\delta\mu-2\sum_i c_i\delta\mu_i$；可加和规范取 $c_0=c_i=0$。第一项给真空 Einstein 方程；其余各项是初始零面、末面和角点的 symplectic sources。
+最后一行不可删：它参与形成 (6.2) 的共享角点 sector。若另外加入常数 $c_0,c_i$ 乘面积的 joint 泛函，closed-region 变分只再增加 $2c_0\delta\mu-2\sum_i c_i\delta\mu_i$；可加和规范取 $c_0=c_i=0$。第一项给真空 Einstein 方程；其余各项是初始零面、末面和角点的 symplectic sources。
 
 ## 5. 解空间的独立数据
 
@@ -411,19 +412,25 @@ $$
 $$
 其中 $\delta\sigma_A{}^B$ 已包含升指标的变分。
 $$
-把这些线性化量代入 (5.4)–(5.6) 解得 $\delta\mu_i,\delta\sigma_i,\delta\omega_i$，再反对称化 $\delta J_i$ 并代入 (6.2)，才是自由数据的辛积。$\delta U_v$ 是已知输入，不再独立指定。明确地，自由数据上的辛形式为
+把这些线性化量代入 (5.4)–(5.6) 解得 $\delta\mu_i,\delta\sigma_i,\delta\omega_i$，再反对称化 $\delta J_i$。$\delta U_v$ 是已知输入，不再独立指定。自由数据上的面贡献为
 $$
 \begin{aligned}
-16\pi G\,\Omega_{\rm init}
+16\pi G\,\Omega_{\rm init}^{\rm face}
 ={}&-\sum_i\int d\lambda_i\,d^2x\,
 \Big[\delta(2\kappa_i+\theta_i)\wedge\delta\mu_i
 -\delta(\mu_i\bar\sigma_i^{AB})\wedge\delta\bar q_{iAB}\\
-&\hspace{38mm}+2\delta(\mu_i\omega_A^i)\wedge\delta U_i^A\Big]
-+2\int_{\mathcal C_0}\delta\mu\wedge\delta\eta_0.
+&\hspace{38mm}+2\delta(\mu_i\omega_A^i)\wedge\delta U_i^A\Big].
 \end{aligned}
 \tag{5.7}
 $$
-所有变分都由上述线性化输运给出。末面 ADM 数据若需要，须另用完整特征发展映射求得，不能把面内输运当作 cap 映射。
+完整初值形式还必须加上
+$$
+16\pi G\,\Omega_{\rm init}
+=16\pi G\,\Omega_{\rm init}^{\rm face}
++2\int_{\mathcal C_0}\delta\mu\wedge\delta\eta_0
++16\pi G\sum_{i=u,v}\Omega_{\mathcal C_i}^{\rm sh}.
+$$
+共享角点 sector $\Omega_{\mathcal C_i}^{\rm sh}$ 不能删去。末面 ADM 数据若需要，须另用完整特征发展映射求得，不能把面内输运当作 cap 映射。
 
 ## 6. 总辛形式
 
@@ -433,19 +440,21 @@ $$
 $$
 \eta_i=\ln(-n\cdot k_i),\qquad i=u,v.
 $$
-由 (4.1)–(4.7)，
+若把共享角点 sector 取为
+$\Omega_{\mathcal C_i}^{\rm sh}=(8\pi G)^{-1}\int_{\mathcal C_i}\delta\mu_i\wedge\delta\eta_i$，则得到末面候选代表
 $$
 \boxed{
-\Omega_f
+\Omega_f^{\rm cand}
 =\int_{\Sigma_f}\delta\pi^{ij}\wedge\delta\gamma_{ij}
 +\frac1{8\pi G}\sum_{i=u,v}
 \int_{\mathcal C_i}\delta\mu_i\wedge\delta\eta_i.
 }
 \tag{6.1}
 $$
-这里两个末角点均使用正面积测度。若在 $\Sigma_f$ 上选用边缘 shift 在变分中保持为零的坐标，并令 $X_i=\ln a_i$，则 $\delta X_i=2\delta\eta_i$，于是
+这一候选不能单独用来定义初值代表；共享角点 sector 的一般形式仍须由完整 joint descent 核定。
+这里两个共享角点均使用正面积测度。若在 $\Sigma_f$ 上选用边缘 shift 在变分中保持为零的坐标，并令 $X_i=\ln a_i$，则 $\delta X_i=2\delta\eta_i$，于是
 $$
-\Omega_f
+\Omega_f^{\rm cand}
 =\int_{\Sigma_f}\delta\pi^{ij}\wedge\delta\gamma_{ij}
 +\frac1{16\pi G}\sum_{i=u,v}
 \int_{\mathcal C_i}\delta\mu_i\wedge\delta X_i.
@@ -453,25 +462,46 @@ $$
 $$
 $\mathcal C_0$ 不直接出现在末面代表中；它通过初始数据的角点匹配和 proper gauge 进入解空间。
 
-### 6.2 在初始零面上计算
+### 6.2 共享角点与初始代表
 
-把 (4.5) 沿两零面积分，并一致地分配 $C_i=(16\pi G)^{-1}\mu_i\delta X_i$ 的端点项，可得同一 $\Omega$ 的初始零面代表。定义
+$\mathcal C_u,\mathcal C_v$ 是初始特征面和末面共有的边界，不能把它们唯一分配给某一侧。Harlow–Wu descent 在两张面上给出同一个角点势：
 $$
-\eta_0=\ln\!\left(-\frac{k_u\cdot k_v}{2}\right).
+\theta_{\Sigma}\supset-\int_{\partial\Sigma}C.
 $$
-其完整初始代表为
+因此对共享角点 $\mathcal C_i$，
+$$
+\theta_i\supset-\int_{\mathcal C_i}C_i,
+\qquad
+\theta_f\supset-\int_{\mathcal C_i}C_i.
+$$
+该项在 $\theta_f-\theta_i$ 中相消，但同时贡献给两个预辛形式。记这个共享角点二形式为 $\Omega_{\mathcal C_i}^{\rm sh}$，则结构上
 $$
 \boxed{
+\Omega_f=\Omega_{\rm ADM}
++\sum_{i=u,v}\Omega_{\mathcal C_i}^{\rm sh},
+\qquad
 \Omega_{\rm init}
 =-\sum_{i=u,v}\delta J_i
-+\frac1{8\pi G}\int_{\mathcal C_0}\delta\mu\wedge\delta\eta_0,
++\Omega_{\mathcal C_0}
++\sum_{i=u,v}\Omega_{\mathcal C_i}^{\rm sh}.
 }
 \tag{6.2}
 $$
-其中 $J_i$ 是 (4.5) 的区域过去脸 source。整体负号来自把初始面视作未来演化问题的初值面；它与末面代表 (6.1) 在同一解（或线性化解）上相等。
-在无 shift、$a=-k_u\cdot k_v$ 的坐标中，$\eta_0=\ln(a/2)$，所以这也是 $\delta\mu\wedge\delta\ln a/(8\pi G)$。末角点的对应项已写在 (6.1)；若使用裸 EH 的零面端点代表，会看到不同的端点分配，但必须同时移动 $C_i$，不能只取其中一个。
+其中
+$$
+\Omega_{\mathcal C_0}
+=\frac1{8\pi G}\int_{\mathcal C_0}\delta\mu\wedge\delta\eta_0,
+\qquad
+\eta_0=\ln\!\left(-\frac{k_u\cdot k_v}{2}\right).
+$$
+相同的 $\Omega_{\mathcal C_i}^{\rm sh}$ 必须出现在 (6.1) 与 (6.2) 中；只把它放在末面代表中会破坏 $\Omega_{\rm init}=\Omega_f$。
 
-(6.1)–(6.2) 不是“两个独立 boost 对”的定理。$\eta_i,\eta_0$ 与 null-frame/lapse 的规范化有关；在 proper gauge 商中它可能被消去，也可能作为有荷边缘模保留。有限区间的末端项必须一起保留。
+(6.1) 写出的
+$$
+\Omega_{\mathcal C_i}^{\rm cand}
+=\frac1{8\pi G}\int_{\mathcal C_i}\delta\mu_i\wedge\delta\eta_i
+$$
+是一个候选极化，不应在未核对共享角点 descent 前直接等同于 $\Omega_{\mathcal C_i}^{\rm sh}$。Rosen 平面波检查表明，当前 $J_i$ 与这一候选项不能组成一致的初值代表；详见 §10 与 [regional-corner-rosen-check.wl](checks/regional-corner-rosen-check.wl)。因此 (6.1) 应视为末面候选代表，而 (6.2) 是包含共享角点 sector 的正确结构。
 
 ### 6.3 Null 数据下的 kinematic 扇区
 
@@ -574,9 +604,9 @@ $$
 
 ### 8.3 一个正则层上的具体约化
 
-取 §5.4 的双仿射标记，并假设解层正则、无偶然非微分同胚零模。以下给出条件性构造；它展示固定角度极化需要怎样的时间/空间投影，但不在本文中证明 cap 发展映射像的完整切空间刻画。已完成的物理约化见 §8.4。分两种极化讨论。
+取 §5.4 的双仿射标记，并假设解层正则、无偶然非微分同胚零模。以下给出条件性构造；它展示固定角度极化需要怎样的时间/空间投影，但不在本文中证明 cap 发展映射像的完整切空间刻画。§8.4 只给出与 Reisenberger 数据的比较，不是已完成的物理约化。分两种极化讨论。
 
-**极化 A：固定 joint angles。** 把 $\eta_0,\eta_u,\eta_v$ 作为固定的边界 frame 数据，即允许变分满足 $\delta\eta_j=0$。此时 (6.1)–(6.2) 的角点项全部消失，
+**极化 A：固定 joint angles。** 把 $\eta_0,\eta_u,\eta_v$ 作为固定的边界 frame 数据，即允许变分满足 $\delta\eta_j=0$。此时 (6.1) 的候选角点二形式消失；共享 sector 的一般形式仍须另核，
 $$
 \Omega_f=\int_{\Sigma_f}\delta\pi^{ij}\wedge\delta\gamma_{ij}.
 $$
@@ -631,7 +661,9 @@ $$
 $$
 但 (8.6) 只是扩展变量块，不是本文已构造的物理括号：在 §5.4 的 $a=1$、$\tau=s_u+s_v$ 标记中，$\eta_i=\tfrac12\ln(1/2)$、$\eta_0=\ln(1/2)$ 固定，不能独立变分；一般情况下 $\mu_i$ 又是末面诱导面积，不能脱离面积匹配和完整约束面把它当自由坐标。要保留物理角点对，必须另建可变 frame 的扩展相空间、势和匹配条件，并在匹配后求逆。本文不据此宣称物理角点括号已保留。
 
-### 8.4 Reisenberger 正则子域上的比较
+### 8.4 附注：Reisenberger 路线（非主线）
+
+> 本节仅保留为文献对照。后续研究不采用 Reisenberger 的端点极化，也不把证明区域 CPS 与其自由零数据括号的等价性作为目标；本节公式不参与主结论。
 
 本节在无焦散、无生成元交叉、两支面积参数均不退化的子域上比较区域数据与 Reisenberger 数据。固定两个末 cut 的面积密度和端点标架；选定共同仿射端长 $T>0$，不沿用 §5.4 的 $a|_{\rm initial}=1$。以下重建两支的仿射标记及初角点归一化，并区分扩展数据括号与尚待验证的区域物理括号。零 expansion 层不在这个坐标域中。
 
@@ -838,7 +870,7 @@ $$
 
 因此，本文有两层强度不同的结论：
 
-- 一般区域极化：(3.2)、(4.4)–(4.8)、(6.1)–(6.2) 给出统一作用量与预辛形式；
+- 一般区域极化：(3.2)、(4.4)–(4.8) 给出作用量与面源；(6.1) 是末面候选代表，(6.2) 给出必须同时包含共享角点 sector 的结构；
 - 面积参数正则子域：(8.7a)–(8.7d) 给出端点相容性、固定仿射端长的重建和换参变分；(8.8a) 给出共同重标记不变的扩展括号。区域二形式与文献二形式的拉回比较、全核以及端点泛函的 Hamilton 向量尚未证出。
 
 ## 9. 作用量与极化 ambiguity
@@ -857,13 +889,23 @@ $$
    $$
    ds^2=-2a\,du\,dv+b^2(dx^2+dy^2),\qquad \tau=u+v,
    $$
-   $a,b>0$ 为常数态参数，三个 cut 面积相同。则 $\eta_0=\ln(a/2)=2\eta_i$，由 (6.1)–(6.2)
+   $a,b>0$ 为常数态参数，三个 cut 面积相同。则 $\eta_0=\ln(a/2)=2\eta_i$，由共享角点结构
    $$
    \Omega=\frac1{8\pi G}\delta A\wedge\delta\ln a\neq0.
    $$
    所以“平直背景必有 $\Omega=0$”只适用于固定全部 moduli 的子族，不是完整相空间。球对称 Minkowski 族
    $ds^2=-2a\,du\,dv+[R+c(u-v)]^2d\Omega_2^2$ 也给出非零角点对。
-2. **Rosen plane wave**：$ds^2=-2du\,dv+(b+cv)^2(dx^2+dy^2)$。非零 expansion 在 $v$ 支，检验 (4.5) 的 spin-0 项和末角点符号。
+2. **Rosen 反例**：取
+   $$
+   ds^2=-2du\,dv+(b+cv)^2(dx^2+dy^2),\qquad u+v\le T.
+   $$
+   末面 $K_{ij}=0$，且 $\eta_0,\eta_u,\eta_v$ 不随 $b,c$ 变化，所以末面候选形式 $\Omega_f^{\rm cand}=0$。但按 (4.5)，
+   $$
+   16\pi G J_v=4cT\,\delta b+2cT^2\,\delta c,
+   \qquad
+   16\pi G\,\delta J_v=-4T\,\delta b\wedge\delta c,
+   $$
+   旧的初值代表会给出非零 $-\delta J_v$。这说明共享角点 sector 不能删去，且当前 $J_i$/端点记账也需重算。完整输出见 [regional-corner-rosen-check.wl](checks/regional-corner-rosen-check.wl)。
 3. **Minkowski + TT**：检验 spin-2 项 $-\mu\bar\sigma^{AB}\delta\bar q_{AB}$ 在一般非线性记号下回到线性引力波通量。
 4. **非零 twist**：平直时空中非平直类空角面可产生 $d\omega\neq0$；检验一般 shift 项 $2\omega_A\delta U^A$ 不可删。
 5. **角标签重标记**：$X=(1+\lambda)x$ 型变换必须同时改变 $\mu$ 和 $U^A$，使 $\theta=\mu^{-1}(\partial_\lambda\mu+\partial_A(\mu U^A))$ 不变。
@@ -875,20 +917,20 @@ $$
 
 - 三面三 corners 的完整作用量 (3.2)，包括各边界与 joint 的取向和归一化；
 - Harlow–Wu 边界势 $C_i=(16\pi G)^{-1}\mu_i\delta\ln a_i$ 和 null face source (4.5)；
-- 末面总辛形式 (6.1) 与零面角点代表 (6.2)；
+- 末面候选形式 (6.1)、共享角点结构 (6.2)，以及 Rosen 反例对旧初值代表的否定；
 - 一般非线性解数据的函数空间参数化 (5.3)；
 - proper-gauge/full-kernel 区分，以及正则层上固定 joint-angle 极化的候选 kernel (8.4) 和引力时间规范投影 (8.5)；
-- 在面积参数正则子域上得到端点相容性、固定端长的仿射标记重建、换参链式法则及共同重标记不变的扩展括号 (8.8a)；
+- 附注 §8.4 保留 Reisenberger 面积参数数据的换参公式；该路线不纳入主线，也不要求证明等价性；
 - 自由 joint-angle 的二维扩展块 bracket (8.6)，但明确它尚未成为物理相空间结论。
 
 **仍需具体计算：**
 
-- 证明 (8.4)–(8.5) 所需的固定-$\tau$ cap 发展映射像和切空间刻画；
-- 在当前固定末端极化上比较区域二形式与 Reisenberger 二形式，刻画区域全核；
+- 从完整 joint descent 计算共享角点 sector $\Omega_{\mathcal C_u}^{\rm sh},\Omega_{\mathcal C_v}^{\rm sh}$，并重算面端点项；
+- 在当前固定末端极化上比较修正后的区域二形式与 Reisenberger 二形式，刻画区域全核；
 - 检验 (8.8a) 的两个端点泛函是否具有满足区域配对式的切向 Hamilton 向量；
 - 证明 (8.4)–(8.5) 所需的固定-$\tau$ cap 发展映射像和切空间刻画。
 
-因此，本区域已得到完整作用量、预辛形式和特征初值重建。固定 joint-angle 的 ADM 投影仍是条件性构造；面积参数路线已消除共同仿射尺度的不确定性，但尚未完成区域预辛形式的求逆。下一步是在当前极化上计算二形式的拉回差及端点泛函的 Hamilton 配对，而不是推广极化或提前量子化。
+因此，本区域已得到完整作用量、特征初值重建和共享角点的正确结构；Rosen 反例说明旧的初值预辛形式不完整。下一步是重算共享角点与面端点的共同 descent，再完成区域预辛形式的求逆，而不是提前量子化。
 
 ## 参考文献
 

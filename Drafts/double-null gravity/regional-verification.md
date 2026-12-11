@@ -125,30 +125,34 @@ joint 变分含有 $2\eta\,\delta\mu$ 项，必须保留在 closed-region 变分
 
 ### 2.2 末面 $\Omega$ 的符号
 
-采用正面积测度和 $\delta\theta=\Omega$，末面代表为
+采用正面积测度和 $\delta\theta=\Omega$，末面候选代表为
 $$
 \boxed{
-\Omega_f=\int_{\Sigma_f}\delta\pi^{ij}\wedge\delta\gamma_{ij}
+\Omega_f^{\rm cand}=\int_{\Sigma_f}\delta\pi^{ij}\wedge\delta\gamma_{ij}
 +\frac1{8\pi G}\sum_i\int_{\mathcal C_i}\delta\mu_i\wedge\delta\eta_i.
 }
 \tag{V6}
 $$
 若末面坐标的物理变分保持边缘 shift 为零，则 $\delta X_i=2\delta\eta_i$，
 $$
-\Omega_f=\int_{\Sigma_f}\delta\pi^{ij}\wedge\delta\gamma_{ij}
+\Omega_f^{\rm cand}=\int_{\Sigma_f}\delta\pi^{ij}\wedge\delta\gamma_{ij}
 +\frac1{16\pi G}\sum_i\int_{\mathcal C_i}\delta\mu_i\wedge\delta X_i.
 \tag{V7}
 $$
-初始零面代表中
+共享角点 sector 必须同时进入初末两代表。记其为 $\Omega_{\mathcal C_i}^{\rm sh}$，则
+$$
+\Omega_f=\Omega_{\rm ADM}+\sum_i\Omega_{\mathcal C_i}^{\rm sh},
+$$
 $$
 \Omega_{\rm init}
 =-\sum_i\delta J_i
-+\frac1{8\pi G}\int_{\mathcal C_0}\delta\mu\wedge\delta\eta_0,
++\frac1{8\pi G}\int_{\mathcal C_0}\delta\mu\wedge\delta\eta_0
++\sum_i\Omega_{\mathcal C_i}^{\rm sh},
 \qquad
 \eta_0=\ln(-k_u\cdot k_v/2).
 \tag{V8}
 $$
-裸 EH 在使用不同零面端点取向时会出现相反的端点项；必须同时移动 $C_i$，不能只取裸端点。
+(V6) 是一种候选极化，不自动等于 (V8) 所需的共享 sector。裸 EH 在使用不同零面端点取向时会出现相反的端点项；必须同时移动 $C_i$，不能只取裸端点。
 
 ### 2.3 类空末面的 ADM 检查
 
@@ -175,7 +179,48 @@ $$
 $$
 \frac1{16\pi G}\sum_i\delta\int_{\mathcal C_i}\mu_i\delta X_i,
 $$
-在边缘 shift 的物理变分保持为零时得到 (V7)，一般情况下与 (V6) 等价。GHY 的精确项本身不改变 $\Omega$。
+在边缘 shift 的物理变分保持为零时得到 (V7)。一般情况下还须并入共享角点 sector 的 descent；不能仅凭 (V9) 宣称与 (V6) 等价。GHY 的精确项本身不改变 $\Omega$。
+
+### 2.4 Rosen 反例：共享角点不能删去
+
+取 Rosen 真空族
+$$
+ds^2=-2du\,dv+(b+cv)^2(dx^2+dy^2),\qquad u+v\le T,
+$$
+只变 $b,c$。末面 $v=T-u$ 的诱导度规为
+$$
+\gamma=\operatorname{diag}\big(2,(b+c(T-u))^2,(b+c(T-u))^2\big),
+$$
+直接计算得 $K_{ij}=0$，故 ADM 动量 $\pi^{ij}=0$。三个角点
+$$
+\eta_0=\ln(1/2),\qquad \eta_u=\eta_v=-\frac12\ln2
+$$
+均不随 $b,c$ 变化，因此末面候选形式 (V6) 给 $\Omega_f^{\rm cand}=0$。
+
+但按 (4.5)，
+$$
+16\pi G J_v
+=\int_0^T4c\,\delta r\,dv
+=4cT\,\delta b+2cT^2\,\delta c,
+$$
+$$
+16\pi G\,\delta J_v=-4T\,\delta b\wedge\delta c.
+$$
+旧的初值代表 (V8) 若不含共享角点 sector，就会给出非零 $-\delta J_v$，与末面结果矛盾。另一方面，直接作用量为
+$$
+16\pi G S_C=cT(2b+cT)V(2+\ln2),
+$$
+其二次变分为零，支持末面结果。
+
+因此结论是：$\mathcal C_u,\mathcal C_v$ 必须作为共享角点 sector 同时进入初末两代表；当前 $J_i$ 与端点项的具体记账也需重算。脚本 [regional-corner-rosen-check.wl](checks/regional-corner-rosen-check.wl) 已运行，关键输出为
+```text
+Final-cap extrinsic curvature = {0, 0, 0}
+delta eta_0 = delta eta_u = delta eta_v = 0
+16 Pi G J_v = 2*c*T*(2*db + dc*T)
+16 Pi G delta J_v (delta_b wedge delta_c coefficient) = -4*T
+16 Pi G Omega_init coefficient = 4*T
+16 Pi G Omega_f coefficient = 0
+```
 
 ## 3. 一般 null 数据与坐标检查
 
@@ -265,7 +310,7 @@ $$
 ### Reisenberger
 
 - [1211.3880v1](https://arxiv.org/abs/1211.3880v1)，p. 38 式 (117)：自由零数据的 symplectic 2-form，含角度—剪切混合项和端点项。
-- [0712.2541v4](https://arxiv.org/abs/0712.2541v4)，PDF pp. 2–4，式 (5)–(25)：自由零数据辛形式、$\operatorname{Diff}(S_0)$ kernel、(8) 的角点约束、(9)–(10) 的标量/向量括号，以及 (16) 的非线性 Beltrami 括号。式 (16) 使用文中的复化变分类和端点条件，不是任意实端点数据的实 Poisson 张量。本文 §8.4 只在这一特定正则子域上使用它。
+- [0712.2541v4](https://arxiv.org/abs/0712.2541v4)，PDF pp. 2–4，式 (5)–(25)：自由零数据辛形式、$\operatorname{Diff}(S_0)$ kernel、(8) 的角点约束、(9)–(10) 的标量/向量括号，以及 (16) 的非线性 Beltrami 括号。式 (16) 使用文中的复化变分类和端点条件，不是任意实端点数据的实 Poisson 张量。**附注：** 主笔记 §8.4 仅保留此路线作对照，不纳入研究主线，也不要求证明等价性。
 
 ### 真正的三面三角例子
 
@@ -306,14 +351,16 @@ PASS = True
 ```
 这复核了 (4.4a)–(4.5) 的分部积分；它是若干非平凡 metric jets 的精确抽查，不冒充一般恒等式的机器证明。
 
+第三个脚本 [regional-corner-rosen-check.wl](checks/regional-corner-rosen-check.wl) 给出 §2.4 的反例：末面 $K=0$、角点角恒定，而旧初值代表给出非零 $-\delta J_v$。它否定“共享角点可删去”的旧说法。
+
 ## 7. 未解决与未核验
 
-- **Verified（解析）:** 在固定共动角标签下对 $\rho_A=\rho_0v_A^2$ 变分得到 (8.7d)。独立检验取 Minkowski 球形零支：初球半径 $R$ 可变，末球半径 $R_{\rm end}\ne R$ 固定，$t=\ell/T$，$r=(1-t)R+tR_{\rm end}$，$v=r/R$。略去固定单位球面积二形式后，$\partial_R\rho|_t=2(1-t)r$，初端为 $2R$ 而末端为零；不能把固定 $v$ 的变分代替固定 $\ell$ 的变分。
+- **附注（非主线）—Verified（解析）:** 在固定共动角标签下对 $\rho_A=\rho_0v_A^2$ 变分得到 (8.7d)。独立检验取 Minkowski 球形零支：初球半径 $R$ 可变，末球半径 $R_{\rm end}\ne R$ 固定，$t=\ell/T$，$r=(1-t)R+tR_{\rm end}$，$v=r/R$。略去固定单位球面积二形式后，$\partial_R\rho|_t=2(1-t)r$，初端为 $2R$ 而末端为零；不能把固定 $v$ 的变分代替固定 $\ell$ 的变分。
 - **Verified（解析）:** 在 $p_A$ 非零且不变号的支上，$(\ln|p_A|)'=-I_A'$ 与端长积分给出 $p_A(1)=T^{-1}\int_1^{\bar v_A}e^{I_A(w)}dw$。固定 $T>0$ 后无共同仿射尺度待定；无剪切时回到 $(\bar v_A-1)/T$。不固定 $T$ 而也不给别的尺度规则时，$(p_A,T,a_0)\mapsto(c p_A,T/c,c^2a_0)$ 保持 (8.7b)–(8.7c)，不能据这两式唯一重建 $\eta_0$。
 - **Assumptions:** 以上比较采用固定仿射端长、无焦散、面积参数正则及固定末端面积二形式；没有固定 $a_0=1$。由扩展括号得到 (8.8a) 时，$f$ 是标量，$\nu_g$ 是固定在左末端的测试密度。两个泛函和所得积分均在共同重标记下不变。
-- **Not verified:** 尚未证明 (6.2) 拉回后等于文献二形式，也未排除固定 $s_L=\mathrm{id}$ 后的剩余零模。若 (8.8a) 是物理括号，则 $X_{\lambda[g]}(\rho_0d^2\theta)=8\pi G\nu_g$ 且 $2X_{\lambda[g]}\ln\bar v_L=-X_{\lambda[g]}\ln\rho_0$；这是切向性的必要条件，不是完整 Hamilton 向量。两支端点条件及 $\Omega_{\rm init}(\delta,X_F)=\delta F$ 对全部允许变分的检验仍缺。
+- **Not verified:** 共享角点 sector $\Omega_{\mathcal C_i}^{\rm sh}$ 的一般形式尚未从完整 joint descent 算出；Rosen 反例说明当前面源与端点记账必须重算。亦未证明修正后的 (6.2) 拉回后等于文献二形式，未排除固定 $s_L=\mathrm{id}$ 后的剩余零模。若 (8.8a) 是物理括号，则 $X_{\lambda[g]}(\rho_0d^2\theta)=8\pi G\nu_g$ 且 $2X_{\lambda[g]}\ln\bar v_L=-X_{\lambda[g]}\ln\rho_0$；这是切向性的必要条件，不是完整 Hamilton 向量。
 - (8.4)–(8.5) 是固定 joint-angle 极化的条件性构造；固定-$\tau$ cap 发展映射像的切空间刻画尚未证明。
 - (8.5) 的 $C^{-1}$ 是约束线性化的逆算子，但尚未对一般角向依赖求出其积分核函数。
-- §5.4 给出把自由 profiles（包括 $\mathcal N_v$ 的 shift profile）拉回 (6.2) 的输运算法；两侧 mixed evolution 的具体辛耦合尚未在一般解上求值。
+- §5.4 给出自由 profiles（包括 $\mathcal N_v$ 的 shift profile）的面源输运；共享角点 sector 及两侧 mixed evolution 的具体辛耦合尚未在一般解上求值。
 - (8.6) 只是二维扩展块括号；本文未把它宣称为物理角点括号。
 - 本会话已实际运行两个 Wolfram 脚本；xAct 组件尝试未成功，未把 xAct 列为独立实现。
