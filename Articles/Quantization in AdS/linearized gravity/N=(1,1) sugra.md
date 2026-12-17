@@ -1,4 +1,4 @@
-Consider the action of $\displaystyle{\mathcal{N}=1}$ sugra (after eliminating the auxiliary fields):
+Consider the action of $\displaystyle{\mathcal{N}=(1,1)}$ sugra (after eliminating the auxiliary fields):
 
 $$\begin{align}
 S_{R} & =\dfrac{1}{16\pi G}\int _{M_{R}}\mathrm{d}^{3}x\sqrt{ -g }\left(R+2+\mathcal{L}_{\psi}+\mathcal{L}_{\psi ^{4}}\right) \\

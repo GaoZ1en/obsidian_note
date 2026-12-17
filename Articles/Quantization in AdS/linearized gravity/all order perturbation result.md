@@ -152,7 +152,7 @@ Consider the vacuum-subtracted Noether charge corresponding to the diffeomorphis
 $$\begin{align}
 H_{\xi}[g] & =\mathcal{Q}_{\xi}[g]-\mathcal{Q}_{\xi}[g^{(0)}] \\
 \mathcal{Q}_{\xi}[g] & =X_{\xi}\cdot \theta-\alpha _{\xi} \\
- & =-\dfrac{2}{\kappa ^{2}}\int _{\partial \Sigma}\mathrm{d}x\sqrt{ h }\tau ^{\alpha}\xi ^{\beta}\left(-K_{\alpha \beta}+K\gamma _{\alpha \beta}-\gamma _{\alpha \beta}\right) \\
+ & =\dfrac{2}{\kappa ^{2}}\int _{\partial \Sigma}\mathrm{d}x\sqrt{ h }\tau ^{\alpha}\xi ^{\beta}\left(-K_{\alpha \beta}+K\gamma _{\alpha \beta}-\gamma _{\alpha \beta}\right) \\
 X_{\xi} & =\int _{M}\mathrm{d}^{3}x\mathcal{L}_{\xi}g_{\mu \nu} \dfrac{\delta}{\delta g_{\mu \nu}}
 \end{align}$$
 

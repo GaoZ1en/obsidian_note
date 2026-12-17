@@ -4,43 +4,17 @@ The eom of linearized gravity around a background metric $\displaystyle{g^{(0)}_
 
 $$\begin{align}
 -h +\frac{1}{2}\nabla ^{(0)2}h-\frac{1}{2}\nabla ^{(0)}_{\mu}\nabla ^{(0)}_{\nu}h^{\mu \nu} & =0 \\
--h_{\mu \nu}+g^{(0)}_{\mu \nu}h-\frac{1}{2}\nabla ^{(0)2}h_{\mu \nu}+\frac{1}{2}\nabla ^{(0)}_{(\mu}(\nabla ^{(0)}_{\rho}h_{\nu)}^{~\rho}-\frac{1}{2}\nabla ^{(0)}_{\nu)}h) & =0
+-h_{\mu \nu}+g^{(0)}_{\mu \nu}h-\frac{1}{2}\nabla ^{(0)2}h_{\mu \nu}+\nabla ^{(0)}_{(\mu}(\nabla ^{(0)}_{\rho}h_{\nu)}^{~\rho}-\frac{1}{2}\nabla ^{(0)}_{\nu)}h) & =0
 \end{align}$$
 
-here we assume that the de Donder gauge condition can be always be imposed (at least onshell)
-
-$$\begin{align}
-\nabla ^{(0)}_{\rho}h_{\nu}^{\rho}-\frac{1}{2}\nabla ^{(0)}_{\nu}h & =0
-\end{align}$$
-
----
-
-This is equivalent that for a general solution $\displaystyle{h_{\mu \nu}}$, we can always find a gauge transformation $\displaystyle{\xi _{\mu}}$ such that
-
-$$\begin{align}
-\nabla ^{(0)}_{\rho}(h_{\nu}^{~\rho}+\nabla ^{(0)} _{\nu}\xi ^{\rho}+\nabla ^{(0)\rho}\xi ^{(0)}_{\nu})-\frac{1}{2}\nabla ^{(0)}_{\nu}(h+2\nabla ^{(0)}_{\sigma}\xi ^{\sigma}) & =0 \\
-\implies \nabla ^{(0)2}\xi ^{\rho}+R_{\nu \rho}\xi ^{(0)\rho} & =-\left(\nabla ^{(0)}_{\rho}h_{\nu}^{~\rho}-\frac{1}{2}\nabla ^{(0)}_{\nu}h\right)
-\end{align}$$
-
-this is a linear hyperbolic equation for $\displaystyle{\xi _{\mu}}$, thus we can always find a solution at least locally.
-
----
-
-Then the eom can be simplified as
-
-$$\begin{align}
-h & =0 \\
-\nabla ^{(0)2}h_{\mu \nu} +2h_{\mu \nu}  & =0
-\end{align}$$
-
-since $\displaystyle{h_{\mu \nu}}$ is traceless, we can further impose the transverse condition
+here we impose the TT gauge onshell
 
 $$\begin{align}
 h & =0 \\
 \nabla ^{(0)}_{\mu}h^{\mu \nu} & =0
 \end{align}$$
 
-and only consider the traceless transverse modes. Thus the eom we need to solve are
+Thus the eom we need to solve are
 
 $$\begin{align}
 \nabla ^{(0)2}h_{\mu \nu} +2h_{\mu \nu}  & =0 \\
@@ -61,7 +35,7 @@ $$\begin{align}
  & =0
 \end{align}$$
 
-thus there are two braches of solutions, which are called left-moving massless mode and right-moving massless mode respectively, denoted as $\displaystyle{h^{L}_{\mu \nu}}$ and $\displaystyle{h^{R}_{\mu \nu}}$. (However the discussion here has no relation with below discussion of linearized solutions)
+thus there are two braches of solutions, which are called left-moving massless mode and right-moving massless mode respectively, denoted as $\displaystyle{h^{L}_{\mu \nu}}$ and $\displaystyle{h^{R}_{\mu \nu}}$.
 
 # Linearized Solutions
 
@@ -103,7 +77,7 @@ using the fact that
 $$\begin{align}
 \nabla _{\mu}\xi _{a,\nu} & =-\varepsilon _{\mu \nu \rho}\xi _{a}^{\rho} \\
 \nabla _{\mu}\bar{\xi}_{a,\nu} & =\varepsilon _{\mu \nu \rho}\bar{\xi}_{a}^{\rho} \\
-g_{\mu \nu} & =2\xi _{-1}^{\mu}\xi _{1}^{\nu}+2\xi _{1}^{\mu}\xi _{-1}^{\nu}-4\xi _{0}^{\mu}\xi_{0}^{\nu} \\
+g^{\mu \nu} & =2\xi _{-1}^{\mu}\xi _{1}^{\nu}+2\xi _{1}^{\mu}\xi _{-1}^{\nu}-4\xi _{0}^{\mu}\xi_{0}^{\nu} \\
  & =2\bar{\xi}_{-1}^{\mu}\bar{\xi}_{1}^{\nu}+2\bar{\xi}_{1}^{\mu}\bar{\xi}_{-1}^{\nu}-4\bar{\xi}_{0}^{\mu}\bar{\xi}_{0}^{\nu} \\
 \varepsilon ^{\mu \nu \rho}\varepsilon _{\alpha \beta \gamma} & =-(\delta ^{\mu}_{\alpha}\delta ^{\nu}_{\beta}\delta ^{\rho}_{\gamma}+\delta ^{\mu}_{\beta}\delta ^{\nu}_{\gamma}\delta ^{\rho}_{\alpha}+\delta ^{\mu}_{\gamma}\delta ^{\nu}_{\alpha}\delta ^{\rho}_{\beta}-\delta ^{\mu}_{\alpha}\delta ^{\nu}_{\gamma}\delta ^{\rho}_{\beta}-\delta ^{\mu}_{\beta}\delta ^{\nu}_{\alpha}\delta ^{\rho}_{\gamma}-\delta ^{\mu}_{\gamma}\delta ^{\nu}_{\beta}\delta ^{\rho}_{\alpha}) \\
 \varepsilon ^{\mu \nu \rho}\varepsilon _{\alpha \beta \rho} & =-(\delta ^{\mu}_{\alpha}\delta ^{\nu}_{\beta}-\delta ^{\mu}_{\beta}\delta ^{\nu}_{\alpha})
@@ -146,7 +120,7 @@ which corresponds to the left-moving massless mode, and
 
 $$\begin{align}
 \mathcal{C}h_{\mu \nu} & =0 \\
-\mathcal{\bar{C}}h_{\mu \nu} & =-2
+\mathcal{\bar{C}}h_{\mu \nu} & =-2h_{\mu \nu}
 \end{align}$$
 
 which corresponds to the right-moving massless mode. Since one of the Casimir vanishes, thus the highest weight representation can be constructed by applying only one copy of lowering operators. For the left/right-moving massless mode $\displaystyle{h_{L/R,0,0}^{\mu \nu}}$ with positive frequency, which corresponds to the highest weight state with $\displaystyle{h=2,\bar{h}=0}$/$\displaystyle{h=0,\bar{h}=2}$, we have the following equations
@@ -258,12 +232,12 @@ A_{R,0}^{\mu} & =\frac{e^{-2it}}{1+r^{2}}\xi_{1}^{\mu}
 and they satisfies the highest weight conditions
 
 $$\begin{align}
-\mathcal{L}_{\xi _{a}}A_{L,0}^{\mu} & =0, a=0,\pm 1 \\
-\mathcal{L}_{\bar{\xi}_{0}}A_{L,0}^{\mu} & =-iA_{L,0}^{\mu} \\
-\mathcal{L}_{\bar{\xi}_{1}}A_{L,0}^{\mu} & =0 \\
-\mathcal{L}_{\xi _{0}}A_{R,0}^{\mu} & =-iA_{R,0}^{\mu} \\
-\mathcal{L}_{\xi _{1}}A_{R,0}^{\mu} & =0 \\
-\mathcal{L}_{\bar{\xi}_{a}}A_{R,0}^{\mu} & =0, a=0,\pm 1
+\mathcal{L}_{\bar{\xi} _{a}}A_{L,0}^{\mu} & =0, a=0,\pm 1 \\
+\mathcal{L}_{\xi_{0}}A_{L,0}^{\mu} & =-iA_{L,0}^{\mu} \\
+\mathcal{L}_{\xi_{1}}A_{L,0}^{\mu} & =0 \\
+\mathcal{L}_{\bar{\xi} _{0}}A_{R,0}^{\mu} & =-iA_{R,0}^{\mu} \\
+\mathcal{L}_{\bar{\xi} _{1}}A_{R,0}^{\mu} & =0 \\
+\mathcal{L}_{\xi_{a}}A_{R,0}^{\mu} & =0, a=0,\pm 1
 \end{align}$$
 
 which are just the half of the highest weight conditions for linearized gravity, thus we can just "square" the highest weight state of Maxwell theory to get the highest weight state of linearized gravity as
@@ -337,7 +311,7 @@ $$\begin{align}
 \end{align}$$
 
 $$\begin{align}
-\mathcal{L}_{\xi_{1}}h^{tt}_{\lambda,0} & =-\frac{i}{2}e^{-i(\omega-1)t}e^{i(m-1)\phi}(1+r^{2})^{1/2}\left(\partial _{r}f^{tt}+\frac{(\omega+m+2)r^{2}+m}{r(1+r^{2})}f^{tt}-\frac{2i}{(1+r^{2})^{2}}f^{r}-\frac{2r}{1+r^{2}}f^{\phi}\right) \\
+\mathcal{L}_{\xi_{1}}h^{tt}_{\lambda,0} & =-\frac{i}{2}e^{-i(\omega-1)t}e^{i(m-1)\phi}(1+r^{2})^{1/2}\left(\partial _{r}f^{tt}+\frac{(\omega+m+2)r^{2}+m}{r(1+r^{2})}f^{tt}-\frac{2i}{(1+r^{2})^{2}}f^{tr}-\frac{2r}{1+r^{2}}f^{t\phi}\right) \\
 \mathcal{L}_{\xi _{1}}h^{tr}_{\lambda,0} & =-\frac{i}{2}e^{-i(\omega-1)t}e^{i(m-1)\phi}(1+r^{2})^{1/2}\left(-if^{tt}+\partial _{r}f^{tr}+\frac{(\omega+m)r^{2}+m}{r(1+r^{2})}f^{tr}+if^{t\phi}-\frac{i}{(1+r^{2})^{2}}f^{rr}-\frac{r}{1+r^{2}}f^{r\phi}\right) \\
 \mathcal{L}_{\xi_{1}}h_{\lambda,0}^{t\phi} & =-\frac{i}{2}e^{-i(\omega-1)t}e^{i(m-1)\phi}(1+r^{2})^{1/2}\left( -\frac{1}{r}f^{tt}-\frac{i}{r^{2}(1+r^{2})}f^{tr}+\partial _{r}f^{t\phi}+\frac{(\omega+m+2)r^{2}+(m+1)}{r(1+r^{2})}f^{t\phi}-\frac{i}{(1+r^{2})^{2}}f^{r\phi}-\frac{r}{1+r^{2}}f^{\phi \phi} \right) \\
 \mathcal{L}_{\xi_{1}}h_{\lambda,0}^{rr} & =-\frac{i}{2}e^{-i(\omega-1)t}e^{i(m-1)\phi}(1+r^{2})^{1/2}\left(-2if^{tr}+\partial _{r}f^{rr}+\frac{(\omega+m-2)r^{2}+m}{r(1+r^{2})}f^{rr}+2if^{r\phi}\right) \\
@@ -346,8 +320,8 @@ $$\begin{align}
 \end{align}$$
 
 $$\begin{align}
-\mathcal{L}_{\bar{\xi}_{1}}h_{\lambda,0}^{tt} & =-\frac{i}{2}e^{-i(\omega-1)t}e^{i(m+1)\phi}(1+r^{2})^{1/2}\left(\partial _{r}f^{tt}+\frac{(\omega-m+2)r^{2}-m}{r(1+r^{2})}f^{tt}-\frac{2i}{(1+r^{2})^{2}}f^{tr}+\frac{2r}{1+r^{2}}f^{r\phi}\right) \\
-\mathcal{L}_{\bar{\xi}_{1}}h_{\lambda,0}^{tr} & =-\frac{i}{2}e^{-i(\omega-1)t}e^{i(m+1)\phi}(1+r^{2})^{1/2}\left(-if^{tt}+\partial _{r}f^{rr}+\frac{(\omega-m)r^{2}-m}{r(1+r^{2})}f^{tr}-if^{t\phi}-\frac{i}{(1+r^{2})^{2}}f^{rr}+\frac{r}{1+r^{2}}f^{r\phi}\right) \\
+\mathcal{L}_{\bar{\xi}_{1}}h_{\lambda,0}^{tt} & =-\frac{i}{2}e^{-i(\omega-1)t}e^{i(m+1)\phi}(1+r^{2})^{1/2}\left(\partial _{r}f^{tt}+\frac{(\omega-m+2)r^{2}-m}{r(1+r^{2})}f^{tt}-\frac{2i}{(1+r^{2})^{2}}f^{tr}+\frac{2r}{1+r^{2}}f^{t\phi}\right) \\
+\mathcal{L}_{\bar{\xi}_{1}}h_{\lambda,0}^{tr} & =-\frac{i}{2}e^{-i(\omega-1)t}e^{i(m+1)\phi}(1+r^{2})^{1/2}\left(-if^{tt}+\partial _{r}f^{tr}+\frac{(\omega-m)r^{2}-m}{r(1+r^{2})}f^{tr}-if^{t\phi}-\frac{i}{(1+r^{2})^{2}}f^{rr}+\frac{r}{1+r^{2}}f^{r\phi}\right) \\
 \mathcal{L}_{\bar{\xi}_{1}}h_{\lambda,0}^{t\phi} & =-\frac{i}{2}e^{-i(\omega-1)t}e^{i(m+1)\phi}(1+r^{2})^{1/2}\left(\frac{1}{r}f^{tt}+\frac{i}{r^{2}(1+r^{2})}f^{tr}+\partial _{r}f^{t\phi}+\frac{(\omega-m+2)r^{2}-(m-1)}{r(1+r^{2})}f^{t\phi}-\frac{i}{(1+r^{2})^{2}}f^{r\phi}+\frac{r}{1+r^{2}}f^{\phi \phi}\right) \\
 \mathcal{L}_{\bar{\xi}_{1}}h_{\lambda,0}^{rr} & =-\frac{i}{2}e^{-i(\omega-1)t}e^{i(m+1)\phi}(1+r^{2})^{1/2}\left(-2if^{tr}+\partial _{r}f^{rr}+\frac{(\omega-m-2)r^{2}-m}{r(1+r^{2})}f^{rr}-2if^{r\phi}\right) \\
 \mathcal{L}_{\bar{\xi}_{1}}h_{\lambda,0}^{r\phi} & =-\frac{i}{2}e^{-i(\omega-1)t}e^{i(m+1)\phi}(1+r^{2})^{1/2}\left(\frac{1}{r}f^{tr}-if^{t\phi}+\frac{i}{r^{2}(1+r^{2})}f^{rr}+\partial _{r}f^{r\phi}+\frac{(\omega-m)r^{2}-(m-1)}{r(1+r^{2})}f^{r\phi}-if^{\phi \phi}\right) \\
@@ -387,14 +361,14 @@ for $\displaystyle{h_{L,0}^{\mu \nu}}$, we have
 
 $$\begin{align}
 \mathcal{L}_{\xi_{0}}h_{L,0}^{\mu \nu} & =-\frac{i}{2}(\omega+m)h_{L,0}^{\mu \nu}=-2ih_{L,0}^{\mu \nu} \\
-\mathcal{L}_{\bar{\xi}_{0}}h_{L,0}^{\mu \nu} & =-\frac{i}{2}(\omega-m)h_{R,0}^{\mu \nu}=0 \\
+\mathcal{L}_{\bar{\xi}_{0}}h_{L,0}^{\mu \nu} & =-\frac{i}{2}(\omega-m)h_{L,0}^{\mu \nu}=0 \\
 \implies \omega & =m=2
 \end{align}$$
 
 then
 
 $$\begin{align}
-\partial _{r}f^{tt}+\frac{(\omega+m+2)r^{2}+m}{r(1+r^{2})}f^{tt}-\frac{2i}{(1+r^{2})^{2}}f^{r}-\frac{2r}{1+r^{2}}f^{\phi} & =0 \\
+\partial _{r}f^{tt}+\frac{(\omega+m+2)r^{2}+m}{r(1+r^{2})}f^{tt}-\frac{2i}{(1+r^{2})^{2}}f^{tr}-\frac{2r}{1+r^{2}}f^{t\phi} & =0 \\
 -if^{tt}+\partial _{r}f^{tr}+\frac{(\omega+m)r^{2}+m}{r(1+r^{2})}f^{tr}+if^{t\phi}-\frac{i}{(1+r^{2})^{2}}f^{rr}-\frac{r}{1+r^{2}}f^{r\phi} & =0 \\
  -\frac{1}{r}f^{tt}-\frac{i}{r^{2}(1+r^{2})}f^{tr}+\partial _{r}f^{t\phi}+\frac{(\omega+m+2)r^{2}+(m+1)}{r(1+r^{2})}f^{t\phi}-\frac{i}{(1+r^{2})^{2}}f^{r\phi}-\frac{r}{1+r^{2}}f^{\phi \phi}  & =0 \\
 -2if^{tr}+\partial _{r}f^{rr}+\frac{(\omega+m-2)r^{2}+m}{r(1+r^{2})}f^{rr}+2if^{r\phi} & =0 \\
@@ -403,8 +377,8 @@ $$\begin{align}
 \end{align}$$
 
 $$\begin{align}
-\partial _{r}f^{tt}+\frac{(\omega-m+2)r^{2}-m}{r(1+r^{2})}f^{tt}-\frac{2i}{(1+r^{2})^{2}}f^{tr}+\frac{2r}{1+r^{2}}f^{r\phi} & =0 \\
--if^{tt}+\partial _{r}f^{rr}+\frac{(\omega-m)r^{2}-m}{r(1+r^{2})}f^{tr}-if^{t\phi}-\frac{i}{(1+r^{2})^{2}}f^{rr}+\frac{r}{1+r^{2}}f^{r\phi} & =0 \\
+\partial _{r}f^{tt}+\frac{(\omega-m+2)r^{2}-m}{r(1+r^{2})}f^{tt}-\frac{2i}{(1+r^{2})^{2}}f^{tr}+\frac{2r}{1+r^{2}}f^{t\phi} & =0 \\
+-if^{tt}+\partial _{r}f^{tr}+\frac{(\omega-m)r^{2}-m}{r(1+r^{2})}f^{tr}-if^{t\phi}-\frac{i}{(1+r^{2})^{2}}f^{rr}+\frac{r}{1+r^{2}}f^{r\phi} & =0 \\
 \frac{1}{r}f^{tt}+\frac{i}{r^{2}(1+r^{2})}f^{tr}+\partial _{r}f^{t\phi}+\frac{(\omega-m+2)r^{2}-(m-1)}{r(1+r^{2})}f^{t\phi}-\frac{i}{(1+r^{2})^{2}}f^{r\phi}+\frac{r}{1+r^{2}}f^{\phi \phi} & =0 \\
 -2if^{tr}+\partial _{r}f^{rr}+\frac{(\omega-m-2)r^{2}-m}{r(1+r^{2})}f^{rr}-2if^{r\phi} & =0 \\
 \frac{1}{r}f^{tr}-if^{t\phi}+\frac{i}{r^{2}(1+r^{2})}f^{rr}+\partial _{r}f^{r\phi}+\frac{(\omega-m)r^{2}-(m-1)}{r(1+r^{2})}f^{r\phi}-if^{\phi \phi} & =0 \\
@@ -475,10 +449,10 @@ $$\begin{align}
 \implies C & =8\sqrt{ 3G }
 \end{align}$$
 
-where the symplectic form is given by
+where the symplectic form is given by (boundary terms vanishes when BH asymptotic boundary conditions are imposed)
 
 $$\begin{align}
-\omega & =-\frac{1}{32\pi G}\int _{\Sigma}\mathrm{d}^{2}x\sqrt{ \sigma ^{(0)} }\tau _{\mu}\delta h^{\nu \rho}\wedge \nabla ^{(0)\mu}\delta h_{\nu \rho}+\frac{1}{16\pi G}\int _{\partial \Sigma}\mathrm{d}x\sqrt{ h^{(0)} }\tau _{\mu}n_{\nu}\delta h^{\mu}_{~\rho}\wedge \delta h^{\nu \rho}
+\omega & =-\frac{1}{32\pi G}\int _{\Sigma}\mathrm{d}^{2}x\sqrt{ \sigma ^{(0)} }\tau _{\mu}\delta h^{\nu \rho}\wedge \nabla ^{(0)\mu}\delta h_{\nu \rho}
 \end{align}$$
 
 and the descendants

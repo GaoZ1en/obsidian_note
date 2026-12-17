@@ -93,8 +93,7 @@ h^{(+)}_{ab,n,\bar n}&=\begin{pmatrix}
 Entries containing $\displaystyle{\phi_{m,\bar n}}$ with $\displaystyle{m<0}$ are omitted. Using the symplectic form
 
 $$\begin{align}
-\omega & =-\frac{1}{32\pi G}\int _{\Sigma}\mathrm{d}^{2}x\sqrt{ \sigma ^{(0)} }\tau _{\mu}\delta h^{\nu \rho}\wedge \nabla ^{(0)\mu}\delta h_{\nu \rho} \\
- & +\frac{1}{16\pi G}\int _{\partial \Sigma}\mathrm{d}x\sqrt{ h^{(0)} }\tau _{\mu}n_{\nu}\delta h^{\mu}_{~\rho}\wedge \delta h^{\nu \rho}
+\omega & =-\frac{1}{32\pi G}\int _{\Sigma}\mathrm{d}^{2}x\sqrt{ \sigma ^{(0)} }\tau _{\mu}\delta h^{\nu \rho}\wedge \nabla ^{(0)\mu}\delta h_{\nu \rho}
 \end{align}$$
 
 and the normalized primary coefficient $\displaystyle{8\sqrt{6\pi G}}$ in the $\displaystyle{\phi_{0,0}}$ convention, the unnormalized modes satisfy

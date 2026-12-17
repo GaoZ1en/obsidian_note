@@ -19,7 +19,8 @@ $$\begin{align}
 \delta S & =\int _{\gamma}\mathrm{d}\tau E_{\mu} \delta x^{\mu}+\theta|_{\tau _{f}}-\theta|_{\tau _{i}} \\
 E_{\sigma} & =-mg_{\lambda \sigma}\left( \frac{\mathrm{d}^{2}x^{\lambda}}{\mathrm{d}\tau ^{2}}+\Gamma ^{\lambda}_{~\mu \nu}(x) \frac{\mathrm{d}x^{\mu}}{\mathrm{d}\tau} \frac{\mathrm{d}x^{\nu}}{\mathrm{d}\tau}\right) \\
 \theta & =mg_{\mu \nu} \frac{\mathrm{d}x^{\mu}}{\mathrm{d}\tau}\delta x^{\nu} \\
-\implies \omega & =m\delta\left(g_{\mu \nu} \frac{\mathrm{d}x^{\mu}}{\mathrm{d}\tau}\right)\wedge \mathrm{d}x^{\nu}
+\implies \omega & =m\delta\left(g_{\mu \nu} \frac{\mathrm{d}x^{\mu}}{\mathrm{d}\tau}\right)\wedge \delta  \\
+x^{\nu}
 \end{align}$$
 
 the eom reads, with $x^{\mu}=(t,r,\phi)$ and $\dot{x}^{\mu}=\mathrm{d}x^{\mu}/\mathrm{d}\tau$,

@@ -27,7 +27,14 @@ h_{\mu\nu} &=\sum_{n\ge 0}\left(a_{-,n}h_{-,n,\mu\nu}+a_{-,n}^{\dagger}h^*_{-,n,
 [a_{+,\bar n},a_{+,\bar m}^{\dagger}]&=\delta_{\bar n\bar m}.
 \end{align}$$
 
-The Brown-York response of the left branch has the boundary form
+With the outward normal and $K_{ab}=\frac12(\mathcal L_n g)_{ab}$ on the cutoff surface, write
+
+$$\begin{align}
+\mathcal B_{ab}&=K_{ab}-K\gamma_{ab}+\gamma_{ab}=-\Pi_{ab}, & T_{ab}^{\mathrm{BY}}&=\frac{1}{4G}\lim_{R\to\infty}\mathcal B_{ab},\\
+H_\xi&=-\frac{1}{2\pi}\int_{\partial\Sigma}\mathrm d\phi\,\sqrt q\,\tau^a\xi^b T_{ab}^{\mathrm{BY}}.
+\end{align}$$
+
+Here $q$ and the future unit normal $\tau^a$ refer to a constant-time circle in the boundary cylinder. Denote the boundary limit of the first variation of $\mathcal B$ by $\mathcal B^{(1)}[h]$. For the left branch
 
 $$\begin{align}
 \mathcal{B}^{(1)}[h_{-,n}] &=C_n e^{-i(n+2)u}\mathrm{d}u^2,\\
