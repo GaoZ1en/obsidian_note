@@ -2,14 +2,25 @@ Complexity should only appear when it is intrinsic to the problem
 
 ## TODO
 
-1. consider how to do canonical quantization in CPS without explicit mode expansion.
+1. Consider the following regulated action
+
+$$\begin{align}
+S_{R} & =\dfrac{1}{16\pi G}\int _{M_{R}}\mathrm{d}^{3}x\sqrt{ -g }(R+2)+\dfrac{1}{8\pi G}\int _{\Gamma _{R}}\mathrm{d}^{2}x\sqrt{ -\gamma }(K^{\Gamma}-1) \\
+ & -\dfrac{1}{8\pi G}\int _{\Sigma _{f,R}-\Sigma _{i,R}}\mathrm{d}^{2}x\sqrt{ \sigma }K^{\Sigma}+\dfrac{1}{8\pi G}\int _{\partial \Sigma _{f,R}-\partial \Sigma _{i,R}}\mathrm{d}x\sqrt{ h }\eta \\
+ & -\dfrac{1}{2}\int _{M_{R}}\mathrm{d}^{3}x\sqrt{ -g }\phi(-\nabla ^{2}+m^{2})^{\alpha}\phi+(\dots)
+\end{align}$$
+
+2. gradient flow on CPS
+3. asymptotic flat
+
+4. consider how to do canonical quantization in CPS without explicit mode expansion.
 	1. motivations
 		1. linear mode decomposition cannot be the intrinsic definition of the exact interacting phase space
 		2. Cauchy data and charctertis data are different representations of the same evolution problem
 		3. a more natural formalism for gluing
 		4. fock space factorization fails generally
 		5. generic spacetime has no preferred positive-frequency decomposition
-2. perturbiner
+5. perturbiner
 	1. a "novel" perturbation method that construct the CPS-normalized multiparticle solution map
 
 然后量子化是下一层，而不是混在 definition 里。

@@ -86,3 +86,20 @@
 本次决定是将以上全部现存路线作为历史材料保存，不再维护其中任何一支为 active programme。保留反例、限定结果、旧任务与未完成边界，使以后能回查“为什么换对象／换问题”，而不是只留下后来成功的叙述。
 
 横向找模型请用 [主题索引](TOPICS.md)；查具体迁移路径、文件保存和已有缺失请用 [归档核对](archive/README.md)。本次未重新运行公式或符号证明检查。
+
+## Historical Research Principles
+
+以下原文移自本目录的 `AGENTS.md`，记录旧路线的研究约定，不约束归档后新增的独立研究。
+
+- Start from independently defined regional and global observable algebras.
+- Derive regional dynamics and interface data from the regional actions or CPS; do not define gluing by a state, mode expansion, or regulator.
+- Specify the interface type and its admissible data before constructing the regional objects.
+- Keep the common interface data prescribed in each region, then release it in the sum of the regional actions.
+- Derive continuity, oriented flux or transmission matching, and gauge constraints from this release.
+- Build each regional observable algebra from regional data only, including any response, transport, charge, or boundary information needed for composition.
+- Define the sewing relation on the product of the regional objects and construct the induced map to the independently defined global algebra.
+- Determine the sewing map's domain, kernel, image, exactness, and associativity rather than assuming a tensor-product identification.
+- In gauge theory, do not perform gauge reduction or quotient gauge directions; retain the full presymplectic space and its degenerate directions throughout regional construction and sewing.
+- Keep gauge degeneracies explicit alongside the active cut action, interface charge sectors, transition data, electric flux, and crossing Wilson generators; do not assume the presymplectic form is invertible.
+- Treat timelike, null, and spacelike interfaces through their own boundary-history, characteristic, or Cauchy-data problems.
+- Keep state restriction, representation choice, mode expansion, partial trace, KMS, and entropy downstream of observable-algebra sewing.

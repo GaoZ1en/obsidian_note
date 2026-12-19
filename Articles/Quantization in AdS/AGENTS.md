@@ -1,29 +1,14 @@
 # AGENTS.md — Quantization in AdS
 
-## Scope
-
-Research workspace for AdS quantization projects, including AdS3 gauge and gravity systems, AdS4 linearized gravity, perturbation theory, and linked subtopics.
-
-## Workspace Rules
-
-- Treat subfolders as separate topic tracks; do not flatten or merge them.
-- Preserve established notation across related notes unless correcting a demonstrated mistake.
-- When adding or removing major notes, update the local `README.md`.
-- Keep exploratory calculations in topic folders and preserve each manuscript subtree's existing file structure.
-- Avoid shorthand that merely renames one simple expression or already-labelled object. Introduce notation only when it names an independently meaningful object or materially clarifies a repeated derivation.
+Keep topic folders distinct, exploratory calculations with their topics, and manuscript structures intact. Keep the project index accurate and notation consistent across related notes.
 
 ## Formulation Discipline
 
 - Audit the formulation when a problem accumulates ad hoc repairs, model-specific exceptions, or circular definitions. Test whether the question or basic object is wrong before adding machinery, and prefer the least structured formulation that resolves the concrete obstruction; do not escalate abstraction for novelty or generality alone.
 
-## Symbolic Verification
-
-- Follow the root formula-verification contract and use `note-math-verify` when available before editing mathematical claims.
-- For xAct work, load `xTras` when available and use `FullSimplification[]` after xPert/xCPS variations, curvature identities, or index canonicalization.
-
 ## CPS Convention Anchors
 
-For CPS, charge, free-field quantization, or perturbation-theory work, read the relevant sections of `Articles/Quantization in AdS/perturbation/formalism.md` before editing. That note is the authoritative expanded pipeline; the anchors below prevent convention drift:
+`perturbation/formalism.md` is the reference for CPS, charges, free-field quantization, and perturbation theory. Key conventions:
 
 - Spacetime signature is $\displaystyle{(-,+,+,\dots)}$, with Cauchy surfaces $\displaystyle{\Sigma_i,\Sigma_f}$ and spatial boundary $\displaystyle{\Gamma}$.
 - The action retains the boundary Lagrangian. Allowed boundary conditions make the action finite and the variational problem well-defined.
