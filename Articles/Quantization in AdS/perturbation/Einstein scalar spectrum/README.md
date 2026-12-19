@@ -1,5 +1,18 @@
 # Einstein–Scalar Spectrum in Global AdS3
 
+1. [Perturbative quantization and the two-particle spectrum](<article/Two-particle spectrum.md>) starts from the action, quantizes the free scalar and boundary graviton modes and computes the two-particle energies at fixed physical mass. The result is collected in [The Two-Particle Spectrum](<article/Two-particle spectrum.md#The Two-Particle Spectrum>).
+2. [The energy of N scalar particles](<article/Many-particle spectrum.md>) constructs the perturbation matrix at given particle number, free energy and angular momentum. The first example gives both three-particle states of zero angular momentum two units above the ground state. The second part determines when the lower bound on a primary energy correction is attained.
+
+The [Sage program](<article/einstein_scalar_spectrum.py>) takes the lowest one-particle energy, particle number, free energy and angular momentum in that order. Run it from this directory. Add `--primary` to retain only global primaries.
+
+```sh
+sage -python article/einstein_scalar_spectrum.py 2 3 8 0
+sage -python article/einstein_scalar_spectrum.py 2 3 18 12 --primary
+```
+
+<details>
+<summary>Earlier calculations and supporting material</summary>
+
 ## Saved OFPT results
 
 For the final checks, open the [spectrum comparison](<scripts/unreduced_ofpt_2026_09_29/final_spectrum_comparison_results.json>) or the [quantum completion checks](<scripts/unreduced_ofpt_2026_09_29/quantum_completion_checks_results.json>). The [OFPT detail archive](<OFPT-2026-09-29-records.zip>) contains the other 352 JSON files formerly beside those two reports: case-by-case expressions, intermediate inputs and check records. The [scripts and reproduction notes](<scripts/unreduced_ofpt_2026_09_29/README.md>) remain in place.
@@ -144,3 +157,5 @@ Section 73 gives a finite-differential reconstruction of the internally regulate
 Section 74 closes the scalar finite-part problem for every real Delta > 1 and every fixed external mode. The two-time exchange sum is reduced to a convergent beta-transform integral whose endpoint expansion has no directional constant. The static-response Hartree integral retains the large-radius correction; propagating its two-time seed gives FP T_I = -mu*((Delta-1)*omega_I+mu)/3 and zero exchange finite part. The previously computed fixed-background conversion cancels this term and its global Ward defect. Forty-two symbolic identities and independent unequal-time quadratures at Delta=3/2, 5/2, 3 support the derivation. Full quantum Hamiltonian and common local action/boundary counterterm matching remain required for the physical spectrum.
 
 Section 75 constructs explicit local scalar counterterms in the same time regulator as the canonical calculation. Separate Hartree/exchange Ward transfer gives the arbitrary-external exchange pole; a complete initial-row and free radial matrix-element argument proves its equality to the local kinetic insertion for every Delta > 1. A conserved finite-regulator vacuum stress specifies the linear metric tadpole counterterm and cancels both constraint and pressure sources before inversion. The common external-leg-weighted scalar contribution then tends to zero. The new reports contain 71 original channel checks, 35 symbolic UV checks, five xCoba stress checks and nine local counterterm/Legendre checks. Full quantum constrained-Hamiltonian identification and graviton-external resonant sectors remain to be audited.
+
+</details>
