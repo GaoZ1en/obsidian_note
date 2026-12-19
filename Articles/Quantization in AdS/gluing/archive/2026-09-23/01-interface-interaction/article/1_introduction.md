@@ -6,17 +6,11 @@ This prescription is a finite-coupling, or penalty, realization of gluing. We do
 
 The regulator is part of the quantum problem. A regional mode truncation removes high-frequency oscillators that still contribute to the response of the boundary trace. Using the continuum interface coupling unchanged at every cutoff therefore gives a distorted low-energy secular equation. We compensate for the omitted response by a cutoff-dependent coupling. In matrix notation the construction follows the chain
 
-$$
-(\mathcal P_i,\Omega_i)
-\longrightarrow
-\mathcal H_i
-\longrightarrow
-\mathcal H_L\otimes\mathcal H_R
-\longrightarrow
-H_N
-\longrightarrow
+$$\begin{align}
+(\mathcal P_i,\Omega_i) \longrightarrow \mathcal H_i \longrightarrow \mathcal H_L\otimes\mathcal H_R \longrightarrow
+H_N \longrightarrow
 \text{matched spectrum and covariance}.
-$$
+\end{align}$$
 
 The cut interval is the main benchmark. Its finite-coupling spectrum is obtained analytically before any truncation is introduced. We then quantize the two Neumann half intervals, truncate their regional modes, add the interface interaction, and match the missing boundary response. The spectral comparison separates a direct hard projection from a response-matched penalty. Finally, because spectral agreement alone does not determine a quantum state, the same finite Hamiltonian is used to test cross-interface and one-sided interface-to-bulk equal-time vacuum correlators against independent joined-theory references.
 

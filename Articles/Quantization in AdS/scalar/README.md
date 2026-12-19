@@ -1,8 +1,8 @@
-# Scalar fields in global AdS
+# Scalar Fields in Global AdS
 
 Start with [Free scalar](<free scalar.md>) for the action, falloffs and mode normalization. For the choice of theory at the boundary, read [Boundary conditions and unitarity](<AdS scalar boundary conditions and unitarity.md>). The [AdS3 slow-branch calculation](<ads3 slow branch scalar.md>) works through one of these choices explicitly.
 
-## Modes and cutoffs
+## Modes and Cutoffs
 
 | Looking for | Open |
 |---|---|
