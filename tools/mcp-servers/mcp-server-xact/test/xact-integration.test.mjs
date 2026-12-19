@@ -23,7 +23,7 @@ after(async () => {
 });
 
 async function call(name, args, options) {
-  return client.callTool({ name, arguments: args }, undefined, options);
+  return client.callTool({ name, arguments: { ...args, rawOutput: true } }, undefined, options);
 }
 
 const tensorSetup = `

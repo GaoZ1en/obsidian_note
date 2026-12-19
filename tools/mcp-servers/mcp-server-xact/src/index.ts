@@ -8,6 +8,7 @@ import {
 } from "@modelcontextprotocol/sdk/types.js";
 import { randomUUID } from "crypto";
 import { runProcessTree, terminateAllProcessTrees } from "./process-tree.js";
+import { presentResult, processFailure, rawOutputArgument, rawOutputProperty } from "./result-output.js";
 
 const DEFAULT_TIMEOUT_MS = 120_000;
 const MAX_TIMEOUT_MS = 10 * 60_000;
@@ -430,6 +431,7 @@ xActMCPPayload = <|
 }
 
 const commonInputProperties = {
+  rawOutput: rawOutputProperty,
   profile: {
     type: "string",
     enum: ["core", "cps", "components", "all"],
@@ -460,7 +462,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => ({
     {
       name: "xact_run",
       description:
-        "Run self-contained Wolfram Language code in a fresh kernel with an explicit xAct package profile. Returns structured results only; no definitions persist between calls.",
+        "Run self-contained Wolfram Language code in a fresh kernel with an explicit xAct package profile. Returns a readable result and saved full-response paths; no definitions persist between calls.",
       inputSchema: {
         type: "object",
         properties: {
@@ -482,7 +484,7 @@ server.setRequestHandler(ListToolsRequestSchema, async () => ({
     {
       name: "xact_verify_residuals",
       description:
-        "Evaluate labelled residuals in a fresh xAct kernel and report zero, nonzero_normal_form, unevaluated, or error without interpreting the mathematical claim.",
+        "Evaluate labelled residuals in a fresh xAct kernel and report zero, nonzero_normal_form, unevaluated, or error without interpreting the mathematical claim. Returns readable outcomes; full responses are saved to files.",
       inputSchema: {
         type: "object",
         properties: {
@@ -529,15 +531,13 @@ server.setRequestHandler(ListToolsRequestSchema, async () => ({
 }));
 
 function structuredError(error: unknown): Record<string, unknown> {
-  return {
-    ok: false,
-    error: error instanceof Error ? error.message : String(error),
-  };
+  return processFailure(error);
 }
 
 server.setRequestHandler(CallToolRequestSchema, async (request, extra) => {
   const args = request.params.arguments ?? {};
   try {
+    const rawOutput = rawOutputArgument(args.rawOutput);
     let structuredContent: Record<string, unknown>;
     switch (request.params.name) {
       case "xact_run":
@@ -549,9 +549,9 @@ server.setRequestHandler(CallToolRequestSchema, async (request, extra) => {
       default:
         throw new Error(`Unknown tool: ${request.params.name}`);
     }
-    return { content: [], structuredContent };
+    return presentResult(request.params.name, { content: [], structuredContent }, rawOutput, args);
   } catch (error) {
-    return { content: [], structuredContent: structuredError(error), isError: true };
+    return presentResult(request.params.name, { content: [], structuredContent: structuredError(error), isError: true }, args.rawOutput === true, args);
   }
 });
 
