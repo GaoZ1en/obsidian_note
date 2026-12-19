@@ -4,10 +4,11 @@ import type MarkdownFormatterPlugin from "./main";
 import type { FormatterOptions } from "./types";
 import { DEFAULT_FORMATTER_OPTIONS } from "./types";
 
-export type MarkdownFormatterSettings = FormatterOptions;
+export type MarkdownFormatterSettings = FormatterOptions & { allowLabelRerender: boolean };
 
 export const DEFAULT_SETTINGS: MarkdownFormatterSettings = {
-  ...DEFAULT_FORMATTER_OPTIONS
+  ...DEFAULT_FORMATTER_OPTIONS,
+  allowLabelRerender: true
 };
 
 export class FormatterSettingTab extends PluginSettingTab {
@@ -47,6 +48,17 @@ export class FormatterSettingTab extends PluginSettingTab {
       .addToggle((toggle) => {
         toggle.setValue(this.plugin.settings.formatOnSave).onChange(async (value) => {
           this.plugin.settings.formatOnSave = value;
+          await this.plugin.saveSettings();
+        });
+      });
+
+    new Setting(containerEl)
+      .setName("Allow equation label re-rendering")
+      .setDesc("Let MathJax render the same \\label again in Live Preview. This also hides genuine duplicate-label errors across the vault. Reopen the note to refresh existing equations.")
+      .addToggle((toggle) => {
+        toggle.setValue(this.plugin.settings.allowLabelRerender).onChange(async (value) => {
+          this.plugin.settings.allowLabelRerender = value;
+          this.plugin.updateLabelHandling();
           await this.plugin.saveSettings();
         });
       });

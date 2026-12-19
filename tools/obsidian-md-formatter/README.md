@@ -70,6 +70,12 @@ positions are recorded. In particular, joining source-only wraps must not
 introduce extra closing tokens for `align`, `align*`, or `aligned`; explicit row
 breaks and nested environments remain intact on repeated formatting.
 
+`Allow equation label re-rendering` (on by default) lets Live Preview typeset
+the same `\label` repeatedly without a MathJax duplicate-label error. It changes
+the shared TeX parser, not the Markdown, and also suppresses genuine duplicate
+label errors in other notes. Turn it off or unload the plugin to restore the
+previous behavior. Reopen the note to refresh already rendered equations.
+
 ## Commands
 
 - `Format current note`

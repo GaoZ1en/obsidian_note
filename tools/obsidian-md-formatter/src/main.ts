@@ -1,4 +1,4 @@
-import { Editor, FileSystemAdapter, MarkdownView, Notice, Plugin, TFile, TFolder, Vault } from "obsidian";
+import { Editor, FileSystemAdapter, loadMathJax, MarkdownView, Notice, Plugin, TFile, TFolder, Vault } from "obsidian";
 import type { EventRef } from "obsidian";
 import { DiffModal, FolderFormatModal, LintModal } from "./diff-modal";
 import type { FolderFormatSummary } from "./diff-modal";
@@ -8,12 +8,20 @@ import { DEFAULT_SETTINGS, FormatterSettingTab } from "./settings";
 import type { MarkdownFormatterSettings } from "./settings";
 import { shouldFormatVaultPath } from "./targets";
 
+type MathJaxInput = {
+  name: string;
+  parseOptions?: { options?: { ignoreDuplicateLabels?: boolean } };
+};
+
 export default class MarkdownFormatterPlugin extends Plugin {
   settings: MarkdownFormatterSettings = { ...DEFAULT_SETTINGS };
   private readonly formattingFiles = new Set<string>();
+  private restoreLabelCheck?: () => void;
 
   override async onload(): Promise<void> {
     await this.loadSettings();
+    this.register(() => this.restoreLabelCheck?.());
+    this.updateLabelHandling();
 
     this.addCommand({
       id: "format-current-note",
@@ -54,6 +62,30 @@ export default class MarkdownFormatterPlugin extends Plugin {
       void this.formatFileOnOpen(this.app.workspace.getActiveFile());
     });
     this.addSettingTab(new FormatterSettingTab(this.app, this));
+  }
+
+  updateLabelHandling(): void {
+    this.restoreLabelCheck?.();
+    if (!this.settings.allowLabelRerender) return;
+
+    // Live Preview reuses one TeX parser across renders of the same equation.
+    // Cancel pending initialization if the setting or plugin is disabled.
+    let cancelled = false;
+    this.restoreLabelCheck = () => { cancelled = true; };
+    void loadMathJax().then(() => {
+      if (cancelled) return;
+      const { MathJax } = window as Window & {
+        MathJax?: { startup?: { document?: { inputJax?: MathJaxInput[] } } };
+      };
+      const tex = MathJax?.startup?.document?.inputJax?.find(input => input.name === "TeX");
+      const options = tex?.parseOptions?.options;
+      if (options?.ignoreDuplicateLabels !== false) return;
+      options.ignoreDuplicateLabels = true;
+      this.restoreLabelCheck = () => {
+        if (options.ignoreDuplicateLabels === true) options.ignoreDuplicateLabels = false;
+        this.restoreLabelCheck = undefined;
+      };
+    }).catch(error => console.warn("formatter: could not configure MathJax labels", error));
   }
 
   async loadSettings(): Promise<void> {
