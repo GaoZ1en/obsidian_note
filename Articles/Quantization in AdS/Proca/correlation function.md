@@ -1,4 +1,4 @@
-we will first consider scalar case
+We will first consider scalar case
 
 $$\begin{align}
 S & =-\frac{1}{2}\int \mathrm{d}^{3}x\sqrt{ -g }\left(\nabla _{\mu}\phi \nabla ^{\mu}\phi+\mu ^{2}\phi ^{2}\right)
@@ -78,7 +78,7 @@ $$\begin{align}
 
 ---
 
-now we will turn to Proca field
+Now we will turn to Proca field
 
 $$\begin{align}
 \braket{ \Omega|TA^{\mu_{1}}(x_{1})A^{\mu_{2}}(x_{2})|\Omega } & =\sum ^{\infty}_{n,\bar{n}=0}\theta(t_{1}-t_{2})\left[ {f^{(+)}_{l,n,\bar{n}}}^{\mu_{1}}(x_{1}){f^{(-)}_{l,n,\bar{n}}}^{\mu_{2}}(x_{2})+{f^{(+)}_{r,n,\bar{n}}}^{\mu_{1}}(x_{1}){f^{(-)}_{r,n,\bar{n}}}^{\mu_{2}}(x_{2}) \right] \\

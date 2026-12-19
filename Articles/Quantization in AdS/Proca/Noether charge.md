@@ -30,7 +30,7 @@ H_{\xi} & =X_{\xi}\cdot \theta-\alpha _{\xi} \\
 
 ---
 
-we first consider a simplier case: free scalar in $\mathrm{AdS}_{3}$ spacetime
+We first consider a simplier case: free scalar in $\mathrm{AdS}_{3}$ spacetime
 
 $$\begin{align}
 S & =\int \mathrm{d}^{3}x\sqrt{ -g }\left(-\frac{1}{2}\nabla _{\mu}\varphi \nabla ^{\mu}\varphi-\frac{1}{2}\mu ^{2}\varphi ^{2}\right) \\
@@ -82,7 +82,7 @@ X_{\xi}\cdot \omega[\delta \phi _{1},\delta \phi _{2}] & = \omega[\mathcal{L}_{\
 
 ---
 
-the Noether theorem states that
+The Noether theorem states that
 
 $$\begin{align}
 X_{\xi}\cdot \omega & =-\delta H_{\xi}
@@ -201,7 +201,7 @@ H_{\xi} & =\int \mathrm{d}r \mathrm{d}\phi \xi ^{t}\left(\frac{r(1+r^{2})^{2}}{2
 
 ---
 
-notice that
+Notice that
 
 $$
 \tag{.}\begin{align}
@@ -265,7 +265,7 @@ H_{\bar{\xi}_{0}} & =\sum ^{\infty}_{n,\bar{n}=0}\left( \frac{\mu+2}{2}+\bar{n} 
 H_{\bar{\xi}_{1}} & =-i\sum ^{\infty}_{n,\bar{n}=0}\sqrt{ (\bar{n}+1)(\mu+\bar{n}+2) }a_{l,n,\bar{n}+1}a^{\dagger}_{l,n,\bar{n}}+\sqrt{ (\bar{n}+1)(\mu+\bar{n}) }a_{r,n,\bar{n}+1}a^{\dagger}_{r,n,\bar{n}}
 \end{align}$$
 
-which are the same as former discussion. here we use
+which are the same as former discussion. Here we use
 
 $$\begin{align}
 \mathcal{L}_{\xi_{-1}}{f^{(+)}_{r,n,\bar{n}}}^{\mu} &= \sqrt{ (n+1)(\mu+n+2) }{f_{r,n+1,\bar{n}}^{(+)}}^{\mu} & \mathcal{L}_{\xi_{-1}}{f^{(-)}_{r,n,\bar{n}}}^{\mu} &= -\sqrt{ n(\mu+n+1) }{f^{(-)}_{r,n-1,\bar{n}}}^{\mu} & \mathcal{L}_{\xi _{-1}}{f^{(+)}_{l,n,\bar{n}}}^{\mu} & =\sqrt{ (n+1)(\mu+n) }{f^{(+)}_{l,n+1,\bar{n}}}^{\mu} & \mathcal{L}_{\xi _{-1}}{f^{(-)}_{l,n,\bar{n}}}^{\mu} & =-\sqrt{ n(\mu+n-1) }{f^{(-)}_{l,n-1,\bar{n}}}^{\mu} \\
@@ -280,7 +280,7 @@ however this method is not the one.
 
 ---
 
-we first discuss the scalar
+We first discuss the scalar
 
 $$\begin{align}
 H_{\xi} & =\int _{\Sigma}\mathrm{d}^{2}x\sqrt{ \sigma }\tau ^{\mu}\xi ^{\nu}\left( \nabla _{\mu}\varphi \nabla _{\nu}\varphi-\frac{1}{2}g_{\mu \nu}\nabla _{\rho}\varphi \nabla ^{\rho}\varphi-\frac{1}{2}g_{\mu \nu}\mu ^{2}\varphi ^{2} \right)

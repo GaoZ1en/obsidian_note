@@ -1,4 +1,4 @@
-in this file we will compute the correlation function $\displaystyle{\braket{ \phi(x_{1})\phi(x_{2}) }}$ of free scalar in $\displaystyle{\mathbb{R}^{2}}$.
+In this file we will compute the correlation function $\displaystyle{\braket{ \phi(x_{1})\phi(x_{2}) }}$ of free scalar in $\displaystyle{\mathbb{R}^{2}}$.
 
 $$\begin{align}
 S & =-\frac{1}{2}\int \mathrm{d}^{2}x\left(\nabla _{\mu}\phi \nabla ^{\mu}\phi+m^{2}\phi ^{2}\right)
@@ -44,7 +44,7 @@ $$\begin{align}
 \mathcal{I}=\braket{ \phi(x_{1})\phi(x_{2}) }_{\text{E}} & = \int \frac{\mathrm{d}^{2}k}{(2\pi)^{2}}\frac{e^{ik(x_{1}-x_{2})}}{k^{2}+m^{2}}
 \end{align}$$
 
-this integral contains a IR divergence when when $\displaystyle{m\to 0}$. to cure this, we first turn to Schwinger parameterization
+this integral contains a IR divergence when when $\displaystyle{m\to 0}$. To cure this, we first turn to Schwinger parameterization
 
 $$\begin{align}
 \mathcal{I} & = \int \frac{\mathrm{d}^{2}k}{(2\pi)^{2}}e^{ik(x_{1}-x_{2})}\int _{0}^{\infty}\mathrm{d}s e^{-s(k^{2}+m^{2})} \\
@@ -63,4 +63,4 @@ $$\begin{align}
  & =\frac{1}{4\pi}\left[-2\gamma -2\ln\left(\frac{|x_{1}-x_{2}|}{2}\right)+E_{1}\left(\frac{(x_{1}-x_{2})^{2}}{4\Lambda}\right)\right]\quad (\Lambda\to \infty)
 \end{align}$$
 
-where $\displaystyle{E_{1}(x)=\int ^{\infty}_{x} \frac{e^{-t}}{t}\mathrm{d}t}$ is the exponential integral function. we can see that
+where $\displaystyle{E_{1}(x)=\int ^{\infty}_{x} \frac{e^{-t}}{t}\mathrm{d}t}$ is the exponential integral function. We can see that

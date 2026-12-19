@@ -1,6 +1,6 @@
-# heat kernel method and $\displaystyle{\mathbb{H}_{3}}$
+# Heat Kernel Method and $\displaystyle{\mathbb{H}_{3}}$
 
-the partition function
+The partition function
 
 $$\begin{align}
 Z & =\int \mathcal{D}\phi e^{-g^{-2}S[\phi]} \\
@@ -14,7 +14,7 @@ Z & = \frac{1}{(\det \Delta)^{1/2}}\\
 \implies \ln Z=S^{(1)} & =-\frac{1}{2}\ln \det(\Delta)=-\frac{1}{2}\sum _{n}\ln \lambda _{n}
 \end{align}$$
 
-where $\displaystyle{\lambda _{n}}$ are the eigenvalues of the Laplacian operator $\displaystyle{\Delta}$. the heat kernel $\displaystyle{K(t,x,y)}$ is a function of two points $\displaystyle{x}$ and $\displaystyle{y}$ on $\displaystyle{\mathcal{M}}$, defined as
+where $\displaystyle{\lambda _{n}}$ are the eigenvalues of the Laplacian operator $\displaystyle{\Delta}$. The heat kernel $\displaystyle{K(t,x,y)}$ is a function of two points $\displaystyle{x}$ and $\displaystyle{y}$ on $\displaystyle{\mathcal{M}}$, defined as
 
 $$\begin{align}
 K(t,x,y) & =\sum _{n}e^{-\lambda _{n}t}\psi _{n}(x)\psi _{n}^{*}(y)
@@ -53,16 +53,16 @@ $$\begin{align}
 \mathrm{d}s^{2} & =g_{\mu \nu}\mathrm{d}x^{\mu}\mathrm{d}x^{\nu} =\frac{\mathrm{d}y^{2}+\mathrm{d}z\mathrm{d}\bar{z}}{y^{2}}
 \end{align}$$
 
-with $\displaystyle{y>0}$ and $\displaystyle{z}$ is a complex coordinate. since the space $\displaystyle{\mathbb{H}^{3}}$ is maximally symmetric, the heat kernel $\displaystyle{K(t,x,x')}$ will depend on $\displaystyle{x}$ and $\displaystyle{x'}$ only through the geodesic distance
+with $\displaystyle{y>0}$ and $\displaystyle{z}$ is a complex coordinate. Since the space $\displaystyle{\mathbb{H}^{3}}$ is maximally symmetric, the heat kernel $\displaystyle{K(t,x,x')}$ will depend on $\displaystyle{x}$ and $\displaystyle{x'}$ only through the geodesic distance
 
 $$\begin{align}
 r(x,x') & =\mathrm{arccosh}(1+u(x,x')) \\
 u(x,x') & =\frac{(y-y')^{2}+|z-z'|^{2}}{2yy'}
 \end{align}$$
 
-# scalar field in $\displaystyle{\mathbb{H}_{3}}$
+# Scalar Field in $\displaystyle{\mathbb{H}_{3}}$
 
-we consider a free scalar field with the action
+We consider a free scalar field with the action
 
 $$\begin{align}
 S & =\frac{1}{2}\int _{\mathcal{M}}\mathrm{d}^{3}x\sqrt{ g }\left( g^{\mu \nu}\partial _{\mu}\phi \partial _{\nu}\phi +\mu^{2}\phi ^{2} \right) \\
@@ -102,13 +102,13 @@ $$\begin{align}
 
 ---
 
-for odd $\displaystyle{n=2m+1}$, the heat kernel is given by
+For odd $\displaystyle{n=2m+1}$, the heat kernel is given by
 
 $$\begin{align}
 K^{\mathbb{H}_{2m+1}}(t,r) & =e^{-(\mu ^{2}+\rho ^{2})t}\left(-\frac{1}{2\pi \sinh r} \frac{\partial}{\partial r}\right)^{m}\left(\frac{e^{-r^{2}/4t}}{(4\pi t)^{1/2}}\right)
 \end{align}$$
 
-where $\displaystyle{\rho=\frac{n-1}{2}=m}$. this can be derived as follows. define
+where $\displaystyle{\rho=\frac{n-1}{2}=m}$. This can be derived as follows. Define
 
 $$\begin{align}
 R=-\frac{1}{2\pi \sinh r}\partial _{r}
@@ -128,7 +128,7 @@ $$\begin{align}
 R(\partial _{t}-(\Delta _{n}+\rho _{n}^{2})) & =(\partial _{t}-(\Delta _{n+2}+\rho _{n+2}^{2}))R
 \end{align}$$
 
-which implies that if $\displaystyle{\widetilde{K}_{n}}$ satisfies $\displaystyle{\partial _{t}\widetilde{K}_{n}=(\Delta _{n}+\rho _{n}^{2})\widetilde{K}_{n}}$, then $\displaystyle{\widetilde{K}_{n+2}:=R\widetilde{K}_{n}}$ satisfies $\displaystyle{\partial _{t}\widetilde{K}_{n+2}=(\Delta _{n+2}+\rho _{n+2}^{2})\widetilde{K}_{n+2}}$. for $\displaystyle{n}$ odd, starting from $\displaystyle{n=1}$ where $\displaystyle{\rho _{1}=0}$, we have the 1d gaussian kernel
+which implies that if $\displaystyle{\widetilde{K}_{n}}$ satisfies $\displaystyle{\partial _{t}\widetilde{K}_{n}=(\Delta _{n}+\rho _{n}^{2})\widetilde{K}_{n}}$, then $\displaystyle{\widetilde{K}_{n+2}:=R\widetilde{K}_{n}}$ satisfies $\displaystyle{\partial _{t}\widetilde{K}_{n+2}=(\Delta _{n+2}+\rho _{n+2}^{2})\widetilde{K}_{n+2}}$. For $\displaystyle{n}$ odd, starting from $\displaystyle{n=1}$ where $\displaystyle{\rho _{1}=0}$, we have the 1d gaussian kernel
 
 $$\begin{align}
 \widetilde{K}_{1}(t,r) & =\frac{e^{-r^{2}/(4t)}}{(4\pi t)^{1/2}}
@@ -140,11 +140,11 @@ $$\begin{align}
 \widetilde{K}_{2m+1}(t,r) & =\left(-\frac{1}{2\pi \sinh r}\partial _{r}\right)^{m}\left(\frac{e^{-r^{2}/(4t)}}{(4\pi t)^{1/2}}\right)
 \end{align}$$
 
-and restoring the spectral shift factor $\displaystyle{K_{n}(t,r)=e^{-\rho ^{2}t}\widetilde{K}_{n}(t,r)}$ (corresponding to going back to the unshifted heat equation), we obtain the boxed formula above. the normalization $\displaystyle{1/(2\pi)}$ can be fixed by the volume element and the $\displaystyle{\delta}$ initial condition as $\displaystyle{t\to 0^{+}}$.
+and restoring the spectral shift factor $\displaystyle{K_{n}(t,r)=e^{-\rho ^{2}t}\widetilde{K}_{n}(t,r)}$ (corresponding to going back to the unshifted heat equation), we obtain the boxed formula above. The normalization $\displaystyle{1/(2\pi)}$ can be fixed by the volume element and the $\displaystyle{\delta}$ initial condition as $\displaystyle{t\to 0^{+}}$.
 
 ---
 
-then the partition function at 1-loop is given by
+Then the partition function at 1-loop is given by
 
 $$\begin{align}
 \ln Z & =\frac{1}{2}\int ^{\infty}_{0^{+}} \frac{\mathrm{d}t}{t}\int _{\mathcal{M}}\mathrm{d}^{3}x\sqrt{ g }K(t,x,x) \\
@@ -159,9 +159,9 @@ $$\begin{align}
 \int ^{\infty}_{0} \mathrm{d}tt^{\nu-1}e^{-st} & =\frac{\Gamma(\nu)}{s^{\nu}}
 \end{align}$$
 
-# Proca field in $\displaystyle{\mathbb{H}_{3}}$
+# Proca Field in $\displaystyle{\mathbb{H}_{3}}$
 
-we consider a free Proca field with the action
+We consider a free Proca field with the action
 
 $$\begin{align}
 S & =\int \mathrm{d}^{3}x\sqrt{ g }\left(\frac{1}{4}F_{\mu \nu}F^{\mu \nu}+\frac{1}{2}\mu ^{2}A_{\mu}A^{\mu}\right) \\
@@ -188,7 +188,7 @@ $$\begin{align}
 K_{\mu \nu'}(t,x,x') & =F\nabla _{\mu}\nabla _{\nu'}u+\nabla _{\mu}\nabla _{\nu'}S
 \end{align}$$
 
-where $\displaystyle{F}$ and $\displaystyle{S}$ are functions of $\displaystyle{t}$ and $\displaystyle{u}$. then the LHS of heat equation becomes
+where $\displaystyle{F}$ and $\displaystyle{S}$ are functions of $\displaystyle{t}$ and $\displaystyle{u}$. Then the LHS of heat equation becomes
 
 $$\begin{align}
 (\nabla ^{2}+2-\mu ^{2})K_{\mu \nu'}=(\nabla ^{2}F+F-\mu ^{2})\nabla _{\mu}\nabla _{\nu'}u+\nabla _{\mu}\nabla _{\nu'}\left( \nabla ^{2}S-2\int ^{\infty}_{u}F(t,v)\mathrm{d}v-\mu ^{2}S \right)
@@ -210,9 +210,9 @@ F(0,u) & =-\delta ^{3}(x,x') \\
 
 ---
 
-here we present a review of bitensor formalism on maximally symmetric spaces, and the derivation of the heat kernel equation for $\displaystyle{F}$ and $\displaystyle{S}$ above.
+Here we present a review of bitensor formalism on maximally symmetric spaces, and the derivation of the heat kernel equation for $\displaystyle{F}$ and $\displaystyle{S}$ above.
 
-let $\displaystyle{r(x,x')}$ be the geodesic distance and $\displaystyle{u=\cosh r-1}$. define unit tangent vectors along the geodesic
+Let $\displaystyle{r(x,x')}$ be the geodesic distance and $\displaystyle{u=\cosh r-1}$. Define unit tangent vectors along the geodesic
 
 $$\begin{align}
 n_{\mu} & =\nabla _{\mu}r, & n_{\nu'} & =\nabla _{\nu'}r,  & n_{\mu}n^{\mu}=1
@@ -290,7 +290,7 @@ Since both sides are invariant bitensors, this coordinate check proves the ident
 
 ---
 
-now we compute $(\nabla^{2}+2-\mu^{2})K_{\mu\nu'}$ piece by piece. we first consider $\displaystyle{S}$ terms. notice that
+Now we compute $(\nabla^{2}+2-\mu^{2})K_{\mu\nu'}$ piece by piece. We first consider $\displaystyle{S}$ terms. Notice that
 
 $$\begin{align}
 [\nabla ^{2},\nabla _{\mu}]S & =R_{\mu}^{~\lambda}\nabla _{\lambda}S=-2\nabla _{\mu}S
@@ -341,7 +341,7 @@ $$\begin{align}
 
 ---
 
-the general solution to these equations with the given boundary conditions is
+The general solution to these equations with the given boundary conditions is
 
 $$\begin{align}
 F(t,u) & =-\frac{e^{-\mu ^{2}t-r^{2}/4t}}{(4\pi t)^{3/2}} \frac{r}{\sinh r} \\
@@ -369,15 +369,15 @@ $$\begin{align}
 \ln Z_{\perp} & =\mathrm{Vol}(\mathbb{H}_{3}) \frac{1}{6\pi}(\mu ^{3}-3\mu)
 \end{align}$$
 
-# general discussion of $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$
+# General Discussion of $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$
 
-now we consider the thermal AdS3, i.e., the $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$. now we periodically identify
+Now we consider the thermal AdS3, i.e., the $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$. Now we periodically identify
 
 $$\begin{align}
 (t,\phi)\sim (t+\beta,\phi+\vartheta)
 \end{align}$$
 
-where $\displaystyle{t}$ is the Euclidean time coordinate and $\displaystyle{\phi}$ an angular coordinate. $\displaystyle{\beta}$ and $\displaystyle{\vartheta}$ are the inverse temperature and angular potential respectively. to describe the geometry of $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$ it is helpful to introduce a single complex quantity
+where $\displaystyle{t}$ is the Euclidean time coordinate and $\displaystyle{\phi}$ an angular coordinate. $\displaystyle{\beta}$ and $\displaystyle{\vartheta}$ are the inverse temperature and angular potential respectively. To describe the geometry of $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$ it is helpful to introduce a single complex quantity
 
 $$\begin{align}
 \tau=\frac{1}{2\pi}(\vartheta+i\beta)
@@ -389,7 +389,7 @@ $$\begin{align}
 \gamma(y,z) & =(|q|^{-1}y,q^{-1}z)
 \end{align}$$
 
-where $\displaystyle{q=e^{2\pi i\tau}}$. the quotient space $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$ can be though of as a solid torus endowed with a metric of constant negative curvature, in the same way the $\displaystyle{\mathbb{H}_{3}}$ is viewed as a unit ball with a metric of constant negative curvature. the parameter $\displaystyle{\tau}$ is the modulus of the $\displaystyle{T^{2}}$ boundary of $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$. it is useful to introduce coordinates $\displaystyle{(\rho,\theta,\phi)}$ by
+where $\displaystyle{q=e^{2\pi i\tau}}$. The quotient space $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$ can be though of as a solid torus endowed with a metric of constant negative curvature, in the same way the $\displaystyle{\mathbb{H}_{3}}$ is viewed as a unit ball with a metric of constant negative curvature. The parameter $\displaystyle{\tau}$ is the modulus of the $\displaystyle{T^{2}}$ boundary of $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$. It is useful to introduce coordinates $\displaystyle{(\rho,\theta,\phi)}$ by
 
 $$\begin{align}
 y & =\rho \sin \theta \\
@@ -398,9 +398,9 @@ z & =\rho \cos \theta e^{i\phi}
 
 and $\displaystyle{1\leqslant \rho<e^{2\pi \tau _{2}}}$, $\displaystyle{0\leqslant \theta< \frac{\pi}{2}}$, $\displaystyle{0\leqslant \phi< 2\pi}$, where $\displaystyle{\tau_{2}}$ is the imaginary part of $\displaystyle{\tau}$. $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$ is also the geometry of Euclidean BTZ black hole, if we let $\displaystyle{-\frac{1}{\tau}=\frac{1}{2\pi}(\vartheta'+i\beta')}$.
 
-# scalar field in $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$
+# Scalar Field in $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$
 
-the heat kernel on $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$ can be obtained by the method of images
+The heat kernel on $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$ can be obtained by the method of images
 
 $$\begin{align}
 K^{\mathbb{H}_{3}/\mathbb{Z}}(t,x,x') & =\sum _{n\in \mathbb{Z}}K^{\mathbb{H}_{3}}(t,r(x,\gamma ^{n}x'))
@@ -420,7 +420,7 @@ r & \equiv r(x,\gamma ^{n}x) \\
  & =\mathrm{arccosh}(1+2\sinh ^{2}\pi n\tau _{2}+2|\sin \pi n\tau|^{2}\cot ^{2}\theta)
 \end{align}$$
 
-which lives in the interval $\displaystyle{[2\pi n\tau _{2},+\infty)}$. the measure
+which lives in the interval $\displaystyle{[2\pi n\tau _{2},+\infty)}$. The measure
 
 $$\begin{align}
 \mathrm{d}^{3}x\sqrt{ g } & =\frac{\mathrm{d}\rho}{\rho}\mathrm{d}\phi \mathrm{d}\theta \frac{\cos \theta}{\sin ^{3}\theta}= \frac{\mathrm{d}\rho}{\rho}\mathrm{d}\phi \frac{\mathrm{d}r\sinh r}{4|\sin \pi n\tau|^{2}}
@@ -440,7 +440,7 @@ $$\begin{align}
 -\ln \det \Delta & =2\sum ^{\infty}_{n=1} \frac{(2\pi \tau _{2})(2\pi)}{4|\sin \pi n\tau|^{2}}\int ^{\infty}_{0}\frac{\mathrm{d}t}{t} \frac{e^{-(\mu ^{2}+1)t}}{4\pi ^{3/2}t^{1/2}} e^{-\frac{(2\pi n\tau _{2})^{2}}{4t}}
 \end{align}$$
 
-here we substracted the divergent $\displaystyle{n=0}$ term corresponding to the infinite volume of thermal AdS3 (vacuum fluctuations). evaluating the integral we get
+here we substracted the divergent $\displaystyle{n=0}$ term corresponding to the infinite volume of thermal AdS3 (vacuum fluctuations). Evaluating the integral we get
 
 $$\begin{align}
 -\ln \det \Delta & =\sum ^{\infty}_{n=1} \frac{e^{-2\pi n\tau _{2}\sqrt{ \mu ^{2}+1 }}}{2n|\sin \pi n\tau|^{2}} \\
@@ -449,7 +449,7 @@ $$\begin{align}
 
 where $\displaystyle{h=\frac{1}{2}\left(1+\sqrt{ \mu ^{2}+1 }\right)}$.
 
-here we use the integral and series formula
+Here we use the integral and series formula
 
 $$\begin{align}
 \int ^{\infty}_{0} \mathrm{d}tt^{-c}e^{-at-b/t} & =2\left(\frac{b}{a}\right)^{(1-c)/2}K_{c-1}(2\sqrt{ ab }) \\
@@ -480,9 +480,9 @@ L_{0} & =H+iJ \\
 
 ...
 
-# Proca field in $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$
+# Proca Field in $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$
 
-similarly, the heat kernel on $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$ is given by
+Similarly, the heat kernel on $\displaystyle{\mathbb{H}_{3}/\mathbb{Z}}$ is given by
 
 $$\begin{align}
 K_{\mu \nu'}^{\mathbb{H}_{3}/\mathbb{Z}}(t,x,x') & =\sum _{n\in \mathbb{Z}} \frac{\partial(\gamma ^{n}x)^{\rho'}}{\partial x^{\nu'}}K^{\mathbb{H}_{3}}_{\mu \rho'}(t,r(x,\gamma ^{n}x'))
@@ -494,7 +494,7 @@ $$\begin{align}
 -\ln \det \Delta _{\mu}^{~\nu} & =\int ^{\infty}_{0} \frac{\mathrm{d}t}{t}\sum _{n\in \mathbb{Z}}\int \mathrm{d}^{3}x\sqrt{ g }\hat{g}^{\mu \nu'}K_{\mu \nu'}^{\mathbb{H}_{3}}(t,r(x,\gamma ^{n}x))
 \end{align}$$
 
-where $\displaystyle{\hat{g}^{\mu \nu'}=g^{\mu \rho'}(x) \frac{\partial(\gamma ^{n}x)^{\nu'}}{\partial x^{\rho'}}}$. notice that
+where $\displaystyle{\hat{g}^{\mu \nu'}=g^{\mu \rho'}(x) \frac{\partial(\gamma ^{n}x)^{\nu'}}{\partial x^{\rho'}}}$. Notice that
 
 $$\begin{align}
 K_{\mu \nu'}^{\mathbb{H}_{3}}(t,x,x') & =F(t,r)\nabla _{\mu}\nabla _{\nu'}u+\nabla _{\mu}\nabla _{\nu'}S \\
@@ -539,9 +539,9 @@ I think this method can be simply generalized to thermal AdS/dS/flat space in hi
 
 ---
 
-# harmonic oscillator
+# Harmonic Oscillator
 
-the Euclidean action of a harmonic oscillator is (here we see it as a 1d field theory)
+The Euclidean action of a harmonic oscillator is (here we see it as a 1d field theory)
 
 $$\begin{align}
 S & =\int\mathrm{d}\tau \left( \frac{1}{2}\left(\frac{\mathrm{d}x}{\mathrm{d}\tau}\right)^{2}+\frac{\omega ^{2}}{2}x^{2} \right) \\
@@ -571,7 +571,7 @@ $$\begin{align}
  & =-\frac{1}{2}\omega \mathrm{Vol}(\mathbb{R})
 \end{align}$$
 
-then we consider thermal circle $\displaystyle{S^{1}=\mathbb{R}/\mathbb{Z}}$, with identification $\displaystyle{\tau \sim \tau+\beta}$. the heat kernel is given by the method of images
+then we consider thermal circle $\displaystyle{S^{1}=\mathbb{R}/\mathbb{Z}}$, with identification $\displaystyle{\tau \sim \tau+\beta}$. The heat kernel is given by the method of images
 
 $$\begin{align}
 K^{S^{1}}(t,\tau,\tau') & =\sum _{n\in \mathbb{Z}}K(t,\tau,\tau'+n\beta)
@@ -587,9 +587,9 @@ $$\begin{align}
 \implies Z & =\frac{e^{-\beta \omega/2}}{1-e^{-\beta \omega}}
 \end{align}$$
 
-# heat kernel for Proca field without subtracting longitudinal mode by hand
+# Heat Kernel for Proca Field without Subtracting Longitudinal Mode by Hand
 
-the action
+The action
 
 $$\begin{align}
 S & =\int \mathrm{d}^{3}x\sqrt{ g }\left(\frac{1}{4}F_{\mu \nu}F^{\mu \nu}+\frac{1}{2}\mu ^{2}A_{\mu}A^{\mu}\right) \\
@@ -676,26 +676,26 @@ here we are not necessary to substract the non-physical longitudinal mode contri
 
 ---
 
-now we will consider the following system with a second class constraint
+Now we will consider the following system with a second class constraint
 
 $$\begin{align}
 S_{L} & =\int \mathrm{d}t\left( \frac{1}{2}m\dot{x}^{2}-\frac{1}{2}kx^{2}-\lambda \dot{x}\phi+\frac{1}{2}\phi ^{2} \right).
 \end{align}$$
 
-the field $\displaystyle{\phi}$ is auxiliary. its equation of motion gives
+The field $\displaystyle{\phi}$ is auxiliary. Its equation of motion gives
 
 $$\begin{align}
 \phi & =\lambda \dot{x}, \\
 S_{L,\mathrm{red}} & =\int \mathrm{d}t\left( \frac{1}{2}(m-\lambda ^{2})\dot{x}^{2}-\frac{1}{2}kx^{2} \right).
 \end{align}$$
 
-after Wick rotation $\displaystyle{t=-i\tau}$, the Lorentzian saddle for $\displaystyle{\phi}$ is imaginary. it is therefore convenient to introduce a real Euclidean auxiliary field
+After Wick rotation $\displaystyle{t=-i\tau}$, the Lorentzian saddle for $\displaystyle{\phi}$ is imaginary. It is therefore convenient to introduce a real Euclidean auxiliary field
 
 $$\begin{align}
 \varphi & =-i\phi .
 \end{align}$$
 
-the Euclidean action is then
+The Euclidean action is then
 
 $$\begin{align}
 S_{E} & =\int \mathrm{d}\tau\left(\frac{1}{2}m\left( \frac{\mathrm{d}x}{\mathrm{d}\tau} \right)^{2}+\frac{1}{2}kx^{2}-\lambda  \frac{\mathrm{d}x}{\mathrm{d}\tau}\varphi+\frac{1}{2}\varphi ^{2}\right) \\
@@ -708,27 +708,27 @@ x & \varphi
 \end{pmatrix}.
 \end{align}$$
 
-we can complete the square by the shift
+We can complete the square by the shift
 
 $$\begin{align}
 \tilde{\varphi} & =\varphi-\lambda \frac{\mathrm{d}x}{\mathrm{d}\tau}, \\
 M & =m-\lambda ^{2}.
 \end{align}$$
 
-this gives
+This gives
 
 $$\begin{align}
 S_{E} & =\int \mathrm{d}\tau\left(\frac{1}{2}M\left( \frac{\mathrm{d}x}{\mathrm{d}\tau} \right)^{2}+\frac{1}{2}kx^{2}+\frac{1}{2}\tilde{\varphi}^{2}\right) \\
  & =\frac{1}{2}\int \mathrm{d}\tau\left(x(-M\partial _{\tau}^{2}+k)x+\tilde{\varphi}^{2}\right).
 \end{align}$$
 
-for stability we assume $\displaystyle{M>0}$. the shift is triangular and has field-independent Jacobian, so the determinant factorizes as
+For stability we assume $\displaystyle{M>0}$. The shift is triangular and has field-independent Jacobian, so the determinant factorizes as
 
 $$\begin{align}
 \det \mathcal{O} & =\det(-M\partial _{\tau}^{2}+k)\det(1).
 \end{align}$$
 
-the Euclidean heat kernel in the diagonal variables satisfies
+The Euclidean heat kernel in the diagonal variables satisfies
 
 $$\begin{align}
 (\partial _{t}+\mathcal{O}')K'(t,\tau,\tau') & =0, \\
@@ -738,7 +738,7 @@ K'(0,\tau,\tau') & =\delta(\tau-\tau')I_{2}, \\
 \end{pmatrix}.
 \end{align}$$
 
-on $\displaystyle{\mathbb{R}}$, this gives
+On $\displaystyle{\mathbb{R}}$, this gives
 
 $$\begin{align}
 K'(t,\tau,\tau') & = \begin{pmatrix}
@@ -749,7 +749,7 @@ K_{x}(t,\tau,\tau') & =\frac{1}{\sqrt{4\pi Mt}}e^{-kt}e^{-\frac{(\tau-\tau')^{2}
 K_{\tilde{\varphi}}(t,\tau,\tau') & =e^{-t}\delta(\tau-\tau').
 \end{align}$$
 
-the $\displaystyle{\tilde{\varphi}}$ integration is ultralocal. it describes Gaussian fluctuations normal to the constraint surface, but it has no kinetic operator and no thermal propagation. its determinant is a local normalization factor and will be omitted from the physical partition function. the physical heat trace on $\displaystyle{\mathbb{R}}$ is therefore
+The $\displaystyle{\tilde{\varphi}}$ integration is ultralocal. It describes Gaussian fluctuations normal to the constraint surface, but it has no kinetic operator and no thermal propagation. Its determinant is a local normalization factor and will be omitted from the physical partition function. The physical heat trace on $\displaystyle{\mathbb{R}}$ is therefore
 
 $$\begin{align}
 \mathrm{Tr}K_{x}(t) & =\int _{\mathbb{R}}\mathrm{d}\tau K_{x}(t,\tau,\tau) \\
@@ -769,7 +769,7 @@ $$\begin{align}
 \Omega & =\sqrt{\frac{k}{M}}=\sqrt{\frac{k}{m-\lambda ^{2}}}.
 \end{align}$$
 
-on the thermal circle $\displaystyle{S^{1}}$ with $\displaystyle{\tau\sim \tau+\beta}$, the heat kernel is obtained by the method of images,
+On the thermal circle $\displaystyle{S^{1}}$ with $\displaystyle{\tau\sim \tau+\beta}$, the heat kernel is obtained by the method of images,
 
 $$\begin{align}
 K_{x}^{S^{1}}(t,\tau,\tau') & =\sum _{n\in \mathbb{Z}}K_{x}(t,\tau,\tau'+n\beta) \\
@@ -777,7 +777,7 @@ K_{x}^{S^{1}}(t,\tau,\tau') & =\sum _{n\in \mathbb{Z}}K_{x}(t,\tau,\tau'+n\beta)
 K_{\tilde{\varphi}}^{S^{1}}(t,\tau,\tau') & =e^{-t}\sum _{n\in \mathbb{Z}}\delta(\tau-\tau'+n\beta).
 \end{align}$$
 
-the ultralocal $\displaystyle{\tilde{\varphi}}$ sector again contributes only a local normalization. the physical heat trace is
+The ultralocal $\displaystyle{\tilde{\varphi}}$ sector again contributes only a local normalization. The physical heat trace is
 
 $$\begin{align}
 \mathrm{Tr}K^{S^{1}}_{x}(t) & =\int ^{\beta}_{0}\mathrm{d}\tau K^{S^{1}}_{x}(t,\tau,\tau) \\
@@ -785,7 +785,7 @@ $$\begin{align}
  & =\beta\frac{e^{-kt}}{\sqrt{4\pi Mt}}\left(1+2\sum _{n=1}^{\infty}e^{-\frac{n^{2}\beta^{2}}{4Mt}}\right).
 \end{align}$$
 
-therefore
+Therefore
 
 $$\begin{align}
 \ln Z_{S^{1}} & =\frac{1}{2}\int ^{\infty}_{0}\frac{\mathrm{d}t}{t}\mathrm{Tr}K^{S^{1}}_{x}(t) \\
@@ -793,7 +793,7 @@ $$\begin{align}
  & =-\frac{1}{2}\beta\Omega-\ln(1-e^{-\beta \Omega}).
 \end{align}$$
 
-hence
+Hence
 
 $$\begin{align}
 Z_{S^{1}} & =\frac{e^{-\beta\Omega/2}}{1-e^{-\beta\Omega}}, & \Omega & =\sqrt{\frac{k}{m-\lambda ^{2}}}.
@@ -801,7 +801,7 @@ Z_{S^{1}} & =\frac{e^{-\beta\Omega/2}}{1-e^{-\beta\Omega}}, & \Omega & =\sqrt{\f
 
 ---
 
-we now keep the Euclidean mixed operator before completing the square. the Euclidean action is
+We now keep the Euclidean mixed operator before completing the square. The Euclidean action is
 
 $$\begin{align}
 S_{E} & =\int \mathrm{d}\tau\left(\frac{1}{2}m\dot{x}^{2}+\frac{1}{2}kx^{2}-\lambda \dot{x}\varphi+\frac{1}{2}\varphi ^{2}\right) \\
@@ -814,14 +814,14 @@ x & \varphi
 \end{pmatrix}.
 \end{align}$$
 
-we denote the heat-kernel time by $\displaystyle{s}$. the heat kernel of the mixed system is defined by
+We denote the heat-kernel time by $\displaystyle{s}$. The heat kernel of the mixed system is defined by
 
 $$\begin{align}
 (\partial _{s}+\mathcal{O}_{\tau})K(s;\tau,\tau') & =0, \\
 K(0;\tau,\tau') & =\delta(\tau-\tau')I_{2}.
 \end{align}$$
 
-on $\displaystyle{\mathbb{R}}$, translation invariance gives the Fourier representation
+On $\displaystyle{\mathbb{R}}$, translation invariance gives the Fourier representation
 
 $$\begin{align}
 K^{\mathbb{R}}(s;\tau,\tau') & =\int _{-\infty}^{\infty}\frac{\mathrm{d}p}{2\pi}e^{ip(\tau-\tau')}e^{-s\mathcal{O}(p)}, \\
@@ -831,7 +831,7 @@ mp^{2}+k & i\lambda p \\
 \end{pmatrix}.
 \end{align}$$
 
-define
+Define
 
 $$\begin{align}
 A(p) & =mp^{2}+k, \\
@@ -839,7 +839,7 @@ T(p) & =A(p)+1, \\
 D(p) & =\sqrt{(A(p)-1)^{2}+4\lambda ^{2}p^{2}}.
 \end{align}$$
 
-then
+Then
 
 $$\begin{align}
 e^{-s\mathcal{O}(p)} & =e^{-sT(p)/2}
@@ -850,21 +850,21 @@ e^{-s\mathcal{O}(p)} & =e^{-sT(p)/2}
 \end{pmatrix}.
 \end{align}$$
 
-this expression gives the Euclidean heat kernel of the original mixed operator.
+This expression gives the Euclidean heat kernel of the original mixed operator.
 
-on the thermal circle $\displaystyle{S^{1}}=\mathbb{R}/\beta\mathbb{Z}$, the image sum gives
+On the thermal circle $\displaystyle{S^{1}}=\mathbb{R}/\beta\mathbb{Z}$, the image sum gives
 
 $$\begin{align}
 K^{S^{1}}(s;\tau,\tau') & =\sum _{\ell\in\mathbb{Z}}K^{\mathbb{R}}(s;\tau,\tau'+\ell\beta).
 \end{align}$$
 
-the two eigenvalues of $\displaystyle{\mathcal{O}(p)}$ are
+The two eigenvalues of $\displaystyle{\mathcal{O}(p)}$ are
 
 $$\begin{align}
 \Lambda _{\pm}(p) & = \frac{1}{2}\left(T(p)\pm D(p)\right).
 \end{align}$$
 
-the trace of the heat kernel on the circle follows directly from the image sum:
+The trace of the heat kernel on the circle follows directly from the image sum:
 
 $$\begin{align}
 K_{S^{1}}(s) & =\int ^{\beta}_{0}\mathrm{d}\tau\,\mathrm{tr}\,K^{S^{1}}(s;\tau,\tau) \\
@@ -872,14 +872,14 @@ K_{S^{1}}(s) & =\int ^{\beta}_{0}\mathrm{d}\tau\,\mathrm{tr}\,K^{S^{1}}(s;\tau,\
  & =\beta\sum _{\ell\in\mathbb{Z}}\int _{-\infty}^{\infty}\frac{\mathrm{d}p}{2\pi}e^{-ip\ell\beta}\left(e^{-s\Lambda _{+}(p)}+e^{-s\Lambda _{-}(p)}\right).
 \end{align}$$
 
-the partition function is formally
+The partition function is formally
 
 $$\begin{align}
 \ln Z_{\mathrm{mixed}} & =\frac{1}{2}\int ^{\infty}_{0}\frac{\mathrm{d}s}{s}K_{S^{1}}(s) \\
  & =-\frac{\beta}{2}\sum _{\ell\in\mathbb{Z}}\int _{-\infty}^{\infty}\frac{\mathrm{d}p}{2\pi}e^{-ip\ell\beta}\ln\left(\Lambda _{+}(p)\Lambda _{-}(p)\right).
 \end{align}$$
 
-since
+Since
 
 $$\begin{align}
 \Lambda _{+}(p)\Lambda _{-}(p) & =\det \mathcal{O}(p) \\
@@ -893,7 +893,7 @@ $$\begin{align}
 M & =m-\lambda ^{2}, & \Omega & =\sqrt{\frac{k}{M}}.
 \end{align}$$
 
-define
+Define
 
 $$\begin{align}
 I_{\ell}(\Omega) & =\int _{-\infty}^{\infty}\frac{\mathrm{d}p}{2\pi}e^{-ip\ell\beta}\ln(Mp^{2}+k) \\

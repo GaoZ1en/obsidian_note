@@ -34,7 +34,7 @@ $$\begin{align}
  & +\int \mathrm{d}^{2}x\left( r\partial _{\phi}\delta A_{1}^{t}+\frac{r^{3}}{1+r^{2}}\partial _{t}\delta A_{1}^{\phi} \right)\wedge \delta A_{2}^{\phi}
 \end{align}$$
 
-then we will express the symplectic form in the basis $\displaystyle{a_{+,m,n},a_{-,m,n},a^{\dagger}_{+,m,n}}$ and $\displaystyle{a^{\dagger}_{-,m,n}}$. we first present some results
+then we will express the symplectic form in the basis $\displaystyle{a_{+,m,n},a_{-,m,n},a^{\dagger}_{+,m,n}}$ and $\displaystyle{a^{\dagger}_{-,m,n}}$. We first present some results
 
 $$\begin{align}
 \Omega[h^{(+)}_{+,m_{1}\geqslant 1,n_{1}},h^{(-)}_{+,m_{2}\geqslant 1,n_{2}}]& =-2\pi i \frac{\mu ^{2}+(2n_{1}+m_{1}+\mu)^{2}-m_{1}^{2}}{(2n_{1}+m_{1}+\mu)^{2}} \frac{\Gamma(n_{1}+\mu+1)\Gamma(n_{1}+m_{1})}{\Gamma(n_{1}+m_{1}+\mu)n_{1}!}\delta _{m_{1}m_{2}}\delta _{n_{1}n_{2}} \\

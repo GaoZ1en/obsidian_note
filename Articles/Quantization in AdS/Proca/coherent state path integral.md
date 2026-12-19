@@ -1,6 +1,6 @@
-# harmonic oscillator
+# Harmonic Oscillator
 
-we start from a harmonic oscillator.
+We start from a harmonic oscillator.
 
 $$
 \tag{1.0}\begin{align}
@@ -8,9 +8,9 @@ S & =\int ^{t_{f}}_{t_{i}}\left(\frac{1}{2}\dot{x}^{2}-\frac{1}{2}\omega ^{2}x^{
 \end{align}
 $$
 
-## CPS formalism and canonical quantization
+## CPS Formalism and Canonical Quantization
 
-take a variation, we get the eom and symplectic potential
+Take a variation, we get the eom and symplectic potential
 
 $$
 \tag{1.1}\begin{align}
@@ -103,11 +103,11 @@ $$
 \end{align}
 $$
 
-the Hilbert space is then spanned by $\displaystyle{\{\ket{n}\}}$. in the derivation of path integral, we will impose normal ordering on the hamiltonian operator.
+the Hilbert space is then spanned by $\displaystyle{\{\ket{n}\}}$. In the derivation of path integral, we will impose normal ordering on the hamiltonian operator.
 
-## coherent state representation
+## Coherent State Representation
 
-now we want to transfer to coherent state representation. we define the coherent state $\displaystyle{\ket{z}}$ as the eigenstate of $\displaystyle{a}$
+Now we want to transfer to coherent state representation. We define the coherent state $\displaystyle{\ket{z}}$ as the eigenstate of $\displaystyle{a}$
 
 $$
 \tag{1.12}\begin{align}
@@ -132,9 +132,9 @@ $$
 \end{align}
 $$
 
-## path integral formalism
+## Path Integral Formalism
 
-now we will derive path integral representation of the transition amplitude between two coherent states
+Now we will derive path integral representation of the transition amplitude between two coherent states
 
 $$
 \tag{1.15}\begin{align}
@@ -142,7 +142,7 @@ $$
 \end{align}
 $$
 
-where $\displaystyle{z_{0}=z_{i},z_{N}=z_{f}}$. for small $\displaystyle{\Delta T}$, we have
+where $\displaystyle{z_{0}=z_{i},z_{N}=z_{f}}$. For small $\displaystyle{\Delta T}$, we have
 
 $$
 \tag{1.16}\begin{align}
@@ -187,9 +187,9 @@ $$
 \end{align}
 $$
 
-## partition function
+## Partition Function
 
-we want to calculate the partition function to verify the correctness of the path integral formalism
+We want to calculate the partition function to verify the correctness of the path integral formalism
 
 $$
 \tag{1.20}\begin{align}
@@ -205,7 +205,7 @@ S_{E}[z,z^{*}] & =\int ^{\beta}_{0}\mathrm{d}\tau \frac{1}{2}\left(z^{*}\dot{z}-
 \end{align}
 $$
 
-discretize the time interval into $\displaystyle{N}$ slices with $\displaystyle{\Delta \tau=\frac{\beta}{N}}$, label $\displaystyle{z_{k}=z(k\Delta \tau)}$, and impose the periodic boundary condition $\displaystyle{z_{0}=z_{N}}$. then the partition function with normal ordering in the discrete form reads
+discretize the time interval into $\displaystyle{N}$ slices with $\displaystyle{\Delta \tau=\frac{\beta}{N}}$, label $\displaystyle{z_{k}=z(k\Delta \tau)}$, and impose the periodic boundary condition $\displaystyle{z_{0}=z_{N}}$. Then the partition function with normal ordering in the discrete form reads
 
 $$\begin{align}
 Z[\beta] & =\int \prod ^{N-1}_{k=0} \frac{\mathrm{d}^{2}z_{k}}{\pi}\exp\left(-\sum ^{N-1}_{k=0}\left( \frac{1}{2}z^{*}_{k}(z_{k+1}-z_{k})-\frac{1}{2}(z^{*}_{k+1}-z_{k}^{*})z_{k}+\Delta \tau \omega \bar{z}_{k}z_{k} \right)\right)
@@ -218,7 +218,7 @@ z_{k} & =\frac{1}{\sqrt{ N }}\sum ^{N-1}_{n=0}z_{n}e^{i\frac{2\pi n}{N}k} \\
 \implies z_{n} & =\frac{1}{\sqrt{ N }}\sum ^{N-1}_{k=0}z_{k}e^{-i\frac{2\pi n}{N}k}
 \end{align}$$
 
-then the Jacobian of this transformation is $\displaystyle{1}$. then
+then the Jacobian of this transformation is $\displaystyle{1}$. Then
 
 $$\begin{align}
 Z[\beta] & =\int \prod ^{N-1}_{n=0} \frac{\mathrm{d}^{2}z_{n}}{\pi}\exp\left(-\sum ^{N-1}_{k=0}\left( \frac{1}{2} \frac{1}{N}\sum ^{N-1}_{n,n'=0}z_{n}^{*}z_{n'}e^{-i \frac{2\pi (n-n')}{N}k}\left(e^{i \frac{2\pi n'}{N}}-1 \right)-\frac{1}{2} \frac{1}{N}\sum ^{N-1}_{n,n'=0}z_{n}^{*}z_{n'}e^{-i \frac{2\pi(n'-n)}{N}k}\left( e^{-i \frac{2\pi n'}{N} }-1 \right)+\frac{1}{N}\Delta \tau \omega \sum ^{N-1}_{n,n'=0}z_{n}^{*}z_{n'}e^{-i \frac{2\pi(n'-n)}{N}k} \right)\right) \\
@@ -240,9 +240,9 @@ $$\begin{align}
 
 have no idea.
 
-## twisted boundary condition
+## Twisted Boundary Condition
 
-now we want to calculate $\displaystyle{\mathrm{Tr}e^{-\beta H}e^{i\alpha N}}$, where $\displaystyle{N=a^{\dagger}a}$ is the number operator. since $\displaystyle{[H,N]=0}$, we have
+Now we want to calculate $\displaystyle{\mathrm{Tr}e^{-\beta H}e^{i\alpha N}}$, where $\displaystyle{N=a^{\dagger}a}$ is the number operator. Since $\displaystyle{[H,N]=0}$, we have
 
 $$\begin{align}
 Z[\beta,\alpha] & =\int _{z=z(0)}^{z=z(\beta)}\mathcal{D}^{2}z\exp\left(-S_{E}[z,z^{*}]\right)
@@ -254,7 +254,7 @@ $$\begin{align}
 z(\beta) & =e^{i\alpha}z(0)
 \end{align}$$
 
-the Euclidean action remains the same. discretize the time interval into $\displaystyle{N}$ slices with $\displaystyle{\Delta \tau=\frac{\beta}{N}}$, label $\displaystyle{z_{k}=z(k\Delta \tau)}$, and impose the twisted boundary condition $\displaystyle{z_{N}=e^{i\alpha}z_{0}}$. then the partition function with normal ordering in the discrete form reads
+the Euclidean action remains the same. Discretize the time interval into $\displaystyle{N}$ slices with $\displaystyle{\Delta \tau=\frac{\beta}{N}}$, label $\displaystyle{z_{k}=z(k\Delta \tau)}$, and impose the twisted boundary condition $\displaystyle{z_{N}=e^{i\alpha}z_{0}}$. Then the partition function with normal ordering in the discrete form reads
 
 $$\begin{align}
 Z[\beta,\alpha] & =\int \prod ^{N-1}_{k=0} \frac{\mathrm{d}^{2}z_{k}}{\pi}\exp\left(-\sum ^{N-1}_{k=0}\left( \frac{1}{2}z^{*}_{k}(z_{k+1}-z_{k})-\frac{1}{2}(z^{*}_{k+1}-z_{k}^{*})z_{k}+\Delta \tau \omega z^{*}_{k}z_{k} \right)\right)
@@ -267,7 +267,7 @@ z_{k} & =\frac{1}{\sqrt{ N }}\sum ^{N-1}_{n=0}z_{n}e^{i\frac{2\pi n+\alpha}{N}k}
 \implies z_{n} & =\frac{1}{\sqrt{ N }}\sum ^{N-1}_{k=0}z_{k}e^{-i\frac{2\pi n+\alpha}{N}k}
 \end{align}$$
 
-the Jacobian of this transformation is still $\displaystyle{1}$. then
+the Jacobian of this transformation is still $\displaystyle{1}$. Then
 
 $$\begin{align}
 Z[\beta,\alpha] & =\int \prod ^{N-1}_{k=0} \frac{\mathrm{d}^{2}z_{n}}{\pi}\exp\left(-\sum ^{N-1}_{k=0}\left( \frac{1}{2} \frac{1}{N}\sum ^{N-1}_{n,n'=0}z_{n}^{*}z_{n'}e^{-i \frac{2\pi (n-n')}{N}k}\left(e^{i \frac{2\pi n'+\alpha}{N}}-1 \right)-\frac{1}{2} \frac{1}{N}\sum ^{N-1}_{n,n'=0}z_{n}^{*}z_{n'}e^{-i \frac{2\pi(n'-n) }{N}k}\left( e^{-i \frac{2\pi n'+\alpha}{N} }-1 \right)+\frac{1}{N}\Delta \tau \omega \sum ^{N-1}_{n,n'=0}z_{n}^{*}z_{n'}e^{-i \frac{2\pi(n'-n) }{N}k} \right)\right) \\
@@ -279,9 +279,9 @@ Z[\beta,\alpha] & =\int \prod ^{N-1}_{k=0} \frac{\mathrm{d}^{2}z_{n}}{\pi}\exp\l
 
 which is the correct partition function with twisted boundary condition...
 
-# free scalar in $\mathrm{AdS}_{3}$
+# Free Scalar in $\mathrm{AdS}_{3}$
 
-we consider a free scalar in $\mathrm{AdS}_{3}$
+We consider a free scalar in $\mathrm{AdS}_{3}$
 
 $$\begin{align}
 S & =-\frac{1}{2}\int \mathrm{d}^{3}x\sqrt{ -g }\left(\nabla _{\mu}\varphi \nabla ^{\mu}\varphi+\mu ^{2}\varphi ^{2}\right)
@@ -293,9 +293,9 @@ $$\begin{align}
 \mathrm{d}s^{2} & =-(1+r^{2})\mathrm{d}t^{2}+\frac{\mathrm{d}r^{2}}{1+r^{2}}+r^{2}\mathrm{d}\phi ^{2}
 \end{align}$$
 
-## CPS formalism and canonical quantization
+## CPS Formalism and Canonical Quantization
 
-take a variation of the action, we get the eom and presymplectic potential
+Take a variation of the action, we get the eom and presymplectic potential
 
 $$\begin{align}
 \delta S & =\int _{M} \mathrm{d}^{3}x\sqrt{ -g }E\delta \varphi +\theta|_{t_{f}}-\theta|_{t_{i}} \\
@@ -388,11 +388,11 @@ a_{n,\bar{n}}\ket{0} =0
 
 and by iteratively acting $\displaystyle{a^{\dagger}_{n,\bar{n}}}$ on $\displaystyle{\ket{0}}$, we get the excitation states $\displaystyle{\prod _{n,\bar{n}=0}^{\infty}\frac{(a^{\dagger}_{n,\bar{n}})^{N_{n,\bar{n}}}}{\sqrt{ N_{n,\bar{n}}! }}\ket{0}}$, and the Hilbert space is then spanned by $\displaystyle{\left\{\prod _{n,\bar{n}=0}^{\infty}\frac{(a^{\dagger}_{n,\bar{n}})^{N_{n,\bar{n}}}}{\sqrt{ N_{n,\bar{n}}! }}\ket{0}\right\}}$.
 
-in the quantum level, normal ordering is needed to calculate the Hamiltonian and angular momentum.
+In the quantum level, normal ordering is needed to calculate the Hamiltonian and angular momentum.
 
-## coherent state representation
+## Coherent State Representation
 
-for each $\displaystyle{\varphi _{n,\bar{n}}}$ mode, define
+For each $\displaystyle{\varphi _{n,\bar{n}}}$ mode, define
 
 $$\begin{align}
 a_{n,\bar{n}}\ket{z_{n,\bar{n}}}  & =z_{n,\bar{n}}\ket{z_{n,\bar{n}}}
@@ -417,9 +417,9 @@ $$\begin{align}
 1 & =\int \prod ^{\infty}_{n,\bar{n}=0} \frac{\mathrm{d}^{2}z_{n,\bar{n}}}{\pi} \ket{\boldsymbol{z}} \bra{\boldsymbol{z}}
 \end{align}$$
 
-## path integral formalism
+## Path Integral Formalism
 
-path integral formalism here is quite similar to the harmonic oscillator case. we write down the final results without derivation
+Path integral formalism here is quite similar to the harmonic oscillator case. We write down the final results without derivation
 
 $$\begin{align}
 \braket{ \boldsymbol{z}_{f}|e^{-iHT}|\boldsymbol{z}_{i} }  & =\int _{\boldsymbol{z}=\boldsymbol{z}(t_{i})}^{\boldsymbol{z}=\boldsymbol{z}(t_{f})} \mathcal{D}^{2}\boldsymbol{z}\exp\left(iS[\boldsymbol{z},\boldsymbol{z}^{*}]\right)
@@ -433,7 +433,7 @@ S[\boldsymbol{z},\boldsymbol{z}^{*}] & =\int ^{t_{f}}_{t_{i}}\sum ^{\infty}_{n,\
 \omega _{n,\bar{n}} & =\Delta+n+\bar{n}
 \end{align}$$
 
-## partition function
+## Partition Function
 
 $$\begin{align}
 Z[\beta] & =\mathrm{Tr}e^{-\beta H} \\
@@ -458,25 +458,25 @@ $$\begin{align}
 Z(\beta) & =\prod ^{\infty}_{n,\bar{n}=0}\frac{1}{1-q^{\omega _{n,\bar{n}}}}
 \end{align}$$
 
-where $\displaystyle{q=e^{-\beta}}$. this result matches the operator formalism result.
+where $\displaystyle{q=e^{-\beta}}$. This result matches the operator formalism result.
 
-$\displaystyle{\mathrm{Tr}e^{-\beta H}e^{i\alpha J}}$. the Euclidean action remains the same. for each mode $\displaystyle{z_{n,\bar{n}}}$ the periodic boundary condition gets twisted
+$\displaystyle{\mathrm{Tr}e^{-\beta H}e^{i\alpha J}}$. The Euclidean action remains the same. For each mode $\displaystyle{z_{n,\bar{n}}}$ the periodic boundary condition gets twisted
 
 $$\begin{align}
 z_{n,\bar{n}}(\beta)=e^{i\alpha j_{n,\bar{n}}}z_{n,\bar{n}}(0)
 \end{align}$$
 
-where $\displaystyle{j_{n,\bar{n}}=\bar{n}-n}$. by experience from the harmonic oscillator case, we directly write down the final result of the partition function
+where $\displaystyle{j_{n,\bar{n}}=\bar{n}-n}$. By experience from the harmonic oscillator case, we directly write down the final result of the partition function
 
 $$\begin{align}
 Z[\beta,\alpha] & =\prod ^{\infty}_{n,\bar{n}=0} \frac{1}{1-z^{j_{n,\bar{n}}}q^{\omega _{n,\bar{n}}}}
 \end{align}$$
 
-where $\displaystyle{z=e^{i\alpha}}$. this result also matches the operator formalism result.
+where $\displaystyle{z=e^{i\alpha}}$. This result also matches the operator formalism result.
 
-# Proca field in $\mathrm{AdS}_{3}$
+# Proca Field in $\mathrm{AdS}_{3}$
 
-we consider a Proca vector field in $\mathrm{AdS}_{3}$
+We consider a Proca vector field in $\mathrm{AdS}_{3}$
 
 $$\begin{align}
 S & =\int \mathrm{d}^{3}x\sqrt{ -g }\left(-\frac{1}{4}F_{\mu \nu}F^{\mu \nu}-\frac{1}{2}\mu ^{2}A_{\mu}A^{\mu}\right)
@@ -488,9 +488,9 @@ $$\begin{align}
 \mathrm{d}s^{2} & =-(1+r^{2})\mathrm{d}t^{2}+\frac{\mathrm{d}r^{2}}{1+r^{2}}+r^{2}\mathrm{d}\phi ^{2}
 \end{align}$$
 
-## CPS formalism and quantization
+## CPS Formalism and Quantization
 
-take a variation of the action, we get the eom and presymplectic potential
+Take a variation of the action, we get the eom and presymplectic potential
 
 $$\begin{align}
 \delta S & =\int _{M} \mathrm{d}^{3}x\sqrt{ -g }E^{\nu}\delta A_{\nu} +\theta|_{t_{f}}-\theta|_{t_{i}} \\
@@ -534,7 +534,7 @@ H & =\frac{1}{2}\sum ^{\infty}_{n,\bar{n}=0}(\mu+1+n+\bar{n})\left(a_{l,n,\bar{n
 J & =\frac{1}{2}\sum ^{\infty}_{n,\bar{n}=0}\left(\bar{n}-n+1\right)(a_{l,n,\bar{n}}a^{\dagger}_{l,n,\bar{n}}+a^{\dagger}_{l,n,\bar{n}}a_{l,n,\bar{n}})+(\bar{n}-n-1)\left(a_{r,n,\bar{n}}a^{\dagger}_{r,n,\bar{n}}+a^{\dagger}_{r,n,\bar{n}}a_{r,n,\bar{n}}\right)
 \end{align}$$
 
-lift $\displaystyle{a_{l/r,n,\bar{n}}}$ and $\displaystyle{a^{\dagger}_{l/r,n,\bar{n}}}$ to quantum operators. vacuum state $\displaystyle{\ket{0}}$ is defined as
+lift $\displaystyle{a_{l/r,n,\bar{n}}}$ and $\displaystyle{a^{\dagger}_{l/r,n,\bar{n}}}$ to quantum operators. Vacuum state $\displaystyle{\ket{0}}$ is defined as
 
 $$\begin{align}
 a_{l/r,n,\bar{n}}\ket{0} =0
@@ -546,16 +546,16 @@ $$\begin{align}
 \prod ^{\infty}_{n,\bar{n}=0}\frac{(a^{\dagger}_{l,n,\bar{n}})^{N_{l,n,\bar{n}}}(a^{\dagger}_{r,n,\bar{n}})^{N_{r,n,\bar{n}}}}{\sqrt{ N_{l,n,\bar{n}}!N_{r,n,\bar{n}}! }}\ket{0}
 \end{align}$$
 
-and Hilbert space $\displaystyle{\left\{\prod ^{\infty}_{n,\bar{n}=0}\frac{(a^{\dagger}_{l,n,\bar{n}})^{N_{l,n,\bar{n}}}(a^{\dagger}_{r,n,\bar{n}})^{N_{r,n,\bar{n}}}}{\sqrt{ N_{l,n,\bar{n}}!N_{r,n,\bar{n}}! }}\ket{0} \right\}}$. normal ordering is proposed to the Hamiltonian and angular momentum
+and Hilbert space $\displaystyle{\left\{\prod ^{\infty}_{n,\bar{n}=0}\frac{(a^{\dagger}_{l,n,\bar{n}})^{N_{l,n,\bar{n}}}(a^{\dagger}_{r,n,\bar{n}})^{N_{r,n,\bar{n}}}}{\sqrt{ N_{l,n,\bar{n}}!N_{r,n,\bar{n}}! }}\ket{0} \right\}}$. Normal ordering is proposed to the Hamiltonian and angular momentum
 
 $$\begin{align}
 H & =\sum ^{\infty}_{n,\bar{n}=0}(\mu+1+n+\bar{n})\left(a^{\dagger}_{l,n,\bar{n}}a_{l,n,\bar{n}}+a^{\dagger}_{r,n,\bar{n}}a_{r,n,\bar{n}}\right) \\
 J & =\sum ^{\infty}_{n,\bar{n}=0}\left(\bar{n}-n+1\right)a^{\dagger}_{l,n,\bar{n}}a_{l,n,\bar{n}}+\left(\bar{n}-n-1\right)a^{\dagger}_{r,n,\bar{n}}a_{r,n,\bar{n}}
 \end{align}$$
 
-## coherent state representation
+## Coherent State Representation
 
-define
+Define
 
 $$\begin{align}
 a_{l/r,n,\bar{n}}\ket{z_{l/r,n,\bar{n}}}  & =z_{l/r,n,\bar{n}}\ket{z_{l/r,n,\bar{n}}}
@@ -580,7 +580,7 @@ $$\begin{align}
 \boldsymbol{1} & =\int \prod ^{\infty}_{n,\bar{n}=0} \frac{\mathrm{d}^{2}z_{l,n,\bar{n}}}{\pi} \frac{\mathrm{d}^{2}z_{r,n,\bar{n}}}{\pi} \ket{\boldsymbol{z}_{l},\boldsymbol{z}_{r}} \bra{\boldsymbol{z}_{l},\boldsymbol{z}_{r}}
 \end{align}$$
 
-## path integral formalism
+## Path Integral Formalism
 
 $$\begin{align}
 \braket{ \boldsymbol{z}_{f,l},\boldsymbol{z}_{f,r}|e^{-iHT}|\boldsymbol{z}_{i,l},\boldsymbol{z}_{i,r} }  & =\int _{\boldsymbol{z}_{l}=\boldsymbol{z}_{i,l}}^{\boldsymbol{z}_{l}=\boldsymbol{z}_{f,l}}\int _{\boldsymbol{z}_{r}=\boldsymbol{z}_{i,r}}^{\boldsymbol{z}_{r}=\boldsymbol{z}_{f,r}} \mathcal{D}^{2}\boldsymbol{z}_{l}\mathcal{D}^{2}\boldsymbol{z}_{r}\exp\left(iS[\boldsymbol{z}_{l},\boldsymbol{z}^{*}_{l},\boldsymbol{z}_{r},\boldsymbol{z}^{*}_{r}]\right)
@@ -594,7 +594,7 @@ S[\boldsymbol{z}_{l},\boldsymbol{z}^{*}_{l},\boldsymbol{z}_{r},\boldsymbol{z}^{*
  & \quad +\int ^{t_{f}}_{t_{i}}\mathrm{d}t \sum ^{\infty}_{n,\bar{n}=0}\left(\frac{1}{2}(z^{*}_{r,n,\bar{n}}\dot{z}_{r,n,\bar{n}}-\dot{z}^{*}_{r,n,\bar{n}}z_{r,n,\bar{n}})-\omega _{n,\bar{n}}|z_{r,n,\bar{n}}|^{2}\right)
 \end{align}$$
 
-## partition function
+## Partition Function
 
 $$\begin{align}
 Z(\beta,\alpha) & =\mathrm{Tr}e^{-\beta H}e^{ i\alpha J } \\
@@ -614,15 +614,15 @@ $$\begin{align}
 z_{l/r,n,\bar{n}}(\beta) & =e^{\beta \Omega\, j_{l/r,n,\bar{n}}}z_{l/r,n,\bar{n}}(0) \\
 \end{align}$$
 
-where $\displaystyle{j_{l,n,\bar{n}}=\bar{n}-n+1}$ and $\displaystyle{j_{r,n,\bar{n}}=\bar{n}-n-1}$. then the partition function becomes
+where $\displaystyle{j_{l,n,\bar{n}}=\bar{n}-n+1}$ and $\displaystyle{j_{r,n,\bar{n}}=\bar{n}-n-1}$. Then the partition function becomes
 
 $$\begin{align}
 Z[\beta,\alpha] & =\prod ^{\infty}_{n,\bar{n}=0} \frac{1}{1-q^{\mu/2+1+n}\bar{q}^{\mu/2+\bar{n}}} \frac{1}{1-q^{\mu/2+n}\bar{q}^{\mu/2+1+\bar{n}}}
 \end{align}$$
 
-where $\displaystyle{q=e^{-\beta+i\alpha}}$. this result matches the operator formalism result.
+where $\displaystyle{q=e^{-\beta+i\alpha}}$. This result matches the operator formalism result.
 
-# electric field in $\displaystyle{4d}$ Minkowski spacetime
+# Electric Field in $\displaystyle{4d}$ Minkowski Spacetime
 
 $$\begin{align}
 S & =\int \mathrm{d}^{4}x\left( -\frac{1}{4}F_{\mu \nu}F^{\mu \nu}\right)
@@ -637,7 +637,7 @@ E^{\nu} & =\nabla _{\mu}F^{\mu \nu} \\
 \omega & =\delta \theta=\int \mathrm{d}^{3}x\delta F^{0\nu}\wedge \delta A_{\nu}
 \end{align}$$
 
-we adopt the temporal gauge $\displaystyle{A^{0}=0}$ and Coulomb gauge $\displaystyle{\vec{\nabla}\cdot \vec{A}=0}$. the general solution to the eom is
+we adopt the temporal gauge $\displaystyle{A^{0}=0}$ and Coulomb gauge $\displaystyle{\vec{\nabla}\cdot \vec{A}=0}$. The general solution to the eom is
 
 $$\begin{align}
 A^{i} & =\sum _{\sigma=\pm}\varepsilon ^{i}_{\vec{k},\sigma}\int \mathrm{d}^{3}\vec{k}\left(a_{\vec{k},\sigma}\varphi _{\vec{k}}(x)+a^{\dagger}_{\vec{k},\sigma}\varphi _{\vec{k}}^{*}(x)\right) \\
@@ -671,7 +671,7 @@ $$\begin{align}
 
 Hilbert space are spanned by vacuum and such excitation states.
 
-the Hamiltonian becomes
+The Hamiltonian becomes
 
 $$\begin{align}
 H & =:\sum _{\sigma=\pm}\frac{1}{2}\int \mathrm{d}^{3}\vec{k}\omega _{\vec{k}}\left(a^{\dagger}_{\vec{k},\sigma}a_{\vec{k},\sigma}+a_{\vec{k},\sigma}a^{\dagger}_{\vec{k},\sigma}\right): \\
@@ -680,7 +680,7 @@ H & =:\sum _{\sigma=\pm}\frac{1}{2}\int \mathrm{d}^{3}\vec{k}\omega _{\vec{k}}\l
 
 here we adopt normal ordering.
 
-define the coherent state to mode $\displaystyle{\vec{k},\sigma}$ as
+Define the coherent state to mode $\displaystyle{\vec{k},\sigma}$ as
 
 $$\begin{align}
 a_{\vec{k},\sigma}\ket{z_{\vec{k},\sigma}} =z_{\vec{k},\sigma}\ket{z_{\vec{k},\sigma}}
@@ -718,7 +718,7 @@ $$\begin{align}
 S_{E}[\boldsymbol{z},\boldsymbol{z}^{*}] & =\sum _{\sigma=\pm}\int ^{\beta}_{0}\mathrm{d}\tau \int \mathrm{d}^{3}\vec{k} \left(\frac{1}{2}(z^{*}_{\vec{k},\sigma}\dot{z}_{\vec{k},\sigma}-\dot{z}^{*}_{\vec{k},\sigma}z_{\vec{k},\sigma})+\omega _{\vec{k}}|z_{\vec{k},\sigma}|^{2}\right)
 \end{align}$$
 
-and $\displaystyle{z_{\vec{k},\sigma}}$ satisfies the periodic boundary condition $\displaystyle{z_{\vec{k},\sigma}(\beta)=z_{\vec{k},\sigma}(0)}$. we can expand $\displaystyle{z_{\vec{k}}}$ in Matsubara modes
+and $\displaystyle{z_{\vec{k},\sigma}}$ satisfies the periodic boundary condition $\displaystyle{z_{\vec{k},\sigma}(\beta)=z_{\vec{k},\sigma}(0)}$. We can expand $\displaystyle{z_{\vec{k}}}$ in Matsubara modes
 
 $$\begin{align}
 z_{\vec{k},\sigma}(\tau) & =\frac{1}{\sqrt{ \beta }}\sum ^{\infty}_{m=-\infty}z_{\vec{k},\sigma}(i\omega _{m})e^{-i\omega _{m}\tau} \\
@@ -754,7 +754,7 @@ E & =-\frac{\partial}{\partial \beta}\ln Z \\
 
 ---
 
-here is a trick called "zeta function regularization" to evaluate the infinite product
+Here is a trick called "zeta function regularization" to evaluate the infinite product
 
 $$\begin{align}
 S^{-1} & =\prod _{n}  (i\omega _{n}+\omega) \\
@@ -776,7 +776,7 @@ $$\begin{align}
 \zeta _{\mathbb{R}}(z) & =\sum ^{\infty}_{n=1} \frac{1}{n^{z}}, & \mathrm{Re}(z)>1
 \end{align}$$
 
-then by analytic continuation, we have $\displaystyle{\zeta _{\mathbb{R}}(0)=-\frac{1}{2}}$ and $\displaystyle{\zeta _{\mathbb{R}}'(0)=-\frac{1}{2}\ln(2\pi)}$. substitute them back, we get
+then by analytic continuation, we have $\displaystyle{\zeta _{\mathbb{R}}(0)=-\frac{1}{2}}$ and $\displaystyle{\zeta _{\mathbb{R}}'(0)=-\frac{1}{2}\ln(2\pi)}$. Substitute them back, we get
 
 $$\begin{align}
 S^{-1} & =\omega \left( \frac{2\pi}{\beta} \right)^{2\zeta _{\mathbb{R}}(0)}\exp\left(-2\zeta _{\mathbb{R}}'(0)\right)\frac{\sinh(\beta \omega/2)}{\beta \omega/2} \\

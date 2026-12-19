@@ -1,4 +1,4 @@
-isometries in $\displaystyle{\mathrm{AdS}_{3}}$ form a group $\displaystyle{\mathrm{SO}(2,2)\cong\mathrm{SL}(2,\mathbb{R})\times \mathrm{SL}(2,\mathbb{R})}$, with Killing vectors
+Isometries in $\displaystyle{\mathrm{AdS}_{3}}$ form a group $\displaystyle{\mathrm{SO}(2,2)\cong\mathrm{SL}(2,\mathbb{R})\times \mathrm{SL}(2,\mathbb{R})}$, with Killing vectors
 
 $$\begin{align}
 \xi _{1} & =\frac{1}{2}e^{i(t-\phi)}\left( r(1+r^{2})^{-1/2} \frac{\partial}{\partial t}-i(1+r^{2})^{1/2} \frac{\partial}{\partial r}-r^{-1}(1+r^{2})^{1/2} \frac{\partial}{\partial \phi} \right) \\
@@ -78,7 +78,7 @@ $$
 
 ---
 
-as for massive free scalar
+As for massive free scalar
 
 $$\begin{align}
 (\mathcal{C}+\mathcal{\bar{C}})\phi & =-\frac{1}{2}\nabla ^{2}\phi \\
@@ -112,7 +112,7 @@ $$\begin{align}
 
 ---
 
-now we will explicitly calculate the Casimirs acting on vector field $\displaystyle{A^{\mu}}$. we have
+Now we will explicitly calculate the Casimirs acting on vector field $\displaystyle{A^{\mu}}$. We have
 
 $$\begin{align}
 \mathcal{C}A^{\mu} & =\left( \mathcal{L}_{\xi_{0}}^{2}-\frac{1}{2}\mathcal{L}_{\xi _{-1}}\mathcal{L}_{\xi_{1}}-\frac{1}{2}\mathcal{L}_{\xi_{1}}\mathcal{L}_{\xi _{-1}} \right)A^{\mu} \\

@@ -1,11 +1,11 @@
-we first introduce the Darboux's formula
+We first introduce the Darboux's formula
 
 $$\begin{align}
 \varphi ^{(n)}(0)(f(z)-f(a)) & =\sum ^{n}_{m=1}(-1)^{m-1}(z-a)^{m}(\varphi ^{(n-m)}(1)f^{(m)}(z)-\varphi ^{(n-m)}(0)f^{(m)}(a)) \\
  & +(-)^{m}(z-a)^{n+1}\int ^{1}_{0}\varphi(t)f^{(n+1)}[a+(z-a)t]\mathrm{d}t
 \end{align}$$
 
-this is a generalization of Taylor's formula with integral remainder. here $\displaystyle{\varphi(x)}$ is a polynomial of degree $n$. let $\displaystyle{\varphi(x)=\varphi _{n}(x)}$ be the Bernoulli polynomial defined by
+this is a generalization of Taylor's formula with integral remainder. Here $\displaystyle{\varphi(x)}$ is a polynomial of degree $n$. Let $\displaystyle{\varphi(x)=\varphi _{n}(x)}$ be the Bernoulli polynomial defined by
 
 $$\begin{align}
 \varphi _{n}(x) & =\frac{1}{(n-1)!}\int ^{x}_{0}t^{n-1}(t-1)^{n}\mathrm{d}t

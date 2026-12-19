@@ -1,4 +1,4 @@
-in [[Articles/Quantization in AdS/Proca/modes/ADM decomposition|ADM decomposition]], we have derived an equation about $\displaystyle{A^{t}}$
+In [[Articles/Quantization in AdS/Proca/modes/ADM decomposition|ADM decomposition]], we have derived an equation about $\displaystyle{A^{t}}$
 
 $$\begin{align}
 -\frac{1}{N}D_{a}\left( \frac{1}{N}D^{a}(N^{2}A^{t}) \right)+\mu ^{2}A^{t} & =\frac{1}{N}D_{a}\left( \frac{1}{N}\partial _{t}A^{a} \right)
@@ -169,7 +169,7 @@ Plot[mainFunction[r, \[Mu]Value], {r, rMin, rMax},
 
 ---
 
-now we will try
+Now we will try
 
 $$\begin{align}
 {h^{(+)}_{+,m=0,n=0}}^{t} & =e^{-i(\mu+2)t} \frac{1}{\mu+2}(\mu r^{2}-2)(1+r^{2})^{-(\mu+4)/2} \\
@@ -215,7 +215,7 @@ these two formula are equivalent, but i can't prove it due to complicated hyperg
 
 ---
 
-we will prove that $\displaystyle{A^{t}}$ expressed by Green function satisfies
+We will prove that $\displaystyle{A^{t}}$ expressed by Green function satisfies
 
 $$\begin{align}
 \nabla _{\mu}A^{\mu} & =0

@@ -36,7 +36,7 @@ $$
 \end{align}
 $$
 
-# modes
+# Modes
 
 $$
 \tag{2.1}
@@ -59,7 +59,7 @@ $$
 \end{align}
 $$
 
-then we will give the explicit expression of $\displaystyle{{f^{(+)}_{r,n,\bar{n}}}^{\mu}}$. starting from
+then we will give the explicit expression of $\displaystyle{{f^{(+)}_{r,n,\bar{n}}}^{\mu}}$. Starting from
 
 $$
 \tag{2.3}\begin{align}
@@ -132,7 +132,7 @@ $$
 \end{align}
 $$
 
-so by induction, we had proven (2.6). when $\displaystyle{n< \bar{n}}$, we have to make a change $\displaystyle{n\leftrightarrow \bar{n}}$(?), or we can write
+so by induction, we had proven (2.6). When $\displaystyle{n< \bar{n}}$, we have to make a change $\displaystyle{n\leftrightarrow \bar{n}}$(?), Or we can write
 
 $$
 \tag{.}\begin{align}
@@ -207,7 +207,7 @@ $$
 
 ---
 
-the final result is
+The final result is
 
 $$\begin{align}
 {f^{(+)}_{r,n,\bar{n}}}^{\mu} & =\sqrt{ \frac{1}{n!\bar{n}!(\mu+2)_{n}(\mu)_{\bar{n}}} } \sqrt{ \frac{\mu+1}{\pi \mu} }\left(\mathcal{L}_{\xi _{-1}}^{n}\mathcal{L}_{\bar{\xi}_{-1}}^{\bar{n}} \frac{e^{-i(\mu+2)t}}{(1+r^{2})^{(\mu+2)/2}}\bar{\xi}_{1}^{\mu}+2i\bar{n}\mathcal{L}_{\xi _{-1}}^{n}\mathcal{L}_{\bar{\xi}_{-1}}^{\bar{n}-1} \frac{e^{-i(\mu+2)t}}{(1+r^{2})^{(\mu+2)/2}}\bar{\xi}_{0}^{\mu}-\bar{n}(\bar{n}-1)\mathcal{L}_{\xi _{-1}}^{n}\mathcal{L}_{\bar{\xi}_{-1}}^{\bar{n}-2} \frac{e^{-i(\mu+2)t}}{(1+r^{2})^{(\mu+2)/2}}\bar{\xi}^{\mu}_{-1}\right) \\
@@ -238,13 +238,13 @@ $$\begin{align}
 
 ---
 
-here we will discuss free scalar using highest weight representation. we start from
+Here we will discuss free scalar using highest weight representation. We start from
 
 $$\begin{align}
 f_{0,0} & =\sqrt{ \frac{1}{2\pi} }e^{-i\Delta t}(1+r^{2})^{-\Delta/2}
 \end{align}$$
 
-where $\displaystyle{\Delta=1+\sqrt{ 1+\mu ^{2} }}$. then define
+where $\displaystyle{\Delta=1+\sqrt{ 1+\mu ^{2} }}$. Then define
 
 $$\begin{align}
 f_{n,\bar{n}} & =C_{n\bar{n}}\mathcal{L}_{\xi _{-1}}^{n}\mathcal{L}_{\xi _{1}}^{\bar{n}}f_{0,0}
