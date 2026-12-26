@@ -31,6 +31,10 @@ This directory contains the AdS$_3$ linearized-gravity notes, the nonlinear Brow
 
 ## Nonlinear Brown--Henneaux Vacuum Sector
 
+The disk, the two-ended annulus and the global reduction on marked surfaces are now collected in [3d gravity](<../../3d gravity/README.md>).
+
+### Vacuum orbit and perturbative checks
+
 | File | Description |
 |---|---|
 | `all order perturbation result.md` | Main note: vacuum-mode continuation, exact symplectic form and Noether charges from finite diffeomorphism covariance, and algebraic vacuum quantization at fixed central charge. |
